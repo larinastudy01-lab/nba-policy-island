@@ -1,0 +1,50 @@
+/* W16: Mobile First — shared HTML and seven existing menu actions.
+   375px: single column; 768px: 2 columns; 1440px: 4 columns. */
+#journey-dialog { box-sizing:border-box; overflow-x:hidden; }
+#journey-dialog > header { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; }
+#journey-dialog > header > div { min-width:0; }
+#journey-dialog > header > div:last-child { display:flex; gap:6px; flex-wrap:wrap; }
+#journey-dialog .journey-body { min-width:0; }
+#journey-dialog .journey-tabs { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; }
+#journey-dialog .journey-tabs > button { min-width:0; min-height:64px; padding:10px 12px; overflow-wrap:anywhere; background:#f7f3e7; border-color:#c6cbbd; }
+#journey-dialog .journey-tabs > button:hover { background:#e1e8dc; border-color:#8ba69b; }
+#journey-dialog .journey-tabs > button > small { letter-spacing:1px; font-size:10px; display:block; }
+#journey-dialog .journey-tabs > button > b { font-size:17px; line-height:1.4; }
+#journey-dialog .journey-tabs > button > span { font-size:12px; line-height:1.5; margin-top:2px; }
+#journey-dialog .journey-notice:empty { display:none; }
+.w16-intro { display:flex; flex-direction:column; gap:10px; padding:14px; margin-bottom:14px; background:#254b60; color:#fff9ea; border-radius:16px; }
+.w16-intro h3 { margin:0; color:inherit; font-size:clamp(20px,3vw,28px); }
+.w16-intro p { margin:2px 0 0; color:inherit; font-size:13px; }
+.w16-intro .w16-kicker { color:#f0d18c; letter-spacing:1.4px; font-size:10px; }
+#journey-dialog .w16-intro .cta { background:#f1d28a; color:#203d4e; border-color:#f1d28a; font-weight:700; width:100%; }
+#journey-dialog .era-cards { grid-template-columns:minmax(0,1fr); gap:10px; }
+#journey-dialog .era-card { display:flex; flex-direction:column; min-width:0; padding:12px 14px; }
+#journey-dialog .era-card h3 { font-size:16px; margin:0 0 6px; }
+#journey-dialog .era-card p { font-size:13px; line-height:1.55; margin:0 0 10px; flex:1; overflow-wrap:anywhere; }
+#journey-dialog .era-card button { width:100%; margin:0; min-height:48px; }
+#journey-dialog .era-card button[aria-pressed=true] { background:#254b60; color:#fff9ea; border-color:#254b60; }
+.w16-era-tools { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin:0 0 14px; }
+.w16-era-tools span { font-size:12px; color:#456370; }
+#journey-dialog img { max-width:100%; height:auto; }
+#journey-dialog :where(input,select,textarea) { min-width:0; }
+body:is([data-renderer=three],[data-renderer=vector]) #station-directory .directory-filters { flex-wrap:wrap; }
+body:is([data-renderer=three],[data-renderer=vector]) #station-directory .directory-filters button { min-height:44px; }
+body:is([data-renderer=three],[data-renderer=vector]) #station-directory .station-list { grid-template-columns:minmax(0,1fr); }
+body:is([data-renderer=three],[data-renderer=vector]) #station-directory .station-list .list-copy { overflow-wrap:anywhere; }
+@media (min-width:768px) {
+  #journey-dialog .journey-tabs, #journey-dialog .era-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  #journey-dialog .journey-tabs > button { min-height:100px; padding:14px; }
+  .w16-intro { flex-direction:row; justify-content:space-between; align-items:center; padding:20px; }
+  #journey-dialog .w16-intro .cta { width:auto; flex-shrink:0; }
+  body:is([data-renderer=three],[data-renderer=vector]) #station-directory { width:min(540px,calc(100vw - 44px)); }
+  body:is([data-renderer=three],[data-renderer=vector]) #station-directory .station-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:1200px) {
+  #journey-dialog .journey-tabs { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  #journey-dialog .era-cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+/* After visual review: the original dark theme's pale labels were hard to read
+   over the light directory panel. Match text color to the actual surface. */
+body:is([data-renderer=three],[data-renderer=vector]) #station-directory label,
+body:is([data-renderer=three],[data-renderer=vector]) #team-search-status { color:#345765; }
+body:is([data-renderer=three],[data-renderer=vector]) #team-search::placeholder { color:#56717b; }
