@@ -26,10 +26,12 @@ final = load(OUT/'reports/final/browser-report.json', {})
 public = load(OUT/'reports/public/browser-report.json', {})
 baseline = load(OUT/'reports/baseline/browser-report.json', {})
 retest = load(OUT/'reports/retest/browser-report.json', {})
+fallback_retest = load(OUT/'reports/fallback-retest/browser-report.json', {})
 cases = final.get('cases', [])
-if retest:
-    ids = {c['id'] for c in retest.get('cases', [])}
-    cases = [c for c in cases if c['id'] not in ids] + retest.get('cases', [])
+for supplement in [retest, fallback_retest]:
+    if supplement:
+        ids = {c['id'] for c in supplement.get('cases', [])}
+        cases = [c for c in cases if c['id'] not in ids] + supplement.get('cases', [])
 summary = {'passed': sum(c['status']=='passed' for c in cases), 'failed': sum(c['status']=='failed' for c in cases), 'notTested': 0}
 now = datetime.now(TZ).isoformat(timespec='seconds')
 commit = git('rev-parse', 'HEAD')
@@ -38,17 +40,20 @@ url = 'https://larinastudy01-lab.github.io/nba-policy-island/'
 unit_text = read(OUT/'reports/regression/unit.log') if (OUT/'reports/regression/unit.log').exists() else ''
 unit = {k: int(m.group(1)) if (m := re.search(r'(?:ℹ |# )'+k+r' (\d+)', unit_text)) else None for k in ['tests', 'pass', 'fail', 'skipped']}
 legacy = {}
+suite_exits = load(OUT/'reports/regression/suite-exits.json', {})
 for label, folder, filename in [('franchise','franchise','browser-report.json'),('opening','opening','opening-report.json'),('stylized','stylized','browser-report.json'),('performance','performance','performance-report.json')]:
     obj = load(OUT/f'reports/regression/{folder}/{filename}', {})
-    legacy[label] = {'record': f'reports/regression/{folder}/{filename}', 'checks': len(obj.get('checks', [])), 'layouts': len(obj.get('layouts', [])), 'available': bool(obj)}
+    legacy[label] = {'record': f'reports/regression/{folder}/{filename}', 'checks': len(obj.get('checks', [])), 'layouts': len(obj.get('layouts', [])), 'available': bool(obj), 'exitCode':suite_exits.get(label), 'status':'passed' if suite_exits.get(label)==0 else 'failed' if suite_exits.get(label) is not None else 'notVerified'}
 dump('reports/browser-report.json', {**final, 'cases': cases, 'summary': summary, 'sourceCommit': source_commit, 'note':'本機 Chrome 模擬；若有重測，保留首次報告於 final/，retest/ 為修正後同案結果。'})
-dump('reports/console-report.json', {k:final.get(k,[]) for k in ['console','pageErrors','httpErrors','requestFailures']})
+dump('reports/console-report.json', {**{k:sum([r.get(k,[]) for r in [final,retest,fallback_retest]],[]) for k in ['console','pageErrors','httpErrors','requestFailures']},'expectedFaultConsole':fallback_retest.get('expectedFaultConsole',[]),'note':'故意停用WebGL所產生的訊息獨立分類；不當作正常載入錯誤，也沒有抹除原文。'})
 perf = load(OUT/'reports/regression/performance/performance-report.json', {})
+perf_rows = perf.get('performance', [])
+perf_summary = '\n'.join(f"{r.get('scenario')}：{r.get('fps',0):.2f} FPS，draw calls {r.get('drawCalls')}" for r in perf_rows if 'soak' not in r.get('scenario',''))
 dump('reports/performance-report.json', {'generatedAt':now,'physicalDevices':False,'source':legacy['performance']['record'],'measurements':perf,'localAcceptanceSnapshots':final.get('performance',[]),'limitations':'桌面 Chrome 與同一硬體的手機模擬。FPS 不等同實體手機／網際網路冷載效能。'})
 dump('reports/regression-report.json', {'generatedAt':now,'sourceCommit':source_commit,'unit':unit,'acceptance':summary,'suites':legacy,'public':public.get('summary',{}),'historical':'2026-11-29 的 311 項只屬歷史；baseline/unit.log 為本次修改前重新執行的 311 項。','notTestedScopeCount':4,'notTested':['實體手機與平板','macOS Safari','真人跨裝置 PK（未配置）','不同 GPU／弱網長時間穩定度']})
 
 images=[]
-for p in sorted((OUT/'screenshots').rglob('*.png')):
+for p in sorted(OUT.rglob('*.png')):
     data=p.read_bytes()
     assert data[:8]==b'\x89PNG\r\n\x1a\n',p
     w,h=struct.unpack('>II',data[16:24])
@@ -78,6 +83,25 @@ lookup={c['id']:c for c in cases}
 status=lambda case: {'passed':'通過','failed':'失敗'}.get(lookup.get(case,{}).get('status'),'未測試')
 feature_table='\n'.join(f'| {id} | {name} | {case} | {status(case)} | {note} |' for id,name,case,note in features)
 write('reports/F01-F15_案例對照.md', '# 十五項代表互動驗收\n\n| 編號 | 功能 | 原始案例 ID | 狀態 | 範圍 |\n|---|---|---|---|---|\n'+feature_table+'\n\n每個案例的時間、前置條件、步驟、預期／實際結果、尺寸及失敗證據見 browser-report.json。原始紀錄保留英文程式欄位；本表為繁體中文對照。F13 只驗收本機讀回，不宣稱外部球隊資料更新。')
+
+rwd_checks=[
+('首頁載入','3D與2D能進入','RWD-three-*／RWD-vector-*','各尺寸實際renderer與數量檢查'),
+('島嶼可辨識','可找到球隊及不同區域','F01-30-TEAMS／HISTORY-4-ISLANDS','30入口自動核對；四代表區及自創島截圖，非30城美術逐一精修'),
+('無網頁水平捲動','主要介面不超出頁寬','RWD-*','pageWidth<=viewport；dialogScroll<=dialogWidth+1'),
+('導覽不重疊','主選單與返回可操作','RWD-*','三尺寸截圖目視主選單，實際開關與切頁'),
+('文字未裁切','主要文字可讀及可捲動','RWD-*／三張主截圖','主選單與錯誤欄位目視；未逐字驗收全站所有長文'),
+('按鈕可點擊','搜尋、閱讀與對戰可完成','F04-*／F05-*／F11-F12-*','三尺寸完整實際操作'),
+('手機平板觸控','tap可提交對戰動作','F11-F12-375／768','Chrome hasTouch模擬，非實體裝置'),
+('資訊面板清楚','歷史、隊伍資訊可閱讀','F05-*／F01-30-TEAMS','歷史及球館截圖；長面板垂直捲動'),
+('返回與關閉','回到地圖並保留位置','F02-F03／RWD-*','關閉dialog與全島位置比對'),
+('主選單開關','可開啟和關閉','RWD-*','實際點擊並檢查dialog可見狀態'),
+('遊戲操作區','可捲至動作按鈕並完成','F11-F12-*／原franchise六尺寸','三指定尺寸完成四回合；未宣稱每款舊遊戲三尺寸完整終局'),
+('表單不遮擋','可找到欄位、提交或修正','F11-F12-*／improvement01','行內錯誤及焦點位置；未驗證實體手機軟鍵盤遮擋'),
+('旋轉保留狀態','年代與回合不重設','RWD-*／w16-three及vector','切換viewport後比對年代；原W16腳本比對進行中回合'),
+('WebGL失敗備援','故障後仍可操作向量地圖','F15-WEBGL-FAIL及375／1440','三指定尺寸真正停用WebGL；故障console另列'),
+('重要觸控按鈕','主選單重要操作至少44px','RWD-*的geometry.buttons','測量主選單標頭、卡片、介紹按鈕；不宣稱所有地圖裝飾標記均44px'),
+('正常與2D模式','相同尺寸兩模式可用','RWD-three-*／RWD-vector-*','八尺寸各跑兩模式，共16組布局案例')]
+write('reports/RWD_檢查對照.md','# RWD 十六項檢查範圍\n\n375×812、768×1024、1440×900 使用同一組檢查；逐尺寸時間、Chrome版本、預期／實際與狀態見 browser-report.json。下表將機器量測、實際操作與目視範圍分開，沒有把未測的真機、軟鍵盤或全站逐字檢查列成通過。\n\n| 項目 | 預期 | 案例／證據 | 實際範圍與限制 |\n|---|---|---|---|\n'+'\n'.join('| '+' | '.join(row)+' |' for row in rwd_checks))
 
 write('README_繳交說明.txt',f'''夢回 NBA｜NBA Through the Ages — W16 期末繳交包
 學生：陳彥妤　學號：S11127044
@@ -270,7 +294,8 @@ write('test_report.txt',f'''W16 正式驗收報告
 15代表互動：reports/F01-F15_案例對照.md；原始案例含時間、尺寸、前置條件、步驟、預期與實際。
 
 本次程式測試：總數 {unit['tests']}，通過 {unit['pass']}，失敗 {unit['fail']}，略過 {unit['skipped']}。
-本機Chrome正式案例：通過 {summary['passed']}、失敗 {summary['failed']}。合併同案例重測後以最新結果顯示，首次失敗仍保留原始報告。首次完整驗收為34通過／1失敗；該失敗為F13腳本誤找不存在的獨立資料重讀按鈕，核對原碼後改驗收本機資料重新整理讀回，沒有新增即時API或降低既有測試標準。另加入取消草稿、錯誤值與快速雙擊測試。
+本機Chrome正式案例：通過 {summary['passed']}、失敗 {summary['failed']}。合併同案例重測後以最新結果顯示，首次失敗仍保留原始報告。首次完整驗收為{final.get('summary',{}).get('passed')}通過／{final.get('summary',{}).get('failed')}失敗；該失敗為F13腳本誤找不存在的獨立資料重讀按鈕，核對原碼後改驗收本機資料重新整理讀回，沒有新增即時API或降低既有測試標準。另加入取消草稿、錯誤值與快速雙擊測試。
+舊stylized／performance手機腳本首次各有1筆操作逾時：未關閉既有W16自動主選單就點地圖設定。失敗log、報告及同版本重現畫面保留於reports/attempts/legacy-before-landing-fix/。修改測試前置動作為實際按「返回地圖」，所有原斷言保留，再重跑全套。最新退出碼見suite-exits.json，失敗沒有被刪除或忽略。
 未測試範圍共4類：實體手機平板、Safari、真人PK、不同GPU／弱網長時間效能；不把未測試算作通過。
 套件回歸：{json.dumps(legacy,ensure_ascii=False)}
 Console error：{len([x for x in final.get('console',[]) if x['type']=='error'])}；未捕捉例外：{len(final.get('pageErrors',[]))}；HTTP404：{len([x for x in final.get('httpErrors',[]) if x['status']==404])}。
@@ -294,6 +319,10 @@ Console error：{len([x for x in final.get('console',[]) if x['type']=='error'])
 7. 工作區無原始W16 docx，提供Stage1–6 Markdown，沒有假造老師版型。
 
 截圖檔案對照：reports/screenshots-manifest.json，含尺寸、時間及SHA-256。
+
+本次效能原始採樣（不是實體裝置）：
+{perf_summary}
+手機模擬冷啟動若低於30 FPS，維持未達30目標的註記，不以暖機數字取代冷啟動結果。效能腳本的6項檢查是靜止停止重繪、照明、資源穩定與無執行錯誤，不代表保證任何裝置達到30／60FPS。
 ''')
 
 write('W16_Stage1-6_作答內容.md',f'''# W16 期末學習單作答內容
