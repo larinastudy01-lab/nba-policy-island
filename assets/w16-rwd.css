@@ -16,6 +16,11 @@
 .w16-intro h3 { margin:0; color:inherit; font-size:clamp(20px,3vw,28px); }
 .w16-intro p { margin:2px 0 0; color:inherit; font-size:13px; }
 .w16-intro .w16-kicker { color:#f0d18c; letter-spacing:1.4px; font-size:10px; }
+.w16-start-actions { display:flex; flex-direction:column; gap:8px; flex-shrink:0; }
+#journey-dialog .w16-start-actions button { width:100%; min-height:48px; white-space:normal; }
+#journey-dialog .franchise-field-error { color:#8a2929; font-size:12px; line-height:1.5; }
+#journey-dialog [aria-invalid=true] { border:2px solid #a83f38; background:#fff5ef; }
+#journey-dialog #franchise-form [name] { scroll-margin-block:160px 24px; }
 #journey-dialog .w16-intro .cta { background:#f1d28a; color:#203d4e; border-color:#f1d28a; font-weight:700; width:100%; }
 #journey-dialog .era-cards { grid-template-columns:minmax(0,1fr); gap:10px; }
 #journey-dialog .era-card { display:flex; flex-direction:column; min-width:0; padding:12px 14px; }
