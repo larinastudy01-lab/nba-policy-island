@@ -1,0 +1,17 @@
+/* Active from the first HTML paint, before the Three.js module arrives. */
+body[data-renderer=three]{margin:0;overflow:hidden}
+body[data-renderer=three] main,body[data-renderer=three] #tour-map,body[data-renderer=three] .explore-column{height:100dvh}
+body[data-renderer=three] #island-map{min-height:0;height:100dvh}
+.map-loading{position:fixed;inset:0;z-index:1000;display:grid;place-content:center;gap:18px;padding:28px;background:#091d2c;color:#f6f4e8;text-align:center}
+.map-loading-logo{display:flex;align-items:center;justify-content:center;gap:14px;font-size:30px;font-weight:700}
+.map-loading-logo span{color:#edc46c;font-size:46px}.map-loading small{color:#b5c9d2;letter-spacing:2px}
+.map-loading h1{font-size:20px;margin:12px 0 0}.map-loading p{max-width:36em;margin:0;line-height:1.8;color:#b5c9d2;font-size:14px}
+.map-loading-spinner{width:32px;height:32px;border:2px solid #365567;border-top-color:#edc46c;border-radius:50%;margin:6px auto;animation:world-loading 1.2s linear infinite}
+.map-loading button{justify-self:center;min-height:48px;padding:10px 26px;border:0;border-radius:10px;background:#edc46c;color:#102b3d;font-weight:700;cursor:pointer}
+body[data-boot-state=error] .map-loading-spinner{display:none}
+.hud-brand{display:block;font-size:16px;font-weight:700;letter-spacing:1px;color:inherit}.hud-player #hud-nickname{font-size:11px}
+.hud-camera>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.game-hud .hud-camera button{min-height:44px;padding:4px;font-size:11px}
+@keyframes world-loading{to{transform:rotate(360deg)}}
+@media(max-width:650px){.hud-brand{font-size:14px}.hud-player #hud-nickname{display:none}.hud-player #my-fan{min-height:44px}.hud-camera{width:165px}.hud-tools{top:87px}.hud-location{bottom:190px}.map-loading-logo{font-size:25px}}
+@media(max-width:650px){.world-levels{left:10px;bottom:12px;transform:none;flex-direction:column;align-items:stretch;width:150px;max-width:calc(100% - 195px)}.world-levels button{min-height:44px;padding:6px}.game-hud .hud-tools{left:10px;right:auto;top:87px;width:max-content}.region-3d-label{display:none}}
+@media(prefers-reduced-motion:reduce){.map-loading-spinner{animation:none}}

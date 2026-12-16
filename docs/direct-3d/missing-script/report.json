@@ -1,0 +1,41 @@
+{
+  "startedAt": "2026-12-16T23:55:09.537Z",
+  "physicalDevices": false,
+  "cases": [
+    {
+      "id": "MISSING-SCRIPT-assets/map-bootstrap.js",
+      "startedAt": "2026-12-16T23:55:09.829Z",
+      "actual": {
+        "file": "assets/map-bootstrap.js",
+        "errorUI": true,
+        "noLegacyInitialization": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "MISSING-SCRIPT-script.js",
+      "startedAt": "2026-12-16T23:55:10.320Z",
+      "actual": {
+        "file": "script.js",
+        "errorUI": true,
+        "noLegacyInitialization": true
+      },
+      "status": "passed"
+    }
+  ],
+  "normalErrors": [],
+  "expectedFaultErrors": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "httpErrors": [],
+  "base": "http://127.0.0.1:57664/nba-policy-island/",
+  "browser": "158.0.8127.108",
+  "endedAt": "2026-12-16T23:55:11.141Z",
+  "summary": {
+    "passed": 2,
+    "failed": 0,
+    "normalErrors": 0,
+    "http404": 0
+  }
+}

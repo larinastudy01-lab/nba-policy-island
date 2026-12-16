@@ -1,0 +1,11 @@
+passed ENTRY-REFRESH-375
+passed ENTRY-REFRESH-768
+passed ENTRY-REFRESH-1440
+passed SHARED-FEATURES
+passed SLOW-IMPORT-NO-2D
+passed LOAD-FAILURE-RETRY
+passed WEBGL-UNSUPPORTED
+passed CONTEXT-LOST
+passed TIMEOUT-LATE-IMPORT
+passed RETIRED-2D-URL
+{"passed":10,"failed":0,"normalErrors":0,"http404":0}

@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-16T23:55:44.213491+00:00",
+  "baselineCommit": "3e56a4b51375e7d8bcca11e8e88d16bb267c74c4",
+  "physicalDevices": false,
+  "sourceSHA256": {
+    "index.html": "f38bf8dc5502f7922789a0978af3871311ba9116a60ff99a47578a31fe24038e",
+    "style.css": "e1c5ce8010e0b57309d08c90180a5be9918f74d1c69e8b0cc4189dafe5ac7920",
+    "script.js": "6811211fc2fe1ac8721e004ff9808666a383ade090c28673a99e9d34a510e536",
+    "assets/map-bootstrap.js": "3e1149f1a31373755a8740b8c2bf31367a298c59a13e7731afcf0869d4522573",
+    "assets/three-map/main.js": "c7efc8b31ba99bb093cae12ebb7e6239d05fad0525dbbc46e0397a1527182ae9",
+    "assets/journey-ui.js": "c7069f0091202a6c6c76b860ba86aabd7dd3ae924e2fb28436cebae7bd9b90db",
+    "assets/franchise-ui.js": "614a2f203bed0468bbcd15362ae2d388e81226454318cc6a4e11754e04f7e0f3",
+    "assets/input-manager.js": "2c87aca4409a1d262b9357fe79e673af4c39f7be873166e4a41798149cb66a19",
+    "assets/w16-rwd.css": "8505664572bebcb7293c7619964d778823ec7159777d23723e15a647187d4d42",
+    "assets/world-entry.css": "6c8e20ac8b0e92b34ace6c144cea2109b73f60921d3b166ebe5221d08531110d"
+  },
+  "normalization": "UTF-8 text, CRLF normalized to LF",
+  "unit": {
+    "tests": 312,
+    "passed": 312,
+    "failed": 0
+  },
+  "static": "passed",
+  "direct3D": {
+    "passed": 12,
+    "failed": 0,
+    "normalErrors": 0,
+    "http404": 0
+  },
+  "missingScriptRetest": {
+    "passed": 2,
+    "failed": 0,
+    "normalErrors": 0,
+    "http404": 0
+  },
+  "regression": {
+    "franchiseChecks": 7,
+    "franchiseLayouts": 6,
+    "stylizedChecks": 19,
+    "manualOpeningChecks": 4
+  },
+  "expectedFaultConsoleRecordedSeparately": true,
+  "limits": [
+    "physical devices not tested",
+    "Safari not tested"
+  ]
+}

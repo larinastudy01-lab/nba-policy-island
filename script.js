@@ -173,7 +173,7 @@ function initializeIsland(options = {}) {
     const complete = policySession.getState().completedPlanId !== null;
     const album = fanUI?.getState().homeAlbum || {};
     $("open-team-count").textContent=`${C.TEAMS.length}／30`;
-    $("intro-team-count").textContent=String(C.TEAMS.length);$("filter-nba-count").textContent=String(C.TEAMS.length);
+    $("filter-nba-count").textContent=String(C.TEAMS.length);
     $("filter-nba").setAttribute("aria-pressed",String(state.filter==="nba"));
     $("filter-court").setAttribute("aria-pressed",String(state.filter==="court"));
     $("filter-encounter").setAttribute("aria-pressed",String(state.filter==="encounter"));
@@ -302,7 +302,7 @@ function initializeIsland(options = {}) {
   function updatePanelVisibility(){const open=Boolean(panelRequested&&(state.kind==="sight"&&!S.get(state.id).photo||explorer?.hasArrived(state.id)));$("station-panel").hidden=!open;$("tour-map").dataset.panelOpen=String(open);}
   function closeStationPanel(back=true){panelRequested=false;pendingPanelFocus=false;updatePanelVisibility();if(back)explorer?.backToDistrict();}
   function setDirectory(open){$("station-directory").hidden=!open;$("toggle-directory").setAttribute("aria-expanded",String(open));}
-  $("station-close").addEventListener("click",()=>{closeStationPanel();$("camera-back").focus();});
+  $("station-close").addEventListener("click",()=>{closeStationPanel();($("hud-back")||$("camera-back")).focus();});
   $("toggle-directory").addEventListener("click",()=>{const open=$("station-directory").hidden;setDirectory(open);if(open)$("station-directory").scrollIntoView?.({block:"start",behavior:"auto"});});
   $("bay-fixture").addEventListener("change",()=>{bayFixture=$("bay-fixture").value==="home"?"home":"away";$("fixture-description").textContent=bayFixture==="home"?"勇士主場迎戰湖人；只有勇士在 LIVE 時脈動。十五場示範，非 NBA 即時賽況。":"勇士客場打湖人；只有湖人在 LIVE 時脈動。十五場示範，非 NBA 即時賽況。";renderMapAndDirectory();renderPanel();});
   function setFilter(kind) {state.filter=kind;renderMapAndDirectory();}
@@ -314,8 +314,6 @@ function initializeIsland(options = {}) {
   $("team-search-form").addEventListener("submit",event=>{event.preventDefault();teamQuery=$("team-search").value;renderMapAndDirectory();});
   $("team-search-clear").addEventListener("click",()=>{teamQuery="";$("team-search").value="";renderMapAndDirectory();$("team-search").focus();});
   $("sight-photo").addEventListener("click",()=>{if(state.kind==="sight"&&explorer?.hasArrived(state.id))fanUI.openSight(state.id,$("island-map").dataset.theme);});
-  $("quick-nba").addEventListener("click",()=>openLandmark("nba","warriors"));
-  $("quick-courts").addEventListener("click",()=>openLandmark("court",C.COURTS[0].id));
   $("court-select").addEventListener("change",()=>openLandmark("court",$("court-select").value,false));
   document.querySelectorAll('input[name="game-state"]').forEach(input=>input.addEventListener("change",()=>{if(!input.checked)return;C.setGameState(state,input.value);renderMapAndDirectory();renderPanel();announce("模擬賽況已更新；政策與真人房間不受影響。");}));
   $("policy-launch").addEventListener("click",()=>{policyOpen=!policyOpen;renderPanel();if(policyOpen)$("policy-title").focus();});
@@ -681,7 +679,7 @@ function initializeIsland(options = {}) {
     onVisit:(id,kind="nba")=>openLandmark(kind,id),onChange:()=>{renderMapAndDirectory();renderPracticeFan();}});
   globalThis.NBAApp={openLandmark,closeStationPanel,getSelection:()=>({...state}),getGameState:()=>state.gameState,getBayFixture:()=>bayFixture,getAvatar:()=>fanUI.savedAvatar(),getEncounter:currentEncounter,getPosition:()=>explorer?.position(),showDirectory:()=>setDirectory(true)};
   let lastArrivalContext="";
-  explorer=(options.renderer||globalThis.NBAExplorerUI).initialize({getSelection:()=>state,getGameState:()=>state.gameState,getEncounter:currentEncounter,getBayFixture:()=>bayFixture,onNavigate:(kind,id)=>kind==="memory"?memoryUI.navigate(id,true):openLandmark(kind,id),getAvatar:()=>fanUI.savedAvatar(),onView:camera=>{memoryUI.observeView(camera);shopUI.observeView(camera);if(camera.level!=="venue")closeStationPanel(false);},
+  explorer=(options.renderer||globalThis.NBAExplorerUI).initialize({onReady:options.onReady,getSelection:()=>state,getGameState:()=>state.gameState,getEncounter:currentEncounter,getBayFixture:()=>bayFixture,onNavigate:(kind,id)=>kind==="memory"?memoryUI.navigate(id,true):openLandmark(kind,id),getAvatar:()=>fanUI.savedAvatar(),onView:camera=>{memoryUI.observeView(camera);shopUI.observeView(camera);if(camera.level!=="venue")closeStationPanel(false);},
     onPosition:(position,walker)=>{memoryUI.observePosition(position,walker);shopUI.refreshEntrance();fanUI.updateLocation();const key=`${state.kind}:${state.id}:${explorer?.hasArrived(state.id)}`;
       if(key!==lastArrivalContext){if(state.kind==="encounter")fanUI.renderEncounterPanel(state.id);if(explorer?.hasArrived(state.id)&&panelRequested){renderPanel();if(pendingPanelFocus){pendingPanelFocus=false;$("panel-title").focus();}}}lastArrivalContext=key;},onAnnounce:announce});
   globalThis.NBAJourney?.mount(explorer);
@@ -706,4 +704,14 @@ function initializeIsland(options = {}) {
 }
 
 if(typeof module!=="undefined"&&module.exports){module.exports={...require("./assets/island-core.js"),...require("./assets/policy-core.js")};}
-else if(typeof document!=="undefined"){if(globalThis.NBAMapBoot)globalThis.NBAMapBoot.start(initializeIsland);else initializeIsland();}
+else if(typeof document!=="undefined"){
+  if(globalThis.NBAMapBoot)globalThis.NBAMapBoot.start(initializeIsland);
+  else{
+    document.body.dataset.bootState="error";
+    document.getElementById("map-loading").setAttribute("role","alert");
+    document.getElementById("map-loading-title").textContent="3D 啟動程式無法載入";
+    const status=document.getElementById("map-loading-status"),retry=document.getElementById("map-retry");
+    if(status)status.textContent="3D 啟動程式未能載入，請確認網路後重新載入。";
+    if(retry){retry.hidden=false;retry.addEventListener("click",()=>location.reload());}
+  }
+}

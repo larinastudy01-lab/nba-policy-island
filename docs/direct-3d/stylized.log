@@ -1,0 +1,23 @@
+Boot: { renderer: 'three', error: undefined, ready: true }
+PASS: Real Chrome: primary renderer is Three.js, no iframe
+warriors 60.00200006666888 614 ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)
+lakers 60.00400026668446 303 ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)
+bulls 60.004000266684386 194 ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)
+PASS: Three sample islands rendered in real Chrome; day/night screenshots captured
+PASS: Raycast on actual detailed arena opens shared original panel
+PASS: Policy 2700/2400/1800, 60-seat allocation and saved completion work through original form
+PASS: Shared cross-island cart, delegated quantity/removal, insufficient funds and successful checkout
+PASS: Saved fan appears in true 3D home photo, collection and real PNG download
+PASS: Changing saved outfit does not mutate captured 3D photo snapshot
+PASS: Daily encounter 3D character revealed after arrival, encounter photo coexists with home album
+PASS: Golden Gate sight exports local 3D background and saved fan PNG
+PASS: Actual timed 30-second game scores, ends, restarts and returns without old timer
+PASS: All other 14 original mini-games open, accept their controls and leave cleanly
+PASS: All 30 original team islands select; overview preserves player location
+PASS: Reload restores fan, old pixel album, new album, cart balance and progress on Pages subpath
+PASS: Historical photo snapshot opens in the modern presentation without altering stored data; modal pauses main render loop
+PASS: Original memory book opens and records reading progress
+PASS: No page errors, shader errors or HTTP 404
+PASS: Mobile Chrome emulation: touch directory, cross-island movement, low quality and rhythm controls
+PASS: Retired 2D query opens the single 3D world
+PASS: Actual WebGL creation failure shows unsupported-device and reload UI without a 2D fallback

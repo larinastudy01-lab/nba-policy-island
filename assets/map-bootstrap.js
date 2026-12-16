@@ -1,30 +1,36 @@
-/* Exactly one active renderer. Legacy image markup stays inert in a template. */
+/* One 3D world. Loading ends only after its first rendered frame. */
 (function(root){
   'use strict';
-  const $=id=>document.getElementById(id);
-  function mountWorld(legacy){
-    const template=$('fallback-world'),old=$('island-world');if(!template)return;
-    old?.remove();
-    if(legacy){$('island-map').append(template.content.cloneNode(true));return;}
-    const hooks=document.createElement('div');hooks.id='island-world';hooks.hidden=true;hooks.setAttribute('aria-hidden','true');
-    for(const source of template.content.querySelectorAll('[id]')){if(source.id==='island-world')continue;const node=document.createElement(source.tagName==='BUTTON'?'button':'div');node.id=source.id;hooks.append(node);}
-    $('island-map').append(hooks);
+  const $=id=>document.getElementById(id),TIMEOUT_MS=45000;
+  let boot,renderer,timer,rejectReady,settled=false,phase='loading';
+  function status(message){$('map-loading-status').textContent=message;}
+  function fail(error){
+    if(phase==='error')return;
+    settled=true;clearTimeout(timer);phase='error';root.NBA_MAP_BOOT_ERROR=String(error.message||error);
+    const reject=rejectReady;rejectReady=null;reject?.(error);
+    renderer?.dispose();document.body.dataset.bootState='error';$('island-map').setAttribute('aria-busy','false');
+    $('map-loading').hidden=false;$('map-loading').setAttribute('role','alert');
+    $('map-loading-title').textContent=error.code==='WEBGL_UNSUPPORTED'?'裝置無法啟動 3D':'3D 世界暫時無法載入';
+    status(error.code==='WEBGL_UNSUPPORTED'?'請使用支援 WebGL 的瀏覽器，並確認硬體加速已開啟。':'請確認網路連線後重新載入。你的本機探索紀錄會保留。');
+    $('map-retry').hidden=false;$('map-retry').focus({preventScroll:true});
   }
-  async function start(initialize){
-    const parameters=new URL(location.href).searchParams,forced=parameters.get('map')==='2d'||location.protocol==='file:';if(parameters.get('fallback')==='webgl')root.NBA_MAP_BOOT_ERROR='WebGL unavailable; reopened the unchanged legacy coordinate system';
-    const loading=$('map-loading'),fallback=$('map-loading-fallback'),viewport=$('island-map');let timer,chooseVector;
-    viewport.setAttribute('aria-busy','true');
-    const finishLoading=()=>{clearTimeout(timer);fallback?.removeEventListener('click',chooseVector);if(loading)loading.hidden=true;viewport.removeAttribute('aria-busy');};
-    if(!forced){try{
-      const cancelled=new Promise(resolve=>{timer=setTimeout(()=>resolve({reason:'3D map preparation exceeded 12 seconds'}),12000);chooseVector=event=>{event.preventDefault();resolve({reason:'Vector map chosen while 3D was loading'});};fallback?.addEventListener('click',chooseVector);if(fallback)fallback.disabled=false;});
-      const module=await Promise.race([import('./three-map/main.js'),cancelled]);
-      if(module.reason)throw new Error(module.reason);
-      const renderer=module.prepare();
-      root.NBA_MAP_RENDERER='three';document.body.dataset.renderer='three';mountWorld(false);initialize({renderer});return;
-    }catch(error){root.NBA_MAP_BOOT_ERROR=String(error.message);document.body.dataset.fallbackReason=String(error.message);}finally{finishLoading();}}
-    else finishLoading();
-    root.NBAVectorArt.install();root.NBA_MAP_RENDERER='vector';document.body.dataset.renderer='vector';mountWorld(false);initialize({renderer:root.NBAVectorMapRenderer});
-    if(root.NBA_MAP_BOOT_ERROR){const message=document.createElement('p');message.className='fallback-notice';message.setAttribute('role','status');message.textContent='3D 地圖暫時無法啟動，已切換平滑向量備援；玩法與本機進度繼續保留。';$('island-map-area').before(message);}
+  function start(initialize){
+    if(boot)return boot;
+    $('map-retry').addEventListener('click',()=>location.reload());$('island-map').setAttribute('aria-busy','true');status('正在載入 3D 場景程式…');
+    boot=(async()=>{try{
+      const deadline=new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('3D startup exceeded 45 seconds')),TIMEOUT_MS);});
+      const world=(async()=>{
+        const module=await import('./three-map/main.js?entry=direct-3d-v1');if(settled)return;
+        status('正在建立 NBA 群島並繪製場景…');renderer=module.prepare();root.NBA_MAP_RENDERER='three';
+        await new Promise((resolve,reject)=>{rejectReady=reject;try{initialize({renderer,onReady:resolve});}catch(error){reject(error);}});
+      })();
+      await Promise.race([world,deadline]);if(settled)return;
+      settled=true;rejectReady=null;clearTimeout(timer);phase='ready';document.body.dataset.bootState='ready';$('island-map').setAttribute('aria-busy','false');$('map-loading').hidden=true;
+    }catch(error){fail(error);}})();return boot;
   }
-  root.NBAMapBoot={start};
+  root.NBAMapBoot={start,fail,state:()=>({phase,timeoutMs:TIMEOUT_MS,error:root.NBA_MAP_BOOT_ERROR||null})};
+  document.addEventListener('DOMContentLoaded',()=>{
+    if(typeof root.initializeIsland==='function')start(root.initializeIsland);
+    else fail(new Error('The application script did not load'));
+  },{once:true});
 })(globalThis);

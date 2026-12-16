@@ -1,0 +1,160 @@
+{
+  "startedAt": "2026-12-16T23:52:23.888Z",
+  "physicalDevices": false,
+  "cases": [
+    {
+      "id": "ENTRY-REFRESH-375",
+      "startedAt": "2026-12-16T23:52:24.185Z",
+      "actual": {
+        "firstFrameMs": 1983.9000000059605,
+        "overview": true,
+        "canvas": [
+          375,
+          812
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "ENTRY-REFRESH-768",
+      "startedAt": "2026-12-16T23:52:30.967Z",
+      "actual": {
+        "firstFrameMs": 1541.5,
+        "overview": true,
+        "canvas": [
+          768,
+          1024
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "ENTRY-REFRESH-1440",
+      "startedAt": "2026-12-16T23:52:37.358Z",
+      "actual": {
+        "firstFrameMs": 2026.699999988079,
+        "overview": true,
+        "canvas": [
+          1440,
+          900
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "SHARED-FEATURES",
+      "startedAt": "2026-12-16T23:52:44.174Z",
+      "actual": {
+        "regions": [
+          "金州勇士",
+          "洛杉磯湖人",
+          "芝加哥公牛",
+          "紐約尼克"
+        ],
+        "avatarSaved": true,
+        "memoryMarked": true,
+        "publicCourtInput": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "SLOW-IMPORT-NO-2D",
+      "startedAt": "2026-12-16T23:53:06.971Z",
+      "actual": {
+        "heldForMs": 14000,
+        "loadedAfterRelease": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "LOAD-FAILURE-RETRY",
+      "startedAt": "2026-12-16T23:53:22.916Z",
+      "actual": {
+        "errorUI": true,
+        "retrySucceeded": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "MISSING-SCRIPT-assets/map-bootstrap.js",
+      "startedAt": "2026-12-16T23:53:24.919Z",
+      "actual": {
+        "file": "assets/map-bootstrap.js",
+        "errorUI": true,
+        "noLegacyInitialization": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "MISSING-SCRIPT-script.js",
+      "startedAt": "2026-12-16T23:53:25.335Z",
+      "actual": {
+        "file": "script.js",
+        "errorUI": true,
+        "noLegacyInitialization": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "WEBGL-UNSUPPORTED",
+      "startedAt": "2026-12-16T23:53:25.759Z",
+      "actual": {
+        "unsupportedMessage": true,
+        "noFallback": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "CONTEXT-LOST",
+      "startedAt": "2026-12-16T23:53:26.302Z",
+      "actual": {
+        "recovery": "reload",
+        "rendererDisposed": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "TIMEOUT-LATE-IMPORT",
+      "startedAt": "2026-12-16T23:53:28.033Z",
+      "actual": {
+        "elapsedMs": 45218,
+        "lateModuleIgnored": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "RETIRED-2D-URL",
+      "startedAt": "2026-12-16T23:54:15.261Z",
+      "actual": {
+        "oldQueryStillEnters3D": true
+      },
+      "status": "passed"
+    }
+  ],
+  "normalErrors": [],
+  "expectedFaultErrors": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context."
+  ],
+  "httpErrors": [],
+  "base": "http://127.0.0.1:60646/nba-policy-island/",
+  "browser": "158.0.8127.108",
+  "endedAt": "2026-12-16T23:54:17.338Z",
+  "summary": {
+    "passed": 12,
+    "failed": 0,
+    "normalErrors": 0,
+    "http404": 0
+  }
+}

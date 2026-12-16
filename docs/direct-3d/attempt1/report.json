@@ -1,0 +1,128 @@
+{
+  "startedAt": "2026-12-16T23:45:04.290Z",
+  "physicalDevices": false,
+  "cases": [
+    {
+      "id": "ENTRY-REFRESH-375",
+      "startedAt": "2026-12-16T23:45:04.625Z",
+      "status": "failed",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#hud-home')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"hud-home\" type=\"button\">全島</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <button type=\"button\" aria-pressed=\"false\" data-level=\"character\">角色 Explore</button> from <nav aria-label=\"三層探索視角\" class=\"world-levels\">…</nav> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <button type=\"button\" aria-pressed=\"false\" data-level=\"character\">角色 Explore</button> from <nav aria-label=\"三層探索視角\" class=\"world-levels\">…</nav> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <button type=\"button\" aria-pressed=\"false\" data-level=\"character\">角色 Explore</button> from <nav aria-label=\"三層探索視角\" class=\"world-levels\">…</nav> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at C:\\00_larina\\學校\\大四上_ILT\\網頁程式設計\\01_nba\\tests\\direct-3d-browser.cjs:25:33\n    at async test (C:\\00_larina\\學校\\大四上_ILT\\網頁程式設計\\01_nba\\tests\\direct-3d-browser.cjs:8:116)\n    at async run (C:\\00_larina\\學校\\大四上_ILT\\網頁程式設計\\01_nba\\tests\\direct-3d-browser.cjs:14:63)"
+    },
+    {
+      "id": "ENTRY-REFRESH-768",
+      "startedAt": "2026-12-16T23:45:38.144Z",
+      "actual": {
+        "firstFrameMs": 1866.5999999940395,
+        "overview": true,
+        "canvas": [
+          768,
+          1024
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "ENTRY-REFRESH-1440",
+      "startedAt": "2026-12-16T23:45:45.241Z",
+      "actual": {
+        "firstFrameMs": 1603.4000000059605,
+        "overview": true,
+        "canvas": [
+          1440,
+          900
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "SHARED-FEATURES",
+      "startedAt": "2026-12-16T23:45:51.986Z",
+      "actual": {
+        "regions": [
+          "金州勇士",
+          "洛杉磯湖人",
+          "芝加哥公牛",
+          "紐約尼克"
+        ],
+        "avatarSaved": true,
+        "memoryMarked": true,
+        "publicCourtInput": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "SLOW-IMPORT-NO-2D",
+      "startedAt": "2026-12-16T23:46:14.407Z",
+      "actual": {
+        "heldForMs": 14000,
+        "loadedAfterRelease": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "LOAD-FAILURE-RETRY",
+      "startedAt": "2026-12-16T23:46:30.352Z",
+      "actual": {
+        "errorUI": true,
+        "retrySucceeded": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "WEBGL-UNSUPPORTED",
+      "startedAt": "2026-12-16T23:46:32.497Z",
+      "actual": {
+        "unsupportedMessage": true,
+        "noFallback": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "CONTEXT-LOST",
+      "startedAt": "2026-12-16T23:46:33.108Z",
+      "actual": {
+        "recovery": "reload",
+        "rendererDisposed": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "TIMEOUT-LATE-IMPORT",
+      "startedAt": "2026-12-16T23:46:34.993Z",
+      "actual": {
+        "elapsedMs": 45240,
+        "lateModuleIgnored": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "RETIRED-2D-URL",
+      "startedAt": "2026-12-16T23:47:22.278Z",
+      "actual": {
+        "oldQueryStillEnters3D": true
+      },
+      "status": "passed"
+    }
+  ],
+  "normalErrors": [],
+  "expectedFaultErrors": [
+    "Failed to load resource: net::ERR_FAILED",
+    "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context."
+  ],
+  "httpErrors": [],
+  "base": "http://127.0.0.1:56555/nba-policy-island/",
+  "browser": "158.0.8127.108",
+  "endedAt": "2026-12-16T23:47:24.933Z",
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "normalErrors": 0,
+    "http404": 0
+  }
+}

@@ -1,0 +1,1815 @@
+✔ 30 independent coast polygons each contain exactly one preserved NBA arena (96.3587ms)
+✔ 15 court games, 20 sights, four photo entrances and three encounters retain independent IDs and island owners (16.3492ms)
+✔ Warriors to Lakers takes the visible sea spine and short island bridges, not a water shortcut (17.8235ms)
+✔ all islands and activities are connected; ordinary street segments stay on their owning island (361.4425ms)
+✔ island camera contains the arena, land gate and coast, and returning to overview retains exact player position (8.5322ms)
+✔ near view exposes only this island; secondary points expand on approach or explicit keyboard focus (7.1547ms)
+✔ terrain contains sea between coasts, while day/night roads and LIVE are independent (473.5064ms)
+✔ neutral upper-body sprite remains a separate aligned layer after moving to the new world (3.4407ms)
+✔ bay has a shared scale/light standard, 10 independent simulated visitors and five local SVG layers (5.1174ms)
+✔ Warriors boardwalk and Tidal have independent branches from the bridgehead plaza (6.7192ms)
+✔ away Warriors never trigger home crowd flow; home fixture shares scores and swaps glow/night eligibility (15.7665ms)
+✔ crowd moves continuously, turns, pauses and resumes without teleporting when a match mode changes (111.5569ms)
+✔ overview/reduced-motion/background crowd stays still; LIVE home leaves eight visible people (4.6968ms)
+✔ 60-seat regular matches policy numbers and expectation labels (40.4146ms)
+✔ 60-seat reserved matches policy numbers and expectation labels (0.3765ms)
+✔ 60-seat lottery matches policy numbers and expectation labels (0.5827ms)
+✔ shoot: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (85.8027ms)
+✔ five: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (52.9988ms)
+✔ wind: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (40.441ms)
+✔ bank: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (42.1868ms)
+✔ buzzer: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (55.1313ms)
+✔ dribble: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (82.8879ms)
+✔ pass: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (61.9698ms)
+✔ rebound: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (44.2232ms)
+✔ duel: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (91.3572ms)
+✔ memory: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (56.8005ms)
+✔ relay: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (66.5436ms)
+✔ rhythm: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (69.5993ms)
+✔ defense: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (44.9784ms)
+✔ maze: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (33.6072ms)
+✔ allround: unscored tutorial accepts controls, expires, and never transfers points to a fresh formal game (193.2176ms)
+✔ 36 acquired, optimized models have unique local paths, verified hashes and explicit licenses (335.9499ms)
+✔ website attribution covers every CC-BY author and links the original source (7.7432ms)
+✔ pixel, first 3D and imported-model photos preserve their distinct versions through local storage (115.2512ms)
+✔ actual Three.js GLTFLoader parses every optimized mesh, skin and animation track (739.2837ms)
+✔ 30 teams, 15 courts, 16 unique arena photo points and 3 separate encounter IDs (20.4046ms)
+✔ Taiwan date changes at UTC 16:00 independently of host timezone (43.3577ms)
+✔ same-day schedule is deterministic; every star appears once per 16 days without starvation (3.0474ms)
+✔ test date overrides work only on file and loopback URLs; public Pages always uses today (1.3372ms)
+✔ legacy v1 home album migrates without losing avatar, old content or unrelated policy progress (3.5475ms)
+✔ same star's home and encounter photos coexist, encounter retakes count once by star ID (1.0984ms)
+✔ old encounter snapshots retain clothes, location, date and export composition after a new day (8.0035ms)
+✔ all thirty NBA IDs comprise the original sixteen and fourteen requested additions, one island and arena each (218.0211ms)
+✔ Knicks to Nets uses its 130-world-unit short bridge; Warriors to Rockets crosses regions on the southern branch (10.3434ms)
+✔ four priority island cameras contain their shores and bridgeheads; overview never changes arrival position (20.3032ms)
+✔ all thirty teams are searchable by Chinese, English, abbreviation, city and ID without changing stored data (22.2178ms)
+✔ fourteen city impressions have distinct original geometry, day/night assets and neutral-walled arena variants (73.5789ms)
+✔ one confirmed event may have two island entrances but keeps one canonical read record, including reload and old saves (7.7694ms)
+✔ both reserved pairings have four reachable coordinates but no public content, hints, book rows or mark permission (21.5004ms)
+✔ fifteen explicitly simulated fixtures cover each team once and only the current home glows (1.9015ms)
+✔ 8 districts partition 30 NBA arenas, 15 unchanged court/game IDs and 3 encounters (5.0621ms)
+✔ island -> west district -> Warriors venue -> original district -> island retains selection (2.5537ms)
+✔ all district/venue camera frames are bounded, preserve aspect and round-trip world coordinates (18.0744ms)
+✔ overview labels are sparse; district names open up, selected label always has priority (26.7245ms)
+✔ district framing contains every assigned landmark including its full building/button bounds (0.9563ms)
+✔ all destinations are connected by the visible road graph including bridge edges (7479.5945ms)
+✔ walker follows roads, arrives exactly and stops; camera overview never changes player position (5.7961ms)
+✔ retargeting starts at current location, cancels obsolete route tokens and honors latest destination (8.2931ms)
+✔ reduced-motion snaps every destination, while daily encounters still require actual arrival (108.4702ms)
+✔ scene theme has no authority over simulated home glow or saved photo night eligibility (0.7192ms)
+✔ avatar options are finite, cover 16 jerseys and reject injected option values (12.4151ms)
+✔ draft preview, reset and randomize never apply until save; reload restores the saved avatar (1.7037ms)
+✔ unavailable or quota-limited storage still supports this-page dress-up and album (4.1265ms)
+✔ malformed storage is isolated from valid avatar data and does not block future saves (0.7621ms)
+✔ 16 unique star stations map to 16 existing NBA arenas and local original assets (314.685ms)
+✔ Warriors away at Lakers permits only Lakers night lighting; general photos always work (47.4627ms)
+✔ one collection per team replaces a retake, 16 teams cap progress at 16 (3.8333ms)
+✔ collection keeps capture-time appearance, pose, background and date after dress-up (15.1574ms)
+✔ invalid teams, prototype keys, star mismatches and malformed records cannot enter album (1.5342ms)
+✔ photo SVG embeds player, star, arena and escaped captions without external resources (21.4588ms)
+✔ PNG exporter sends a self-contained SVG to Canvas and requests a 960x640 PNG (4.604ms)
+✔ PNG load and canvas failures reject cleanly for the UI to report (7.4879ms)
+✔ fictional 31st team stays separate from 30 real IDs, 15 court IDs and 30 unique city interpretations (3.3035ms)
+✔ team validation rejects missing names, invalid initials and duplicate/non-numeric numbers (2.5607ms)
+✔ validation issues identify the editable field for blank names, invalid initials and duplicate roster numbers (0.7269ms)
+✔ logo templates and jersey colors are bounded; user names remain escaped text in vector output (1.1681ms)
+✔ save, edit, reload and blocked storage preserve this-page state and do not touch old keys (2.0106ms)
+✔ lineup, opponent, tactics validation prevents impossible matches (1.218ms)
+✔ wall-clock shot and defense windows are independent of frame rate or viewport (2.063ms)
+✔ four meaningful key turns affect final score, deterministic seed/roster/tactics and no action after end (3.3199ms)
+✔ roster and offensive tactics affect the seeded simulation without changing original NBA records (1.8101ms)
+✔ win, loss, ties all award declared amounts; settlement/reload cannot double-credit an ID (508.7891ms)
+✔ active match snapshot survives edits and old collection keys never enter franchise migrations (1.9088ms)
+✔ 42 reserved history contracts publish no unverified event and memorials cannot link to games (5.8156ms)
+✔ custom island uses shared road graph without extending the official team array (169.4187ms)
+✔ 30 arena IDs, 16 photo points, 3 encounters, 15 distinct court/game pairs and geographic relations (5.8338ms)
+✔ all map landmark rectangles remain inside the shared viewBox and do not cover each other (2.1206ms)
+✔ shoot: start, finite timeout, immutable final score and reset (5.8375ms)
+✔ five: start, finite timeout, immutable final score and reset (0.8968ms)
+✔ wind: start, finite timeout, immutable final score and reset (1.1895ms)
+✔ bank: start, finite timeout, immutable final score and reset (0.85ms)
+✔ buzzer: start, finite timeout, immutable final score and reset (0.8275ms)
+✔ dribble: start, finite timeout, immutable final score and reset (0.8698ms)
+✔ pass: start, finite timeout, immutable final score and reset (0.8444ms)
+✔ rebound: start, finite timeout, immutable final score and reset (0.9881ms)
+✔ duel: start, finite timeout, immutable final score and reset (0.9642ms)
+✔ memory: start, finite timeout, immutable final score and reset (0.7271ms)
+✔ relay: start, finite timeout, immutable final score and reset (0.5413ms)
+✔ rhythm: start, finite timeout, immutable final score and reset (0.5597ms)
+✔ defense: start, finite timeout, immutable final score and reset (2.0979ms)
+✔ maze: start, finite timeout, immutable final score and reset (0.4763ms)
+✔ allround: start, finite timeout, immutable final score and reset (1.5787ms)
+✔ shooting and five-point tour keep timing, cooldown and only advance on a make (1.3761ms)
+✔ wind gives identical 8 winds, supports aiming and limits attempts (3.0551ms)
+✔ bank uses ten indicated reflection zones; buzzer has 6 locked 5-second rounds and 2/3 points (6.8147ms)
+✔ dribble changes lanes, counts ten obstacles and adds exact collision penalties (10.9068ms)
+✔ passing has one chance per wave and rebound judges actual lane at landing (12.3665ms)
+✔ duel alternates 5 attacks each, computer is explicit, duplicate choices lock and online has no fake choices (2.2716ms)
+✔ memory shows before accepting input, grows routes and stops on a wrong answer (3.4946ms)
+✔ relay repeats failed steps, completes three waves and compares timeout progress (1.0329ms)
+✔ rhythm alternates fixed beats, awards combo bonuses and breaks combo on a wrong beat (10.4068ms)
+✔ defense punishes fake jumps and accepts only the real-shot reaction window (1.5155ms)
+✔ maze supports moving defenders, max steps and lower successful-route step ranking (8.5377ms)
+✔ allround uses five shots, five pass waves and five defense chances; awards match points per event (34.3043ms)
+✔ seed questions reproduce without sharing mutable state, and missing results never create fake opponents (5.4463ms)
+✔ legacy home album indexes by arena ID, and old encounter scene/name survive new lakeside scenery (67.1732ms)
+✔ incremental SQL seals moves, validates own/round/game/seed and has deterministic per-game comparison (4.9913ms)
+✔ every game ranks a winner, loser and exact tie using its own result rule (0.9524ms)
+✔ new Supabase RPC payloads carry round/game/seed and never allow a caller-supplied player identity (11.2353ms)
+✔ 30 Natural Earth city coordinates project into a non-overlapping geographic cartogram (12.5033ms)
+✔ every original facility ID has a finite entrance and connected new pedestrian route (315.416ms)
+✔ geographic cameras, repeated destination cancellation and collision solids share new coordinates (7.1699ms)
+✔ real 3D vehicle catalogue has seven distinct sports cars and two city vehicles (13.9071ms)
+✔ vehicle lanes stay separate from bridge walk and pause without hidden-time jumps (0.636ms)
+✔ v2 photo snapshots coexist with all historical artwork versions and saved outfits (10.354ms)
+✔ 30 unique NBA teams and 15 distinct courts, five per public zone (2.659ms)
+✔ landmark kinds route to separate data and reject invalid IDs (1.2894ms)
+✔ both team panels share home/away scores in all four states; only home arenas glow (5.6512ms)
+✔ game state changes do not mutate independent policy state (44.7023ms)
+✔ a future team with only landmark data safely defaults to no scheduled game (0.4864ms)
+✔ shooting rejects early, rapid and late shots and scores aim hits (0.7138ms)
+✔ 30 second game caps shots at 60 and restart resets time and score (0.5147ms)
+✔ online result resolves win, loss, draw, missing score and no contest from actual submissions (0.747ms)
+✔ join guard rejects duplicate, third player, expired and non-waiting rooms (0.5611ms)
+✔ court status uses only its real room summary and has a distinct disconnected state (0.7192ms)
+✔ invite links retain file and GitHub Pages subpaths and target the exact court (1.6638ms)
+✔ configuration accepts only public keys and never calls fetch without config (2.0975ms)
+✔ Supabase adapter uses anonymous Auth and own-score RPC without a caller-supplied player ID (3.1863ms)
+✔ SQL contract covers every RPC and all 15 court IDs; database execution remains pending (14.4085ms)
+✔ HTML assets and anchors resolve locally and beneath /nba-policy-island/ (37.2209ms)
+✔ seven presentation eras and three lighting phases never alter game rules (17.4302ms)
+✔ quality uses native CSS resolution, limited DPR and bounded detail cache (5.4854ms)
+✔ intro is ten seconds, clamped and immediately complete for reduced motion (4.6969ms)
+✔ six viewport sizes map the same normalized aim into one world (5.2873ms)
+✔ new photo artwork normalizes without replacing old outfits or photo versions (7.7411ms)
+✔ pointer action counts once, keyboard click works and pen/touch share the same action (47.4771ms)
+✔ pinch never becomes a tap; pointercancel and blur clear stale pointer state (13.8181ms)
+✔ render pacing holds 30 FPS across display rates and extra UI updates without catch-up bursts (0.9383ms)
+✔ five independent sourced events map to the five preserved islands, local art and walkable entrances (198.3307ms)
+✔ memorial is static and explicitly remembers all nine; contest remakes are optional and retain historical scores (0.5602ms)
+✔ read book requires explicit marking, deduplicates, reloads and never writes old avatar/photo/policy keys (21.2298ms)
+✔ blocked, malformed, unsupported or unknown memory records do not affect this-page reading (1.5423ms)
+✔ history hints require close range on that exact island and never appear in overview or from simulated scores (0.6813ms)
+✔ single-shot replay accepts one hit/miss, times out, restarts, cancels and supports static aim (0.6802ms)
+✔ a history visit preserves current list filter, matches, policy and all existing public-court IDs (0.6916ms)
+✔ six genuinely different stadium silhouettes cover all 30 arena IDs (196.5449ms)
+✔ harbor, park and roof have distinct court scenery and 15 game IDs stay paired (13.5671ms)
+✔ eight pedestrian silhouettes are used by the original ten people; day/night changes no route data (20.7458ms)
+✔ player layers use 16x24 cells, 8 directions and 4 distinguishable walking poses with stable feet (4.1409ms)
+✔ player clothing remains neutral regardless of saved team; roster settings and draft storage survive (2.7435ms)
+✔ saved vector-era photos remain vector; new captures snapshot pixel style without mutating the old album (47.4563ms)
+✔ new home, encounter and landmark photos embed pixel shapes and keep the public export self-contained (25.83ms)
+✔ pixel walk frames follow the existing graph, snap only display and stop on arrival or reduced motion (7.4842ms)
+✔ all 20 pixel landmarks, 18 car views and manifest asset pairs resolve with exact native grid sizes (106.3342ms)
+✔ regular: exact admission, revenue and goal results (51.9162ms)
+✔ reserved: exact admission, revenue and goal results (0.4479ms)
+✔ lottery: exact admission, revenue and goal results (0.4432ms)
+✔ only reserved passes both goals; no plan oversells or exceeds group registration (1.995ms)
+✔ lottery computes expectation from a shared pool, rather than a random sample (0.7301ms)
+✔ invalid plans are rejected and cannot modify the current choice (1.3533ms)
+✔ a trial is required before confirmation, and changing plans invalidates a stale result (0.6671ms)
+✔ retry preserves the confirmed decision and does not write a new save (0.3813ms)
+✔ reset clears this trial and choice, preserves saved completion, and requires a new choice (0.6929ms)
+✔ reload restores a confirmed decision; completion remains distinct from passing goals (0.8537ms)
+✔ malformed, foreign and unsupported saved data are ignored (0.6107ms)
+✔ unavailable storage never blocks calculation or in-page completion (0.6219ms)
+✔ 20 unique independent sights, four reachable photo entrances; original relative day/night art exists (27.5761ms)
+✔ all four scenic destinations share the pedestrian graph and camera; route cancellation honors final scenic destination (47.3331ms)
+✔ Warriors to bridge viewpoint traverses bridge-side walkway, then reaches bay pier without a vehicle lane (3.3175ms)
+✔ six distinct car silhouettes each have three original views, four parked and two closed cruise lanes (9.3694ms)
+✔ direction selects front, side and rear with mirroring; curves slow down without position jumps (10.8821ms)
+✔ only the nearby district animates; pause/reduced motion preserve exact position; night beams are independent of LIVE (4.0628ms)
+✔ four scenic photos inline the saved avatar, landmark background and escaped text; snapshots survive changing clothes (86.1232ms)
+✔ scenic PNG export uses existing self-contained SVG to Canvas contract without remote resources (1.8089ms)
+✔ district frames include the full 20 scenic silhouettes; scenery and traffic share the original world bounds (1.6788ms)
+✔ a bridge visitor uses the same side-walk coordinates and never walks on the vehicle lane (10.5813ms)
+✔ two team shops have four distinct merch types each, local pixel art and explicitly unavailable jersey IDs (14.8801ms)
+✔ shop doors use the island road graph, have non-overlapping building hot areas and retain cross-sea access (31.125ms)
+✔ first configurable grant is persisted once; zero is valid and later config changes do not refill (1.5586ms)
+✔ quantities are positive bounded integers; rejected adds, merges and updates leave all purchase data unchanged (2.2313ms)
+✔ shared cart merges by SKU across teams and reloads exact totals; removal and clear never touch wallet or collection (1.8168ms)
+✔ insufficient balance, empty cart and missing items give concrete errors and change no saved purchase state (1.0845ms)
+✔ checkout atomically deducts 280, collects both teams, clears the cart and cannot charge again after submit or reload (0.7874ms)
+✔ failed storage during checkout rolls back wallet, collection and cart; a retry succeeds only once (0.5312ms)
+✔ unavailable storage permits this-page cart edits but never reports a completed purchase or loses funds (0.7255ms)
+✔ malformed shopping data is not overwritten or rewarded again; unrelated avatar/photo/policy keys stay intact (0.8043ms)
+✔ prices always come from catalog; existing equipment stays separate when more collectibles are purchased (1.0455ms)
+✔ stale tabs cannot overwrite a newer shopping snapshot or submit its purchase a second time (0.5508ms)
+✔ shared controller reaches all original 30 arenas and 15 courts without changing IDs (283.3143ms)
+✔ new destination cancels old arrival and dialog/background pause preserves travel time (8.0282ms)
+✔ historical pixel and new 3D albums coexist, remain immutable after changing clothes (54.0787ms)
+✔ formal bootstrap enters 3D automatically with first-frame readiness, local imports and no 2D entry (4.1266ms)
+✔ smooth model modules cover 30 city features and have curved geometry and finite avatar options (356.7782ms)
+✔ detail LRU, raycast targets, home-only LIVE and night illumination remain independent (1162.9937ms)
+✔ thirty unique teams use thirty exact transparent PNG copies while all provided originals remain intact (143.3637ms)
+✔ visually audited Bulls/Cavaliers, Lakers/Clippers and Knicks/Nets keep distinct identity mappings (0.7551ms)
+✔ every logo resolves within both a local file folder and the GitHub Pages subpath with exact case (2.03ms)
+✔ roof anchors belong to arena pixel frames and near signs stay clear of each front door (2.0084ms)
+✔ 20/22px overview emblems fit nine map widths without overlapping one another, entrances or bridgeheads (18.1376ms)
+✔ eight small region tags sit on open water, outside roof emblems and road segments at mobile and desktop sizes (23.7609ms)
+✔ prototype shares all 30 island IDs, 15 game destinations and existing feature entrances (272.7041ms)
+✔ world/scene coordinates round-trip, cameras are independent of player position (8.8139ms)
+✔ prototype storage never writes original avatar, album, policy or shopping keys (1.9766ms)
+✔ mobile budgets, lazy detail selection and pause conditions are explicit (0.6758ms)
+✔ both cards share scores; only simulated home lights up; final retains score (0.9776ms)
+✔ classic scripts also initialize in browser order without CommonJS dependencies (45.9822ms)
+✔ all prototype HTML IDs, local references, 30 thumbnail hashes and GLB manifests resolve under Pages subpath (31.4109ms)
+✔ real GLTFLoader parses both imported meshes, normalized clones and tree instancing share cache (138.3531ms)
+✔ real scene geometry creates 30 coasts, only one visible detail, LRU eviction and independent night/LIVE layers (139.0834ms)
+✔ original iframe bridge targets existing UI IDs, gates arrival and unloads on close (4.5701ms)
+✔ prototype app event wiring boots on desktop/mobile substitutes, selects 30 teams and preserves feature return position (643.6518ms)
+✖ Bay uses one proximity action, retracts while walking and returns the matching target after arrival (124.305ms)
+✖ Bay proximity button and map Enter reuse the original shop action; repeated Enter is ignored (60.2244ms)
+✖ overview hover, focus and selection name the full team outside the roof without changing keyboard navigation (59.359ms)
+✖ only live simulated home arenas get overview corner tags; night and final never fabricate away LIVE (52.9688ms)
+✖ phone-sized badges resize to 20px, neighboring LA islands reuse one sign, and the observer cleans up on pagehide (55.0352ms)
+✖ all thirty search rows use stable lazy decorative logos from shared team data (55.1306ms)
+✖ selected cards and both scoreboard rows resolve the correct home and away logos across thirty teams and game states (44.6767ms)
+✖ overview keeps thirty roof logos; one same emblem becomes the local sign and returning retains position (42.9741ms)
+✖ store headers, cross-team cart rows and memory team fields share the same decorative logo renderer (42.2541ms)
+✖ a failed team image exposes the abbreviation in the same reserved frame and a load restores the image (48.625ms)
+✖ shops require walking to the door, support keyboard opening and keep the existing camera and island position (44.6069ms)
+✖ Warriors purchase selection survives the cross-island walk to Lakers and both teams share the saved cart (56.086ms)
+✖ cart container delegates nested dynamic update/remove buttons once and recalculates totals without charging (49.1474ms)
+✖ invalid shop and cart quantities are rejected by submit validation while the prior saved cart and balance remain (57.3115ms)
+✖ insufficient funds and empty cart display exact reasons and never deduct coins or drop merchandise (54.8788ms)
+✖ successful submit collects both teams, saves 920 coins across refresh and never equips or alters the fan (48.2135ms)
+✖ failed local storage write during checkout preserves visible cart, coins, collection and the stored snapshot (55.6162ms)
+✖ thirty-island overview exposes regions first, then only the selected region team names (55.078ms)
+✖ team search finds all thirty Chinese names plus English, abbreviation and city; clear restores all teams (56.5142ms)
+✖ Knicks to Nets then old Warriors to Rockets arrive via new navigation and preserve player position on overview (45.7841ms)
+✖ two scene entrances share one read decision in a supplied catalog; unverified production placeholders stay hidden (42.9983ms)
+✖ memory hints stay off overview; optional memorial reading does not mark until explicit save and reload (44.2833ms)
+✖ memory latest travel cancels stale readers; keyboard focus only moves camera until activation (59.7387ms)
+✖ memory static aim gives hit without movement, repeat ignored, and close/background clean timers (59.4165ms)
+✖ competitive history is labeled recreation; all four match states preserve memorial and stored read progress (52.3826ms)
+✖ camera controls cover island, district and venue, returning without moving the saved fan (47.5192ms)
+✖ walking gates encounter reveal until arrival, supports map actor and shares one loop with nearby pedestrians (45.8557ms)
+✖ latest destination cancels travel; overview during walking stays full-island after arrival (41.5036ms)
+✖ day/night lighting stays enabled after final without changing away glow, photo rules or policy (38.1287ms)
+✖ mobile-compatible roof directory locates the exact venue and starts its dedicated game (38.2609ms)
+✖ overview focus keeps the full island and names its arena; activation still visits directly in reduced motion (52.0527ms)
+✖ saving clothes during travel updates shared avatar without teleporting or restarting the route (39.4334ms)
+✖ enabling reduced motion during a trip snaps to the target and clears travel animation timer (39.3929ms)
+✖ first screen hides station/directory; arrival opens a panel and close returns to the same district (42.1293ms)
+✖ bay uses one loop, preserves crowd positions at night, pauses offscreen/background and supports static reduced motion (39.425ms)
+✖ home-fixture entrance/exit crowd, arena glow and night photo permission agree without changing stored policy (41.5495ms)
+✖ scrolling the map out of the viewport pauses pedestrian work and resumes without advancing hidden time (37.7946ms)
+✖ policy seat display follows only the latest calculation, labels lottery expectation and clears on reset (41.6705ms)
+✖ an unscored shot tutorial starts a fresh full 30-second practice and cannot submit a score (41.5277ms)
+✖ all 15 tutorials can be skipped; changing courts or leaving clears their interval and controls (40.411ms)
+✖ tutorial deadline never shows a scored result and still allows formal start (41.4216ms)
+✖ district encounter clue hides identity; continue-island closes the photo and preserves collection/location (34.4974ms)
+✖ app builds 48 named keyboard-operable HTML buttons aligned to island coordinates (34.6324ms)
+✖ all 30 arenas and 15 public courts open the correct distinct panel (35.4501ms)
+✖ landmark Enter/Space handlers, shared directory entrances and focus target work in event stubs (39.6862ms)
+✖ home and away panels share scoreboard; LIVE glow stops on final score (39.2536ms)
+✖ existing policy save survives new island, game filters and public court selection (40.1839ms)
+✖ policy trial and confirmation remain functional inside Warriors panel (37.2006ms)
+✖ policy table highlights only a calculated plan; reset clears the trial while keeping completion (40.7761ms)
+✖ public-court optgroups and select stay in sync with every map and directory choice (37.094ms)
+✖ map and panel scoreboards agree, use a semantic start time and distinguish away Warriors (38.7672ms)
+✖ unconfigured multiplayer has disabled invitation actions, no room and zero network calls (33.4354ms)
+✖ all 15 courts can start the shared practice, with time limit and restart (37.1959ms)
+✖ audio is opt-in, successful shots and final buzzer play once, while held Space is ignored (36.9231ms)
+✖ leaving practice, changing landmark and hiding the page clear the active timer (42.509ms)
+✖ an audio playback rejection preserves the hit score and visual feedback (34.1135ms)
+✖ required three-stop demonstration finishes Lakers game, reserved policy and a harbor practice (39.4365ms)
+✖ wardrobe previews drafts but applies the shared map avatar only after saving, then reloads (47.2818ms)
+✖ each NBA arena opens its real station data and point before photo mode; public courts do not (43.8706ms)
+✖ dress up, find Curry, capture, collect, download fixture and review unchanged old photo after changing clothes (36.7025ms)
+✖ night option follows live home arena, while an archived Lakers night photo survives final status (33.0195ms)
+✖ photo camera badge, Warriors policy badge and home-game glow remain independent across states (37.7705ms)
+✖ blocked localStorage shows a notice while this-page avatar, photos and collection still work (36.5581ms)
+✖ practice result uses the same saved avatar and nickname, ignores unsaved clothing (34.0367ms)
+✖ encounter map and mobile directory route to a third panel, revealing identity only after visiting and clicking (37.4517ms)
+✖ legacy home collection and a new encounter coexist through download, next-day rotation and reload (81.8909ms)
+✖ Taiwan midnight updates the visited place and invalidates an uncaptured yesterday encounter (52.7532ms)
+✖ local date form cycles star and location, while public date controls cannot override today (53.0834ms)
+✖ friend-room UI flow with a backend fixture: create, duplicate, ready, timed result and rematch (47.3464ms)
+✖ court controls route keyboard, range drag and touch/button actions to the selected dedicated game (34.1988ms)
+✖ dribble, rhythm and computer duel expose distinct controls; held keys never multiply actions (34.2836ms)
+✖ memory input is disabled during demonstration and allround changes active control families (34.26ms)
+✖ new room submits game ID, common seed and structured result; rematch cannot use prior round (35.1128ms)
+✖ friend duel UI never invents opponent choices and reveals only backend-provided completed turns (38.3696ms)
+✖ configured rooms remain disabled until backend confirms the games-v2 capability (33.4937ms)
+✖ 20 scenery directory entries inspect 16 views without moving and walk to four real photo entrances (42.0272ms)
+✖ scenic photo waits for arrival, snapshots saved clothes and downloads through existing PNG UI without altering albums (33.6884ms)
+✖ cars use the one shared loop, heading lights survive final score and pause on overview, hidden page and reduced motion (32.2122ms)
+✖ scenic night artwork and PNG background change independently from venue LIVE eligibility (35.4114ms)
+✖ pixel map models and eight-direction player frames share the original navigation and one animation timer (35.4015ms)
+✖ pixel NPCs expose eight models, idle frames stay still and background preserves sprite state (38.5856ms)
+✖ team-island UI navigates Warriors across sea bridges to Lakers, enters the arena and returns without teleporting (34.4356ms)
+✖ overview team names expose only home LIVE; keyboard expands a secondary sight without moving the fan (33.907ms)
+✔ four preserved facilities occupy distinct upper-left, lower-right, bridgehead and lower-left plots (12.8015ms)
+✔ every Bay pavement edge clears building/hoop/bench solids with the actual player foot radius (20.5135ms)
+✔ live camera contains all four complete facilities and bridge landing; overview never moves the player (4.3885ms)
+✔ proximity exposes exactly the nearest available target, retracts on leaving, travel or overview (4.2894ms)
+✔ latest-click cancellation arrives at the new facility, with no obsolete route completion (3.2285ms)
+✔ NPCs yield to the player, never teleport across a loop, and freeze for reduced motion/background (42.5624ms)
+✔ parked P1 and decorative foreground leave the pier entrance and boat silhouette separate (0.924ms)
+✔ arena and shop have separate visible pixel silhouettes and non-overlapping polygon hit regions (22.5282ms)
+ℹ tests 312
+ℹ suites 0
+ℹ pass 229
+ℹ fail 83
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8023.6049
+
+✖ failing tests:
+
+test at tests\ui.test.cjs:47:1
+✖ Bay uses one proximity action, retracts while walking and returns the matching target after arrival (124.305ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:48:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.start (node:internal/test_runner/test:1096:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17)
+
+test at tests\ui.test.cjs:53:1
+✖ Bay proximity button and map Enter reuse the original shop action; repeated Enter is ignored (60.2244ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:54:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:59:1
+✖ overview hover, focus and selection name the full team outside the roof without changing keyboard navigation (59.359ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:60:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:65:1
+✖ only live simulated home arenas get overview corner tags; night and final never fabricate away LIVE (52.9688ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:66:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:71:1
+✖ phone-sized badges resize to 20px, neighboring LA islands reuse one sign, and the observer cleans up on pagehide (55.0352ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:72:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:77:1
+✖ all thirty search rows use stable lazy decorative logos from shared team data (55.1306ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:78:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:83:1
+✖ selected cards and both scoreboard rows resolve the correct home and away logos across thirty teams and game states (44.6767ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:84:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:89:1
+✖ overview keeps thirty roof logos; one same emblem becomes the local sign and returning retains position (42.9741ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:90:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:95:1
+✖ store headers, cross-team cart rows and memory team fields share the same decorative logo renderer (42.2541ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:96:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:100:1
+✖ a failed team image exposes the abbreviation in the same reserved frame and a load restores the image (48.625ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:101:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:107:1
+✖ shops require walking to the door, support keyboard opening and keep the existing camera and island position (44.6069ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:108:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:110:1
+✖ Warriors purchase selection survives the cross-island walk to Lakers and both teams share the saved cart (56.086ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:111:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:114:1
+✖ cart container delegates nested dynamic update/remove buttons once and recalculates totals without charging (49.1474ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:115:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:118:1
+✖ invalid shop and cart quantities are rejected by submit validation while the prior saved cart and balance remain (57.3115ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:119:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:122:1
+✖ insufficient funds and empty cart display exact reasons and never deduct coins or drop merchandise (54.8788ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:123:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:125:1
+✖ successful submit collects both teams, saves 920 coins across refresh and never equips or alters the fan (48.2135ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:126:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:129:1
+✖ failed local storage write during checkout preserves visible cart, coins, collection and the stored snapshot (55.6162ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:130:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:132:1
+✖ thirty-island overview exposes regions first, then only the selected region team names (55.078ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:133:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:137:1
+✖ team search finds all thirty Chinese names plus English, abbreviation and city; clear restores all teams (56.5142ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:138:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:142:1
+✖ Knicks to Nets then old Warriors to Rockets arrive via new navigation and preserve player position on overview (45.7841ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:143:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:147:1
+✖ two scene entrances share one read decision in a supplied catalog; unverified production placeholders stay hidden (42.9983ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:148:317)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:152:1
+✖ memory hints stay off overview; optional memorial reading does not mark until explicit save and reload (44.2833ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:153:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:157:1
+✖ memory latest travel cancels stale readers; keyboard focus only moves camera until activation (59.7387ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:158:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:161:1
+✖ memory static aim gives hit without movement, repeat ignored, and close/background clean timers (59.4165ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:162:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:165:1
+✖ competitive history is labeled recreation; all four match states preserve memorial and stored read progress (52.3826ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:166:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:170:1
+✖ camera controls cover island, district and venue, returning without moving the saved fan (47.5192ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:171:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:177:1
+✖ walking gates encounter reveal until arrival, supports map actor and shares one loop with nearby pedestrians (45.8557ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:178:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:185:1
+✖ latest destination cancels travel; overview during walking stays full-island after arrival (41.5036ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:186:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:192:1
+✖ day/night lighting stays enabled after final without changing away glow, photo rules or policy (38.1287ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:193:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:198:1
+✖ mobile-compatible roof directory locates the exact venue and starts its dedicated game (38.2609ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:199:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:202:1
+✖ overview focus keeps the full island and names its arena; activation still visits directly in reduced motion (52.0527ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:203:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:206:1
+✖ saving clothes during travel updates shared avatar without teleporting or restarting the route (39.4334ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:207:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:212:1
+✖ enabling reduced motion during a trip snaps to the target and clears travel animation timer (39.3929ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:213:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:216:1
+✖ first screen hides station/directory; arrival opens a panel and close returns to the same district (42.1293ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:217:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:222:1
+✖ bay uses one loop, preserves crowd positions at night, pauses offscreen/background and supports static reduced motion (39.425ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:223:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:229:1
+✖ home-fixture entrance/exit crowd, arena glow and night photo permission agree without changing stored policy (41.5495ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:230:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:235:1
+✖ scrolling the map out of the viewport pauses pedestrian work and resumes without advancing hidden time (37.7946ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:236:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:238:1
+✖ policy seat display follows only the latest calculation, labels lottery expectation and clears on reset (41.6705ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:239:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:243:1
+✖ an unscored shot tutorial starts a fresh full 30-second practice and cannot submit a score (41.5277ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:244:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:248:1
+✖ all 15 tutorials can be skipped; changing courts or leaving clears their interval and controls (40.411ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:249:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:252:1
+✖ tutorial deadline never shows a scored result and still allows formal start (41.4216ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:253:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:255:1
+✖ district encounter clue hides identity; continue-island closes the photo and preserves collection/location (34.4974ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:256:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:259:1
+✖ app builds 48 named keyboard-operable HTML buttons aligned to island coordinates (34.6324ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:260:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:264:1
+✖ all 30 arenas and 15 public courts open the correct distinct panel (35.4501ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:265:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:269:1
+✖ landmark Enter/Space handlers, shared directory entrances and focus target work in event stubs (39.6862ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:270:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:274:1
+✖ home and away panels share scoreboard; LIVE glow stops on final score (39.2536ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:275:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:279:1
+✖ existing policy save survives new island, game filters and public court selection (40.1839ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:280:124)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:286:1
+✖ policy trial and confirmation remain functional inside Warriors panel (37.2006ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:287:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:290:1
+✖ policy table highlights only a calculated plan; reset clears the trial while keeping completion (40.7761ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:291:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:303:1
+✖ public-court optgroups and select stay in sync with every map and directory choice (37.094ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:304:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:309:1
+✖ map and panel scoreboards agree, use a semantic start time and distinguish away Warriors (38.7672ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:310:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:319:1
+✖ unconfigured multiplayer has disabled invitation actions, no room and zero network calls (33.4354ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:320:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:322:1
+✖ all 15 courts can start the shared practice, with time limit and restart (37.1959ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:323:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:330:1
+✖ audio is opt-in, successful shots and final buzzer play once, while held Space is ignored (36.9231ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:331:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:340:1
+✖ leaving practice, changing landmark and hiding the page clear the active timer (42.509ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:341:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:347:1
+✖ an audio playback rejection preserves the hit score and visual feedback (34.1135ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:348:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:354:1
+✖ required three-stop demonstration finishes Lakers game, reserved policy and a harbor practice (39.4365ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:355:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:361:1
+✖ wardrobe previews drafts but applies the shared map avatar only after saving, then reloads (47.2818ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:362:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:372:1
+✖ each NBA arena opens its real station data and point before photo mode; public courts do not (43.8706ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:373:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:381:1
+✖ dress up, find Curry, capture, collect, download fixture and review unchanged old photo after changing clothes (36.7025ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:382:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:393:1
+✖ night option follows live home arena, while an archived Lakers night photo survives final status (33.0195ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:394:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:400:1
+✖ photo camera badge, Warriors policy badge and home-game glow remain independent across states (37.7705ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:401:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:407:1
+✖ blocked localStorage shows a notice while this-page avatar, photos and collection still work (36.5581ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:408:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:412:1
+✖ practice result uses the same saved avatar and nickname, ignores unsaved clothing (34.0367ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:413:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:418:1
+✖ encounter map and mobile directory route to a third panel, revealing identity only after visiting and clicking (37.4517ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:419:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:428:1
+✖ legacy home collection and a new encounter coexist through download, next-day rotation and reload (81.8909ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:430:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:439:1
+✖ Taiwan midnight updates the visited place and invalidates an uncaptured yesterday encounter (52.7532ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:441:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:446:1
+✖ local date form cycles star and location, while public date controls cannot override today (53.0834ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:447:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:452:1
+✖ friend-room UI flow with a backend fixture: create, duplicate, ready, timed result and rematch (47.3464ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:467:7)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:481:1
+✖ court controls route keyboard, range drag and touch/button actions to the selected dedicated game (34.1988ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:482:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:490:1
+✖ dribble, rhythm and computer duel expose distinct controls; held keys never multiply actions (34.2836ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:491:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:497:1
+✖ memory input is disabled during demonstration and allround changes active control families (34.26ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:498:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:502:1
+✖ new room submits game ID, common seed and structured result; rematch cannot use prior round (35.1128ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:508:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:513:1
+✖ friend duel UI never invents opponent choices and reveals only backend-provided completed turns (38.3696ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:519:56)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:525:1
+✖ configured rooms remain disabled until backend confirms the games-v2 capability (33.4937ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:527:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:530:1
+✖ 20 scenery directory entries inspect 16 views without moving and walk to four real photo entrances (42.0272ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:531:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:536:1
+✖ scenic photo waits for arrival, snapshots saved clothes and downloads through existing PNG UI without altering albums (33.6884ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:537:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:540:1
+✖ cars use the one shared loop, heading lights survive final score and pause on overview, hidden page and reduced motion (32.2122ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:541:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:545:1
+✖ scenic night artwork and PNG background change independently from venue LIVE eligibility (35.4114ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:546:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:548:1
+✖ pixel map models and eight-direction player frames share the original navigation and one animation timer (35.4015ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:549:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:552:1
+✖ pixel NPCs expose eight models, idle frames stay still and background preserves sprite state (38.5856ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:553:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:555:1
+✖ team-island UI navigates Warriors across sea bridges to Lakers, enters the arena and returns without teleporting (34.4356ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:556:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+
+test at tests\ui.test.cjs:560:1
+✖ overview team names expose only home LIVE; keyboard expands a secondary sight without moving the fan (33.907ms)
+  script.js:710
+      document.body.dataset.bootState="error";
+                    ^
+
+  TypeError: Cannot read properties of undefined (reading 'dataset')
+      at script.js:710:19
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at boot (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:41:677)
+      at TestContext.<anonymous> (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\ui.test.cjs:561:13)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)

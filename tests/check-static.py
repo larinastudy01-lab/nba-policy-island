@@ -51,7 +51,7 @@ for ref in page.refs:
         assert ref[1:] in page.ids, ref
     else:
         assert ref.startswith("./"), ref
-        assert (ROOT / ref).is_file(), ref
+        assert (ROOT / urlparse(ref).path).is_file(), ref
         assert urlparse(urljoin("https://example.github.io/nba-policy-island/", ref)).path.startswith("/nba-policy-island/"), ref
 svg = ET.parse(ROOT / "assets/island-map.svg").getroot()
 assert svg.attrib["viewBox"] == "0 0 1600 1000"
@@ -61,7 +61,7 @@ for node in svg.iter():
     for attr in ("href", "{http://www.w3.org/1999/xlink}href"):
         if attr in node.attrib:
             assert node.attrib[attr].startswith("#") and node.attrib[attr][1:] in svg_ids
-for file in (ROOT / "style.css", ROOT / "assets/policy.css", ROOT / "assets/fan.css", ROOT / "assets/games.css", ROOT / "assets/explorer.css", ROOT / "assets/bay.css", ROOT / "assets/scenery.css", ROOT / "assets/pixel.css", ROOT / "assets/archipelago.css", ROOT / "assets/memory.css", ROOT / "assets/shop.css", ROOT / "assets/team-logo.css", ROOT / "assets/warriors-bay.css"):
+for file in (ROOT / "style.css", ROOT / "assets/policy.css", ROOT / "assets/fan.css", ROOT / "assets/games.css", ROOT / "assets/explorer.css", ROOT / "assets/bay.css", ROOT / "assets/scenery.css", ROOT / "assets/pixel.css", ROOT / "assets/archipelago.css", ROOT / "assets/memory.css", ROOT / "assets/shop.css", ROOT / "assets/team-logo.css", ROOT / "assets/warriors-bay.css", ROOT / "assets/world-entry.css"):
     css = file.read_text(encoding="utf-8-sig")
     css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
     css = re.sub(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*' ''', "", css, flags=re.X)

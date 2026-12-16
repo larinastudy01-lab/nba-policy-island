@@ -142,7 +142,7 @@ test("HTML assets and anchors resolve locally and beneath /nba-policy-island/",(
   for(const [,ref] of html.matchAll(/\b(?:href|src)="([^"]+)"/g)){
     if(ref.startsWith("data:"))continue;
     if(ref.startsWith("#")){assert.ok(ids.includes(ref.slice(1)),ref);continue;}
-    assert.ok(ref.startsWith("./"),ref);assert.ok(fs.existsSync(path.join(root,ref)),ref);assert.ok(new URL(ref,"https://example.github.io/nba-policy-island/").pathname.startsWith("/nba-policy-island/"));
+    assert.ok(ref.startsWith("./"),ref);assert.ok(fs.existsSync(path.join(root,ref.split(/[?#]/)[0])),ref);assert.ok(new URL(ref,"https://example.github.io/nba-policy-island/").pathname.startsWith("/nba-policy-island/"));
   }
   assert.doesNotMatch(html,/\son\w+=/i);assert.ok(html.includes('id="policy-challenge"'));
   assert.ok(html.includes("多倫多暴龍"));assert.ok(html.includes("30／30"));

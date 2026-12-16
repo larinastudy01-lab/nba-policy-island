@@ -38,6 +38,8 @@ function boot(initial={},adapterFixture=null,options={}){
   const motion=new Element("media");motion.matches=options.reducedMotion!==false;windowSurface.matchMedia=()=>motion;
   const downloads=[],revoked=[];class LocalURL extends URL{static createObjectURL(){return "blob:local-test-png";}static revokeObjectURL(value){revoked.push(value);}}
   const context=vm.createContext({document,window:windowSurface,navigator:{},URL:LocalURL,atob,Date:ClockDate,fetch:async()=>{fetchCalls++;throw new Error("Unexpected network");},setInterval:(callback,delay)=>{timers.set(++id,{callback,delay});return id;},clearInterval:id=>timers.delete(id)});
+  // Exercise shared game UI with an explicit startup adapter; real 3D boot is tested in Chrome.
+  context.NBAMapBoot={start:initialize=>initialize()};
   for(const file of ["assets/archipelago-core.js","assets/memory-core.js","assets/shop-config.js","assets/shop-core.js","assets/pixel-core.js","assets/pixel-tiles.js","assets/supabase-config.js","assets/games-core.js","assets/sights-core.js","assets/traffic-core.js","assets/island-core.js","assets/team-logo-ui.js","assets/explorer-core.js","assets/bay-scene.js","assets/practice-core.js","assets/policy-core.js","assets/online.js","assets/fan-core.js","assets/fan-ui.js","assets/games-ui.js","assets/explorer-ui.js","assets/memory-ui.js","assets/shop-ui.js","script.js"]){if(file==="script.js"&&adapterFixture)context.NBAOnline={createSupabaseAdapter:()=>adapterFixture};vm.runInContext(fs.readFileSync(path.join(root,file),"utf8"),context,{filename:file});if(file==="assets/shop-config.js"&&Object.hasOwn(options,"initialCoins"))context.NBA_SHOP_CONFIG={initialCoins:options.initialCoins};if(file==="assets/memory-core.js"&&options.memoryRecords){const api=context.NBAMemory,cat=api.createCatalog(options.memoryRecords);context.NBAMemory={...api,EVENTS:cat.events,ENTRANCES:cat.entrances,get:cat.get,getEntrance:cat.getEntrance,forEvent:cat.forEvent,createBook:storage=>api.createBook(storage,options.memoryRecords)};}}
   // timerCount 預設只計 50ms 投籃計時；可另指定 30000ms 檢查每日輪替計時。
   return {resizeMap(width){nodes.get("island-map").clientWidth=width;badgeResize();},badgeObserving:()=>badgeObserving,blockStorageWrites(value){options.storageWriteBlocked=value;},startPractice(withTutorial=false){nodes.get("practice-start").emit("click");if(!withTutorial&&!nodes.get("tutorial-controls").hidden)nodes.get("tutorial-skip").emit("click");},ready(){nodes.get("ready-toggle").emit("click");if(!nodes.get("tutorial-controls").hidden)nodes.get("tutorial-skip").emit("click");},mapVisibility(isIntersecting){intersection([{isIntersecting}]);},visibility(hidden){document.hidden=hidden;for(const cb of docEvents.get("visibilitychange")||[])cb();},get(name){assert.ok(nodes.has(name),`Missing ${name}`);return nodes.get(name);},nodes,document,records,downloads,revoked,setPNGExporter:handler=>{context.NBAFan.exportPNG=handler;},network:()=>fetchCalls,now:()=>clock,timerCount:(delay=50)=>[...timers.values()].filter(item=>item.delay===delay).length,windowEvent:(name,extra)=>windowSurface.emit(name,extra),reduceMotion(value){motion.matches=value;motion.emit("change");},select(name,value){for(const input of inputs.filter(i=>i.name===name))input.checked=input.value===value;inputs.find(i=>i.name===name&&i.value===value).emit("change");},advance(ms){clock+=ms;for(const timer of [...timers.values()])timer.callback();}};
@@ -266,10 +268,10 @@ test("all 30 arenas and 15 public courts open the correct distinct panel",()=>{
   for(const team of C.TEAMS){app.get(`landmark-${team.id}`).emit("click");assert.equal(app.get("nba-panel").hidden,false);assert.equal(app.get("court-panel").hidden,true);assert.equal(app.get("panel-title").textContent,team.name);}
   for(const court of C.COURTS){app.get(`list-${court.id}`).emit("click");assert.equal(app.get("court-panel").hidden,false);assert.equal(app.get("nba-panel").hidden,true);assert.equal(app.get("panel-title").textContent,court.name);}
 });
-test("landmark Enter/Space handlers, quick entrances and focus target work in event stubs",()=>{
+test("landmark Enter/Space handlers, shared directory entrances and focus target work in event stubs",()=>{
   const app=boot();const event=app.get("landmark-bulls").emit("keydown",{key:"Enter"});assert.equal(event.defaultPrevented,true);assert.equal(app.get("panel-title").textContent,"芝加哥公牛");
   app.get("landmark-park-05").emit("keydown",{key:" "});assert.equal(app.get("panel-title").textContent,"環島花園");assert.equal(app.document.activeElement,app.get("panel-title"));
-  app.get("quick-nba").emit("click");assert.equal(app.get("panel-title").textContent,"金州勇士");app.get("quick-courts").emit("click");assert.equal(app.get("panel-title").textContent,"潮汐一號");
+  app.get("list-warriors").emit("click");assert.equal(app.get("panel-title").textContent,"金州勇士");app.get("list-harbor-01").emit("click");assert.equal(app.get("panel-title").textContent,"潮汐一號");
 });
 test("home and away panels share scoreboard; LIVE glow stops on final score",()=>{
   const app=boot();const home=app.get("team-game").innerHTML;app.get("landmark-lakers").emit("click");assert.equal(app.get("team-game").innerHTML,home);
@@ -314,10 +316,10 @@ test("map and panel scoreboards agree, use a semantic start time and distinguish
   const time=descendants(app.get("team-game")).find(node=>node.tagName==="TIME");
   assert.ok(time);assert.equal(time.getAttribute("datetime"),"11:00");assert.equal(time.textContent,"11:00");
   app.get("landmark-lakers").emit("click");assert.match(app.get("team-side").textContent,/主隊/);
-  app.get("quick-courts").emit("click");assert.equal(app.get("map-scoreboard").hidden,true);
+  app.get("list-harbor-01").emit("click");assert.equal(app.get("map-scoreboard").hidden,true);
 });
 test("unconfigured multiplayer has disabled invitation actions, no room and zero network calls",()=>{
-  const app=boot();app.get("quick-courts").emit("click");assert.equal(app.get("create-room").disabled,true);assert.equal(app.get("join-room").disabled,true);assert.equal(app.get("room-panel").hidden,true);assert.equal(app.get("room-players").innerHTML,"");assert.equal(app.network(),0);assert.match(app.get("online-badge").textContent,/尚未配置/);
+  const app=boot();app.get("list-harbor-01").emit("click");assert.equal(app.get("create-room").disabled,true);assert.equal(app.get("join-room").disabled,true);assert.equal(app.get("room-panel").hidden,true);assert.equal(app.get("room-players").innerHTML,"");assert.equal(app.network(),0);assert.match(app.get("online-badge").textContent,/尚未配置/);
 });
 test("all 15 courts can start the shared practice, with time limit and restart",()=>{
   const app=boot();
@@ -329,7 +331,7 @@ test("all 15 courts can start the shared practice, with time limit and restart",
 });
 test("audio is opt-in, successful shots and final buzzer play once, while held Space is ignored",()=>{
   const app=boot();assert.equal(app.get("sound-hit").plays||0,0);assert.equal(app.get("sound-end").plays||0,0);
-  app.get("quick-courts").emit("click");app.startPractice();app.advance(1300);
+  app.get("list-harbor-01").emit("click");app.startPractice();app.advance(1300);
   app.get("game-stage").emit("keydown",{code:"Space",key:" ",repeat:true});assert.equal(app.get("game-attempts").textContent,"0");
   app.get("shoot-button").emit("click");assert.equal(app.get("game-hits").textContent,"1");assert.equal(app.get("sound-hit").plays||0,0);
   app.get("sound-enabled").checked=true;app.get("sound-enabled").emit("change");app.advance(1200);app.get("shoot-button").emit("click");assert.equal(app.get("sound-hit").plays,1);
@@ -338,14 +340,14 @@ test("audio is opt-in, successful shots and final buzzer play once, while held S
   app.get("sound-enabled").checked=false;app.get("sound-enabled").emit("change");assert.ok(app.get("sound-end").pauses>0);assert.match(app.get("sound-status").textContent,/音效關閉/);
 });
 test("leaving practice, changing landmark and hiding the page clear the active timer",()=>{
-  const app=boot();app.get("quick-courts").emit("click");app.startPractice();assert.equal(app.timerCount(),1);
+  const app=boot();app.get("list-harbor-01").emit("click");app.startPractice();assert.equal(app.timerCount(),1);
   app.get("practice-leave").emit("click");assert.equal(app.timerCount(),0);assert.equal(app.get("play-court").hidden,true);
   app.startPractice();app.get("landmark-harbor-02").emit("click");assert.equal(app.timerCount(),0);assert.equal(app.get("play-court").hidden,true);
   app.startPractice();assert.equal(app.get("game-stage").dataset.scene,"harbor");app.windowEvent("pagehide");assert.equal(app.timerCount(),0);
   app.windowEvent("pageshow",{persisted:true});assert.equal(app.timerCount(),1);app.advance(62000);assert.equal(app.get("game-timer").textContent,"0.0");assert.equal(app.timerCount(),0);
 });
 test("an audio playback rejection preserves the hit score and visual feedback",async()=>{
-  const app=boot();app.get("quick-courts").emit("click");app.startPractice();
+  const app=boot();app.get("list-harbor-01").emit("click");app.startPractice();
   app.get("sound-enabled").checked=true;app.get("sound-enabled").emit("change");
   app.get("sound-hit").play=()=>Promise.reject(new Error("Playback blocked"));
   app.advance(1300);app.get("shoot-button").emit("click");await Promise.resolve();
@@ -411,7 +413,7 @@ test("blocked localStorage shows a notice while this-page avatar, photos and col
 });
 test("practice result uses the same saved avatar and nickname, ignores unsaved clothing",()=>{
   const app=boot();app.get("fan-nickname").value="結算球迷";app.get("fan-nickname").emit("input");app.get("fan-form").emit("submit");
-  app.get("fan-nickname").value="未儲存";app.get("fan-nickname").emit("input");app.get("quick-courts").emit("click");app.startPractice();app.advance(31000);
+  app.get("fan-nickname").value="未儲存";app.get("fan-nickname").emit("input");app.get("list-harbor-01").emit("click");app.startPractice();app.advance(31000);
   assert.equal(app.get("practice-fan-result").hidden,false);assert.match(app.get("practice-fan-caption").textContent,/結算球迷/);assert.doesNotMatch(app.get("practice-fan-avatar").innerHTML,/未儲存/);assert.equal(app.get("game-timer").textContent,"0.0");
 });
 
@@ -464,7 +466,7 @@ test("friend-room UI flow with a backend fixture: create, duplicate, ready, time
     restart:async()=>{room.round++;room.status="waiting";for(const p of players){p.ready=false;p.score=null;p.attempts=null;}return snapshot();}
   };
   const settle=()=>new Promise(resolve=>setImmediate(resolve));
-  app=boot({},adapter);await settle();app.get("quick-courts").emit("click");app.get("player-name").value="測試房主";
+  app=boot({},adapter);await settle();app.get("list-harbor-01").emit("click");app.get("player-name").value="測試房主";
   app.get("room-form").emit("submit");await settle();assert.equal(app.get("room-panel").hidden,false);assert.equal(app.get("room-start").disabled,true);assert.match(app.get("room-invite-value").value,/court=harbor-01&invite=/);
   app.get("invite-code").value=room.invite_code;app.get("join-room").emit("click");await settle();assert.match(app.get("lobby-notice").textContent,/已加入/);assert.equal(players.length,1);
   app.get("ready-toggle").emit("click");await settle();assert.equal(players[0].ready,false);assert.equal(app.get("tutorial-controls").hidden,false);assert.equal(submissions,0);
@@ -524,7 +526,7 @@ test("friend duel UI never invents opponent choices and reveals only backend-pro
 });
 test("configured rooms remain disabled until backend confirms the games-v2 capability",async()=>{
   const adapter={configured:true,connect:async()=>({id:"a"}),userId:()=>"a",capabilities:async()=>({version:1}),activity:async()=>{throw new Error("must not read rooms before capability");}};
-  const app=boot({},adapter);await new Promise(r=>setImmediate(r));app.get("quick-courts").emit("click");assert.equal(app.get("create-room").disabled,true);assert.equal(app.get("join-room").disabled,true);assert.match(app.get("lobby-notice").textContent,/games-v2.sql/);assert.equal(app.get("room-panel").hidden,true);
+  const app=boot({},adapter);await new Promise(r=>setImmediate(r));app.get("list-harbor-01").emit("click");assert.equal(app.get("create-room").disabled,true);assert.equal(app.get("join-room").disabled,true);assert.match(app.get("lobby-notice").textContent,/games-v2.sql/);assert.equal(app.get("room-panel").hidden,true);
 });
 
 test('20 scenery directory entries inspect 16 views without moving and walk to four real photo entrances',()=>{
