@@ -25,11 +25,14 @@ for p in OUT.rglob('*.log'):
 final = load(OUT/'reports/final/browser-report.json', {})
 public = load(OUT/'reports/public/browser-report.json', {})
 baseline = load(OUT/'reports/baseline/browser-report.json', {})
+initial_acceptance = load(OUT/'reports/attempts/pre-loading-fix/final/browser-report.json', final)
+initial_public = load(OUT/'reports/attempts/pre-loading-fix/public/browser-report.json', {})
+loading = load(OUT/'reports/loading-report.json', {})
 retest = load(OUT/'reports/retest/browser-report.json', {})
 fallback_retest = load(OUT/'reports/fallback-retest/browser-report.json', {})
 cases = final.get('cases', [])
 for supplement in [retest, fallback_retest]:
-    if supplement:
+    if supplement and supplement.get('startedAt','')>final.get('startedAt',''):
         ids = {c['id'] for c in supplement.get('cases', [])}
         cases = [c for c in cases if c['id'] not in ids] + supplement.get('cases', [])
 summary = {'passed': sum(c['status']=='passed' for c in cases), 'failed': sum(c['status']=='failed' for c in cases), 'notTested': 0}
@@ -40,12 +43,13 @@ url = 'https://larinastudy01-lab.github.io/nba-policy-island/'
 unit_text = read(OUT/'reports/regression/unit.log') if (OUT/'reports/regression/unit.log').exists() else ''
 unit = {k: int(m.group(1)) if (m := re.search(r'(?:ℹ |# )'+k+r' (\d+)', unit_text)) else None for k in ['tests', 'pass', 'fail', 'skipped']}
 legacy = {}
-suite_exits = load(OUT/'reports/regression/suite-exits.json', {})
+suite_exits = {**load(OUT/'reports/regression/unit-suite-exits.json',{}), **load(OUT/'reports/regression/browser-suite-exits.json',{}), **load(OUT/'reports/regression/suite-exits.json',{})}
+dump('reports/regression/suite-exits.json',suite_exits)
 for label, folder, filename in [('franchise','franchise','browser-report.json'),('opening','opening','opening-report.json'),('stylized','stylized','browser-report.json'),('performance','performance','performance-report.json')]:
     obj = load(OUT/f'reports/regression/{folder}/{filename}', {})
     legacy[label] = {'record': f'reports/regression/{folder}/{filename}', 'checks': len(obj.get('checks', [])), 'layouts': len(obj.get('layouts', [])), 'available': bool(obj), 'exitCode':suite_exits.get(label), 'status':'passed' if suite_exits.get(label)==0 else 'failed' if suite_exits.get(label) is not None else 'notVerified'}
 dump('reports/browser-report.json', {**final, 'cases': cases, 'summary': summary, 'sourceCommit': source_commit, 'note':'本機 Chrome 模擬；若有重測，保留首次報告於 final/，retest/ 為修正後同案結果。'})
-dump('reports/console-report.json', {**{k:sum([r.get(k,[]) for r in [final,retest,fallback_retest]],[]) for k in ['console','pageErrors','httpErrors','requestFailures']},'expectedFaultConsole':fallback_retest.get('expectedFaultConsole',[]),'note':'故意停用WebGL所產生的訊息獨立分類；不當作正常載入錯誤，也沒有抹除原文。'})
+dump('reports/console-report.json', {**{k:sum([r.get(k,[]) for r in [final,retest,fallback_retest]],[]) for k in ['console','pageErrors','httpErrors','requestFailures']},'expectedFaultConsole':sum([r.get('expectedFaultConsole',[]) for r in [final,retest,fallback_retest]],[]),'note':'故意停用WebGL所產生的訊息獨立分類；不當作正常載入錯誤，也沒有抹除原文。'})
 perf = load(OUT/'reports/regression/performance/performance-report.json', {})
 perf_rows = perf.get('performance', [])
 perf_summary = '\n'.join(f"{r.get('scenario')}：{r.get('fps',0):.2f} FPS，draw calls {r.get('drawCalls')}" for r in perf_rows if 'soak' not in r.get('scenario',''))
@@ -169,6 +173,13 @@ AI 建議 B：沿用原主選單與 memories 事件，介紹區加入「閱讀�
 真實前後圖：screenshots/improvements/issue02_before.png、issue02_after.png。
 
 Git 程式提交：{source_commit}。修改差異見 reports/source-change.diff。修改前與修改後均為當次 Chrome 原圖，未重建舊畫面。
+
+改善03：公開手機冷載的等待與備援
+首次公開375px測試未等到3D準備完成，原始錯誤為等待初始化逾時，畫面缺少可用的載入提示；平板與電腦當次通過。只記錄當次觀察，不推論所有網路都會發生。
+AI方案A：增加載入提示與手動向量入口；AI方案B：再加12秒準備期限，逾時自動向量備援，遲到模組不建立第二個renderer。
+本次AI工程實作B；學生採納原因待本人確認。index.html提供靜態提示，map-bootstrap.js處理手動／期限與單一renderer，w16-rwd.css沿用原色彩。
+修改前：screenshots/improvements/issue03_before.png為原公開失敗畫面複本。修改後：issue03_after.png為實際延遲網路時的載入提示。原公開2通過／1失敗紀錄保留於reports/attempts/pre-loading-fix/public/。
+重測：{json.dumps(loading.get('summary',{}),ensure_ascii=False)}；真正12秒等待、手動切換、遲到模組、單一畫布與儲存值保留，見reports/loading-report.json。
 '''
 write('change_log.txt','本次修改與重測紀錄\n\n'+improvement_text+'\n資料保護：原 30 隊、15 球場、20 街景、Three.js 模型／風格與 localStorage 鍵沒有刪除或改名；兩份未追蹤使用者提示詞不納入提交。回歸腳本只增加可設定的報告輸出路徑與模組路徑。')
 
@@ -294,7 +305,7 @@ write('test_report.txt',f'''W16 正式驗收報告
 15代表互動：reports/F01-F15_案例對照.md；原始案例含時間、尺寸、前置條件、步驟、預期與實際。
 
 本次程式測試：總數 {unit['tests']}，通過 {unit['pass']}，失敗 {unit['fail']}，略過 {unit['skipped']}。
-本機Chrome正式案例：通過 {summary['passed']}、失敗 {summary['failed']}。合併同案例重測後以最新結果顯示，首次失敗仍保留原始報告。首次完整驗收為{final.get('summary',{}).get('passed')}通過／{final.get('summary',{}).get('failed')}失敗；該失敗為F13腳本誤找不存在的獨立資料重讀按鈕，核對原碼後改驗收本機資料重新整理讀回，沒有新增即時API或降低既有測試標準。另加入取消草稿、錯誤值與快速雙擊測試。
+本機Chrome正式案例：通過 {summary['passed']}、失敗 {summary['failed']}。首次完整驗收為{initial_acceptance.get('summary',{}).get('passed')}通過／{initial_acceptance.get('summary',{}).get('failed')}失敗；該失敗是F13腳本誤找不存在的獨立資料重讀按鈕，核對原碼後改驗本機資料重新整理讀回。沒有新增即時API或降低既有測試標準。原始失敗保留於reports/attempts/pre-loading-fix/。
 舊stylized／performance手機腳本首次各有1筆操作逾時：未關閉既有W16自動主選單就點地圖設定。失敗log、報告及同版本重現畫面保留於reports/attempts/legacy-before-landing-fix/。修改測試前置動作為實際按「返回地圖」，所有原斷言保留，再重跑全套。最新退出碼見suite-exits.json，失敗沒有被刪除或忽略。
 未測試範圍共4類：實體手機平板、Safari、真人PK、不同GPU／弱網長時間效能；不把未測試算作通過。
 套件回歸：{json.dumps(legacy,ensure_ascii=False)}
@@ -302,7 +313,7 @@ Console error：{len([x for x in final.get('console',[]) if x['type']=='error'])
 故意停用WebGL的案例為預期故障注入，另列F15-WEBGL-FAIL，不將預期的WebGL建立失敗混稱正常載入錯誤。
 
 正常／邊界／錯誤：有效隊名與球員；空白隊名、重複背號；搜尋無結果；購物超額；四回合重複動作防護與一次發獎；重新整理存讀；投籃重開與離場；旋轉保存。具體範圍以原始案例及既有單元測試為準。
-兩項改善與同條件重測詳見 change_log.txt。前後截圖均為真實Chrome。
+三項改善與同條件重測詳見 change_log.txt。前後截圖均為真實Chrome。第三項來自公開手機冷載逾時，新增載入／手動／12秒備援測試：{json.dumps(loading.get('summary',{}),ensure_ascii=False)}。之後重跑完整程式與瀏覽器驗收。
 歷史2026/11/29的311項測試只保留為舊紀錄。本次baseline/unit.log是重新執行的修改前311項；regression/unit.log是修改後312項，不能相加當作不同功能數量。
 
 公開網站：{url}
