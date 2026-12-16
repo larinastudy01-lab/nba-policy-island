@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-17T01:40:48+08:00",
+  "sourceCommit": "b50add95ead9111262ffee36b059f5a7f1d81dc5",
+  "unit": {
+    "tests": 312,
+    "pass": 312,
+    "fail": 0,
+    "skipped": 0
+  },
+  "acceptance": {
+    "passed": 39,
+    "failed": 0,
+    "notTested": 0
+  },
+  "teams": 30,
+  "images": 219,
+  "public": {
+    "passed": 3,
+    "failed": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "http404": 0,
+    "sourceFilesMatched": 11
+  },
+  "pending": [
+    "學生反思與決策確認",
+    "原始老師版型轉填（若老師另要求）",
+    "HEART來源",
+    "NBA隊徽使用權",
+    "真機與Safari",
+    "真人PK未配置"
+  ]
+}

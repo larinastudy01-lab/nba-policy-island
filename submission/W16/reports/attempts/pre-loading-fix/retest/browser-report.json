@@ -1,0 +1,275 @@
+{
+  "startedAt": "2026-12-16T15:25:30.171Z",
+  "timezone": "Asia/Taipei",
+  "phase": "retest",
+  "scope": "local",
+  "commit": "16ddfcdd4413d19388f8f05058baaf302acdcf79",
+  "sourceSHA256": {
+    "index.html": "40d4f57053839e2480b67063b75cb7c4317a2263fb3e7558ececbe2679cb1a58",
+    "script.js": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+    "style.css": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+    "assets/franchise-ui.js": "b6096dbcb323da2e5224063805c7fb0b0d8158bc0b9d5574ebd447efe46de250",
+    "assets/w16-rwd.css": "1e964a16d1c64b00d288d39044f9f787d11b60263d72fa4c30c3e0e6bdad4ce3",
+    "assets/franchise-core.js": "914695fb33735c0fd8f7aafc1949ecadbc934dbdec848606db440faa081163a9",
+    "assets/map-bootstrap.js": "3dbe9d978895168c2774683e4a99f2a8109aa245f673ae563441f339f476aa03",
+    "assets/three-map/main.js": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5"
+  },
+  "environment": {
+    "platform": "win32",
+    "node": "v24.15.0",
+    "playwright": "1.64.1",
+    "physicalDevices": false,
+    "touch": "Chrome simulated pointer/touch; not physical iPhone/iPad/Android",
+    "browser": "158.0.8127.108"
+  },
+  "cases": [
+    {
+      "id": "F13",
+      "startedAt": "2026-12-16T15:25:33.210Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Save local team snapshot → reload page → reopen team → verify roster and avatar",
+      "expected": "Browser reload rereads saved fan/team data without losing existing keys; roster is a local snapshot",
+      "actual": {
+        "team": "資料重讀測試隊",
+        "players": 5,
+        "keysPreserved": 6,
+        "liveNBA": false,
+        "method": "browser reload; no separate reload-data button exists"
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T15:25:36.385Z"
+    },
+    {
+      "id": "EDGE-DRAFT-INVALID",
+      "startedAt": "2026-12-16T15:25:37.107Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Create valid → edit/cancel → reopen → invalid initials / number → verify stored snapshot",
+      "expected": "Unsaved edit cancels; malformed abbreviation and player number rejected without changing saved team",
+      "actual": "Cancelled draft discarded; malformed inputs rejected; saved snapshot intact",
+      "status": "passed",
+      "endedAt": "2026-12-16T15:25:38.014Z"
+    },
+    {
+      "id": "EDGE-RAPID-CANCEL",
+      "startedAt": "2026-12-16T15:25:38.014Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Championship → real double click → close → wait → resume → compare → settle",
+      "expected": "Double click records one turn; temporarily closing retains original match ID and countdown baseline",
+      "actual": {
+        "doubleClickTurns": 1,
+        "resumedId": "match-1797434738161-1687356476",
+        "countdownPreserved": true,
+        "settlements": 1
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T15:25:39.308Z"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:60462/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:60462/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [],
+  "performance": [
+    {
+      "scenario": "local-desktop-warriors",
+      "measuredAt": "2026-12-16T15:25:36.386Z",
+      "version": "journey-franchise-v2",
+      "firstFrameMs": 1775.7000000178814,
+      "modelsReadyMs": 2155.4000000059605,
+      "fps": 7.534659433393611,
+      "frameMsP95": 1091,
+      "drawCalls": 242,
+      "triangles": 283734,
+      "geometries": 502,
+      "textures": 18,
+      "jsHeapBytes": 155338643,
+      "errors": [],
+      "modelErrors": [],
+      "frames": 11,
+      "quality": "medium",
+      "activeDetails": 0,
+      "cachedDetails": 1,
+      "modelFiles": 5,
+      "renderer": "journey-franchise-v2",
+      "era": "new-generation",
+      "adaptiveLow": false,
+      "intro": {
+        "elapsed": 0,
+        "stage": 0,
+        "complete": false,
+        "active": false
+      },
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "teamId": "warriors",
+      "overview": false,
+      "theme": "day",
+      "position": {
+        "x": 677.630370424129,
+        "y": 1498.5079133864112,
+        "locationId": "warriors",
+        "targetId": "warriors",
+        "direction": "se",
+        "frame": 0,
+        "moving": false
+      },
+      "downloadedModels": {
+        "cached": 12,
+        "ids": [
+          "vinish-half-court",
+          "vinish-street-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-portable-shot-clock",
+          "vinish-ball-rack",
+          "innerscene-arena",
+          "poly-golden-gate",
+          "polyhaven-bench",
+          "vinish-wedge-supercar",
+          "vinish-security-guard"
+        ],
+        "failures": []
+      },
+      "vehicles": [],
+      "drive": {
+        "active": false,
+        "throttle": 0,
+        "x": 802.4921847659865,
+        "y": 1420.7448881314635,
+        "heading": 0.7859785820973025,
+        "view": "front",
+        "flip": false,
+        "corner": true,
+        "speed": 0,
+        "distance": 0
+      },
+      "visuals": {
+        "cached": 1,
+        "game": null,
+        "errors": [],
+        "gameFPS": null,
+        "gameAnimation": false
+      },
+      "placedModels": [],
+      "cityLandmarks": [
+        "city-warriors",
+        "city-lakers",
+        "city-clippers",
+        "city-kings",
+        "city-suns",
+        "city-blazers",
+        "city-jazz",
+        "city-nuggets",
+        "city-thunder",
+        "city-timberwolves",
+        "city-mavericks",
+        "city-rockets",
+        "city-spurs",
+        "city-grizzlies",
+        "city-pelicans",
+        "city-celtics",
+        "city-knicks",
+        "city-nets",
+        "city-sixers",
+        "city-raptors",
+        "city-bulls",
+        "city-bucks",
+        "city-pistons",
+        "city-pacers",
+        "city-cavaliers",
+        "city-hawks",
+        "city-hornets",
+        "city-heat",
+        "city-magic",
+        "city-wizards"
+      ],
+      "franchiseIsland": true,
+      "exploreLevel": "city",
+      "lighting": {
+        "night": false,
+        "phase": "day",
+        "lamps": false,
+        "live": [
+          "lakers",
+          "clippers",
+          "mavericks",
+          "celtics",
+          "spurs",
+          "suns",
+          "bucks",
+          "heat",
+          "nets",
+          "jazz",
+          "blazers",
+          "grizzlies",
+          "pistons",
+          "wizards",
+          "hornets"
+        ],
+        "beams": []
+      },
+      "encounterVisible": false,
+      "camera": {
+        "x": 94.74472730192866,
+        "z": 150.25779785718765,
+        "span": 112.68685145716557
+      },
+      "loopScheduled": false,
+      "paused": true,
+      "devicePixelRatio": 1,
+      "canvas": {
+        "width": 1440,
+        "height": 900
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "recordedAt": "2026-12-16T15:25:36.390Z"
+    }
+  ],
+  "base": "http://127.0.0.1:60462/nba-policy-island/",
+  "selectedCases": "F13,EDGE-DRAFT-INVALID,EDGE-RAPID-CANCEL",
+  "endedAt": "2026-12-16T15:25:39.584Z",
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "http404": 0
+  }
+}

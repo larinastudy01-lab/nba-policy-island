@@ -1,0 +1,160 @@
+{
+  "console": [
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 812,
+        "height": 375
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [],
+  "expectedFaultConsole": [
+    {
+      "width": 375,
+      "text": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+      "cause": "WebGL deliberately disabled in this test"
+    },
+    {
+      "width": 768,
+      "text": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+      "cause": "WebGL deliberately disabled in this test"
+    },
+    {
+      "width": 1440,
+      "text": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+      "cause": "WebGL deliberately disabled in this test"
+    }
+  ],
+  "note": "故意停用WebGL所產生的訊息獨立分類；不當作正常載入錯誤，也沒有抹除原文。"
+}

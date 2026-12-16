@@ -1,0 +1,22 @@
+本次重現方式（Windows PowerShell）
+node --test tests/*.test.cjs
+py -3 tests/check-static.py
+$env:NODE_PATH='既有 Playwright 所在 node_modules 目錄'
+$env:CHROME_PATH='C:/Program Files/Google/Chrome/Application/chrome.exe'
+node tests/w16-browser.cjs docs/w16/vector
+$env:MAP_MODE='three'
+node tests/w16-browser.cjs docs/w16/three
+Remove-Item Env:MAP_MODE
+node tests/w16-final-browser.cjs
+$env:ARTIFACT_DIR='submission/W16/reports/regression/franchise'
+node tests/franchise-browser.cjs
+$env:ARTIFACT_DIR='submission/W16/reports/regression/opening'
+node tests/franchise-opening.cjs
+$env:ARTIFACT_DIR='submission/W16/reports/regression/stylized'
+node tests/stylized-browser.cjs
+$env:ARTIFACT_DIR='submission/W16/reports/regression/performance'
+node tests/stylized-performance.cjs
+py -3 scripts/build-w16-submission.py
+
+以上測試使用獨立 Chrome context；只建立測試用 localStorage，不操作使用者原本的 Chrome 資料。
+如需重測公開版，見 tests/w16-public-browser.cjs；需確認目前已發布的是相同程式 SHA-256。

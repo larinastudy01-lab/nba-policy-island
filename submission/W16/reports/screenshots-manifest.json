@@ -1,0 +1,1754 @@
+[
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/mobile_landing_intercepted.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "f6c97c7db58febc297dc8855a5e9329915c005120f0b5c3fb3375d3c4d7a9122",
+    "modifiedAt": "2026-12-16T23:33:48+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/bulls-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "40bb8389317fc9cc4bf7cef23bb66ed60e1c3b394e8a481c7b956b9421f6c092",
+    "modifiedAt": "2026-12-16T23:31:54+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/lakers-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "a90271f36d90543aa92a4fa1dc511a868d07976c5900a70ad361a89c7af75091",
+    "modifiedAt": "2026-12-16T23:31:48+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/overview-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "7e3409d45da90208320b4c412c0d5a09fd27f5a981078d5f111573cb9bddd04e",
+    "modifiedAt": "2026-12-16T23:32:09+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/overview-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "a31401b1feda7569c73f7f47a10ce7aea99bd260eef4d4381835e0b5044f76c7",
+    "modifiedAt": "2026-12-16T23:32:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/warriors-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "436c0ed8685720fea6441e4023e20857685f1e07b58699cdbfd28055a49d5f8a",
+    "modifiedAt": "2026-12-16T23:31:41+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/warriors-final-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "c61df7ab3e4644e74ac1af5acffe6fff6c59535c9f0c9626315684b13ce0dd8f",
+    "modifiedAt": "2026-12-16T23:31:57+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/performance/warriors-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "aeb7fbb1d381135b459d4ef3e5038a0d42d30c896e8b05f17c6c9512e5065681",
+    "modifiedAt": "2026-12-16T23:31:56+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/bulls-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "711a38d7b38a18ee26064f5aa8604f6b2c45cab0121c474a6895a79cd20c206a",
+    "modifiedAt": "2026-12-16T23:28:42+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/golden-gate-photo.png",
+    "width": 960,
+    "height": 640,
+    "sha256": "f1581b56737c5d4772b786c146e541ee79b7effa42cea6cacee2b975539a79e0",
+    "modifiedAt": "2026-12-16T23:29:03+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/lakers-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "9543408c018b05987e082a4e177818838ae68be471db5f1e7e67eca5900d2a32",
+    "modifiedAt": "2026-12-16T23:28:37+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/overview-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "a14d15c71b7cf7fb4f0fccd14ab2b27ea18d90db5775dc67f7d32d6c78481deb",
+    "modifiedAt": "2026-12-16T23:28:24+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/overview-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "af0e44dc347ecb732dfec1846b7ce33df440b833d46e5cd20bb5bf384909437d",
+    "modifiedAt": "2026-12-16T23:30:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/warriors-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "630b6d12540baeb6f57b1b466b92e7a03133b17133638f101c69d36cca2f89fa",
+    "modifiedAt": "2026-12-16T23:28:30+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/warriors-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "681a5c5b9b4171ae7fee3878bcfd6b85a29f6d908ba2a4e54a60810e7e0cc714",
+    "modifiedAt": "2026-12-16T23:28:31+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/legacy-before-landing-fix/stylized/warriors-photo.png",
+    "width": 960,
+    "height": 640,
+    "sha256": "466d8150770b510ea68854413b4dd212cdedfeaa2ccd201ab808c519727421f1",
+    "modifiedAt": "2026-12-16T23:28:52+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/public-screenshots/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "4793885b1f139385be824f115a2b77a7ca106022b4f33fcd83bb49ce116e46c8",
+    "modifiedAt": "2026-12-16T23:41:43+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/public-screenshots/desktop_match.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "b4bf0548de951ff4e03199a3c824536155ef8169ae69f7341414fb84f304baf6",
+    "modifiedAt": "2026-12-16T23:41:45+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/public-screenshots/mobile_failure.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "2770f687bcdac37c64cb0f960707cdaa501c9c704128f97566ff6806041a1448",
+    "modifiedAt": "2026-12-16T23:40:41+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/public-screenshots/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "dd735152ff371b0fda298a8fac5afd9435120680bd78d56b5637f8c945d9ffbc",
+    "modifiedAt": "2026-12-16T23:41:26+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/public-screenshots/tablet_match.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "a3f99518e02094b46d5b12087838b2b49bceecc10efde27004cf927960008ef1",
+    "modifiedAt": "2026-12-16T23:41:29+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/championship-landscape.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "b6f986eed0e8fa7ed14984231833d45d32d87ce513c8521e8cfdb5dd3489163f",
+    "modifiedAt": "2026-12-16T23:27:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/championship-mobile.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "a2f249930bca9632988b23f37bd6330a95c5f75a9a711be2c17cafb1885d23fd",
+    "modifiedAt": "2026-12-16T23:27:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/championship-result.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "0aecae4acb18293427b6cdece2dac8b9b92ffea9aa1f7d5a714809eb5ec83fd4",
+    "modifiedAt": "2026-12-16T23:27:24+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/franchise-desktop.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "807ea1182f427022b2bb746f229e67bd5da48e75d1f6f88957ad235e935911a9",
+    "modifiedAt": "2026-12-16T23:27:12+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/my-island.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "773e29a3c9bfb969d40b6ef9eca376b12043008af103944ea1062546657ae873",
+    "modifiedAt": "2026-12-16T23:27:19+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/warriors-city-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "48cfc0d621bea4e6cdeaf4c41ae1aa34150becb31fd883ae45a75cb24d075878",
+    "modifiedAt": "2026-12-16T23:27:32+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/warriors-city-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "f62ffa0beae772c971ef0b83aacfcde123299df6368e32057c238bf81cd36b82",
+    "modifiedAt": "2026-12-16T23:27:39+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/franchise/world-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "fb6c25ede1b53bed89734477354d43d8e6e3f3819c9f8e2e4eccf2f73a7c59f2",
+    "modifiedAt": "2026-12-16T23:27:11+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/opening/opening.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "f56dfcfa93061330c5745c68e18d7d53d2d33efe675e3dde9e47c8dfb7b50d01",
+    "modifiedAt": "2026-12-16T23:28:13+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/bulls-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "693699b8b459fa1bd31f16836b486dca6b2c2401e8ed825b95be815096266c23",
+    "modifiedAt": "2026-12-16T23:36:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/lakers-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "52a9a4c5a6e26a3dc55b15bbc43a0a8bf52812dcf225c0cc4a8a59e2723edb33",
+    "modifiedAt": "2026-12-16T23:36:04+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/mobile-warriors.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "64c38c7612d599114688e10bf0a8302c0cf3e8cdad4d4d7f22b24c087e74533c",
+    "modifiedAt": "2026-12-16T23:36:43+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/overview-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "6492d912dc5f067fd48a59dcf95216fd9f36b0853d4a30d7cbf7aca4a850c127",
+    "modifiedAt": "2026-12-16T23:36:25+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/overview-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "bf7119b00acde30431b5e02c44c2e286c9ab6d24718ef57225d852006beb3302",
+    "modifiedAt": "2026-12-16T23:36:25+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/warriors-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "714397de5e01418e2154a1de3dd5db5a036f4fe7ae607ddaa75cba29419d7ee5",
+    "modifiedAt": "2026-12-16T23:35:57+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/warriors-final-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "25ce0c82e7c91a660ca03e9215a1ce2fd9a668cfe78bb3befc4cb5abef0efbcb",
+    "modifiedAt": "2026-12-16T23:36:13+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/performance/warriors-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "1ef7edb2e03c578e728d9a7062a7bc2a21f4cd53dd6fc1a66cabebccfbb3e98a",
+    "modifiedAt": "2026-12-16T23:36:12+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/bulls-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "4efc851e572e54d6ea7aa8f7994da0eb542f8f12a411bb4b53eb5c1ada26580b",
+    "modifiedAt": "2026-12-16T23:33:12+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/golden-gate-photo.png",
+    "width": 960,
+    "height": 640,
+    "sha256": "34f1bc0937ff0779321ed9daf9d3ad2e9cd85b8ab31606d0dff5bab108502a20",
+    "modifiedAt": "2026-12-16T23:33:33+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/lakers-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "bfa0e0e07bf6a8cf4550a6d93d91f9b38877a61bc1f6263c3890f1e239a6b8bf",
+    "modifiedAt": "2026-12-16T23:33:06+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/mobile-rhythm.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "3ba42beda69e704f598435cb302bfea7b5f8b55bdd9150b29d51f1debe6e1d22",
+    "modifiedAt": "2026-12-16T23:35:40+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/mobile-warriors.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "07fa3fafac69a59ef496b0f5d2883b55e71421be32e473d298151a54daf7cc6a",
+    "modifiedAt": "2026-12-16T23:35:34+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/overview-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "a84c297f9a4b095ab6289db919aca860876b269b2c514ab02b73fc5e11f80093",
+    "modifiedAt": "2026-12-16T23:32:53+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/overview-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "233329f93b3fff482e895e08f922b576953edc5321dbac3853e1a17173ce1208",
+    "modifiedAt": "2026-12-16T23:35:26+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/warriors-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "207a900aac43f19c0070d146a87058e87fca600484f381b9d2a08deeb26978be",
+    "modifiedAt": "2026-12-16T23:32:59+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/warriors-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "d16fcb78adc26d036275a425fe657286ed0c9a5cc2088a9ce81d23d98e8339fe",
+    "modifiedAt": "2026-12-16T23:33:00+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/stylized/warriors-photo.png",
+    "width": 960,
+    "height": 640,
+    "sha256": "02612d2bdb4edb88a91e8b0e176a3a5c5c0fba1d15a4db91e81aad8b4f92984f",
+    "modifiedAt": "2026-12-16T23:33:23+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "e23097d896cd1765c4954cef75b4fbaf1f1cbd4b6e9e10780789c1e7a2705937",
+    "modifiedAt": "2026-12-16T23:26:54+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/desktop_game.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "5eaa790e6e1b1d9f69b80af433415de0b82da0442848a433fe8109451b0fb94a",
+    "modifiedAt": "2026-12-16T23:27:05+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/desktop_history.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "8dd55c985a725d08a23724f08b4fb3f2c972b1575c6df77740f0314793aaa30e",
+    "modifiedAt": "2026-12-16T23:26:58+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/desktop_map.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "2f6c0b84c7bb0f23fa8ebe639a23ba70c868638f8e01d9fe725c064a64f78eb0",
+    "modifiedAt": "2026-12-16T23:26:52+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/desktop_teams.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "2f9df0dd30059fd369e00fb2668f53faa49eb0f5322766f73366013946128d9b",
+    "modifiedAt": "2026-12-16T23:26:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/fix01_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "dc6eccb61c64cf42ea3226cec2045f0184be665af28cf4a6b5f8efe8600fd6df",
+    "modifiedAt": "2026-12-16T23:26:31+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/fix02_after.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "645c013ce48f0ba0eb1a39fb13acb93cf6cf324ab6655edaed76d994814d3a11",
+    "modifiedAt": "2026-12-16T23:26:43+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "aef1a23e0a560ef3a6eea962233102f29196095953ac02a04a0f1e3e39f19ee7",
+    "modifiedAt": "2026-12-16T23:26:30+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/mobile_game.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "f82c30bd2c111990e442b25d59b7f31c0857bc9593ccd708f6889b0f1aa0445e",
+    "modifiedAt": "2026-12-16T23:26:36+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/mobile_history.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "7b54059dd323c444132212d10997fee4da6b024e3cd90653175df809c3188865",
+    "modifiedAt": "2026-12-16T23:26:33+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/mobile_teams.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "b50b93d7f04ec08a994e7a53482d78757f8b08a728bba9549ee12ab20544c7f5",
+    "modifiedAt": "2026-12-16T23:26:32+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "70e64a7fd3723e0970390852e6fd57580decb0f29fe36fc43f67afe987ad0254",
+    "modifiedAt": "2026-12-16T23:26:40+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/tablet_game.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "68c9c87da24ff84c446ce0173c373224f4ed17f51ae4d2d149283c06803283a9",
+    "modifiedAt": "2026-12-16T23:26:48+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/tablet_history.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "645c013ce48f0ba0eb1a39fb13acb93cf6cf324ab6655edaed76d994814d3a11",
+    "modifiedAt": "2026-12-16T23:26:42+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-three/tablet_teams.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "390c8339ae8cb210f27ee61ecb47138402c0ca9ec4b05a234616b6e68bd653db",
+    "modifiedAt": "2026-12-16T23:26:41+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "a61732a42c2de380f60e42f3850ce1b069b6cad70aecaf37ec217dd4716ba785",
+    "modifiedAt": "2026-12-16T23:26:17+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/desktop_game.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "9bde99aff69d3dd387d53487c4affa7b23c0ad1a6a527e03cfb6e820891d6985",
+    "modifiedAt": "2026-12-16T23:26:25+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/desktop_history.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "9478352f13c73a9d27d0ebb4b7ad18e4c343199b52d097e3b3ca9c2372fd28b7",
+    "modifiedAt": "2026-12-16T23:26:19+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/desktop_map.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "83602eba4772eca82d1ce7a8f3e9fa00d9fd361d26129af6c76481d8914aea2b",
+    "modifiedAt": "2026-12-16T23:26:15+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/desktop_teams.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "a4e0bfe68e490f4c403019f819a8a4b91c0020fbd83636363f14774cb2e032b6",
+    "modifiedAt": "2026-12-16T23:26:17+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/fix01_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "494897decfb8300b0a90f6ec9d3bbf9716dd66cb2e99b72763e8bba840944de4",
+    "modifiedAt": "2026-12-16T23:26:02+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/fix02_after.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "449ec0521d3626cf08865eb73a586fcc13cee5509c57f3aaece905fb6df06623",
+    "modifiedAt": "2026-12-16T23:26:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "f1d1bc42d398bce87607978ae1a3e0bfca2cf82e03ca80ed882cf5595c31879b",
+    "modifiedAt": "2026-12-16T23:26:02+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/mobile_game.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "105eab8dd455bcba0be14946bf15ab38fe304889e6ed68a076ba4fa823a15e69",
+    "modifiedAt": "2026-12-16T23:26:06+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/mobile_history.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "866b90a1aea9cfa1db581cfea44c5a1769e8a90a4550820b8f04152cc9dd6a71",
+    "modifiedAt": "2026-12-16T23:26:03+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/mobile_teams.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "7c2e202795075d0718c2295d1a907f6a810255e8544e1e312c35789c33f5f9a7",
+    "modifiedAt": "2026-12-16T23:26:03+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "2903cba57a2ae782dfe5d272f570b430fa90d49f39b8dcfc456efe5c9db111bc",
+    "modifiedAt": "2026-12-16T23:26:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/tablet_game.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "1ce22bf18a31ae99397f3dc552eb75470fedbde7b68278a00ca5484073d9d164",
+    "modifiedAt": "2026-12-16T23:26:13+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/tablet_history.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "af92f1fdc4c17aef643c5510ba9577da0884c36f0517862723f0b3c485aba590",
+    "modifiedAt": "2026-12-16T23:26:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/attempts/pre-loading-fix/regression/w16-vector/tablet_teams.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "1120a0fddd1f2f520603630403121a070c1bc126f8c6f1e144010f743f111217",
+    "modifiedAt": "2026-12-16T23:26:09+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "ca22b3378f8dbbbf2586c5b3cbcecbefb2a67626404f484260d3da2c2b8e1f2e",
+    "modifiedAt": "2026-12-16T23:13:25+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/desktop_game.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "14178263ba94097557400175b415f7b60877964d13d365e47bd313b10cd54e09",
+    "modifiedAt": "2026-12-16T23:13:33+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/desktop_history.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "124480a38a6746741d6a44aafbec8591c12bf6f8948184f4ce59f819d5567fb4",
+    "modifiedAt": "2026-12-16T23:13:27+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/desktop_map.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "83602eba4772eca82d1ce7a8f3e9fa00d9fd361d26129af6c76481d8914aea2b",
+    "modifiedAt": "2026-12-16T23:13:24+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/desktop_teams.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "a4e0bfe68e490f4c403019f819a8a4b91c0020fbd83636363f14774cb2e032b6",
+    "modifiedAt": "2026-12-16T23:13:26+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/fix01_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "c59ea51b99220c01dccaa8b5db4df712a1c1528a4bc2b6c08e8988fd924e1b30",
+    "modifiedAt": "2026-12-16T23:13:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/fix02_after.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "4786c55c203b47b110d7e6d4e73b6d521072e12df5b02a6343691e2bbcbea6de",
+    "modifiedAt": "2026-12-16T23:13:18+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "f1b6fb65bdc4bc5fe18498299a253f9cdd0b27020cd533bc84f753392f5827f4",
+    "modifiedAt": "2026-12-16T23:13:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/mobile_game.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "c58cc1cf0b3560cfeca88abf10c4e1898893cc338be99908ea9ab5b015ada52d",
+    "modifiedAt": "2026-12-16T23:13:12+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/mobile_history.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "255d2746493e76e725b61e4385b9518d2801969d173454fc0ca81d706c4c0eb1",
+    "modifiedAt": "2026-12-16T23:13:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/mobile_teams.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "7c2e202795075d0718c2295d1a907f6a810255e8544e1e312c35789c33f5f9a7",
+    "modifiedAt": "2026-12-16T23:13:09+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "8f39d0169ef4d4de678012983e5fcd8691e963cb71799502dda1ec4aab8cfc86",
+    "modifiedAt": "2026-12-16T23:13:15+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/tablet_game.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "1f5fce6c630d14668d1d9e83ec74bb67c2835ec41af070c01bd627f3fdb754c2",
+    "modifiedAt": "2026-12-16T23:13:21+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/tablet_history.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "208d1aa93dbcae4875b30caf906796c140160a79c97b0c905413cde4c8cf2da2",
+    "modifiedAt": "2026-12-16T23:13:17+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/baseline/vector/tablet_teams.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "1120a0fddd1f2f520603630403121a070c1bc126f8c6f1e144010f743f111217",
+    "modifiedAt": "2026-12-16T23:13:16+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/championship-landscape.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "7d55b629183a06373691e908fa281ed566afc5e5f689dc6cb62262c47318e92d",
+    "modifiedAt": "2026-12-16T23:52:07+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/championship-mobile.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "a2f249930bca9632988b23f37bd6330a95c5f75a9a711be2c17cafb1885d23fd",
+    "modifiedAt": "2026-12-16T23:52:07+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/championship-result.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "ec04125ceda63726da4d441d74df0595dbaad739bf1b569603ea9efb2937dcff",
+    "modifiedAt": "2026-12-16T23:51:37+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/franchise-desktop.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "a505687de9c3e447acf2beec3708a470424d4e3189814ba83f5791f91b44758b",
+    "modifiedAt": "2026-12-16T23:51:26+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/my-island.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "d309c7a0d0b7e6d038e7971504261467ef59c86134b7180265fcc949308ac71d",
+    "modifiedAt": "2026-12-16T23:51:32+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/warriors-city-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "1b817619b0714acd1d929b3af9a15b315526dae4cdb8a33c7be68ff71a6e69fd",
+    "modifiedAt": "2026-12-16T23:51:45+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/warriors-city-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "be43bd4a7805721ab12cbdf2f76adc980101e90b6b0fcee549134e866181c3ae",
+    "modifiedAt": "2026-12-16T23:51:52+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/franchise/world-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "fd13f8dd1f16595e2de3d1bfcf25910e15a69a09094d60daa33c6a607f34e375",
+    "modifiedAt": "2026-12-16T23:51:25+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/opening/opening.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "0e83f82fc2039401796f40cf371bde52273471a0589e60abfa2a78c96eeb8096",
+    "modifiedAt": "2026-12-16T23:52:26+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/bulls-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "18fc67a2bd3adee83e9f4e030faf3bac1e5b4f2f2fdab8cfa1ea7798ec9cf2ab",
+    "modifiedAt": "2026-12-16T23:55:52+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/lakers-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "cfe22e5ba4d372714882c4600a5e3533f4093cb3b6a80c115b46294fd94ccb81",
+    "modifiedAt": "2026-12-16T23:55:45+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/mobile-warriors.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "762e1846470f7ae1d7e2f74126afca9dbff408b8c10bf61a4434b234a0114533",
+    "modifiedAt": "2026-12-16T23:56:24+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/overview-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "26df8eae6f49379735af59c4dbd8b5ba6f91b85e46c99c6a230af38f424f519b",
+    "modifiedAt": "2026-12-16T23:56:06+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/overview-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "73f015596bdf4249a016b47fb6feba147cfdddb8c2f95378bc4d0727bdd37c87",
+    "modifiedAt": "2026-12-16T23:56:07+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/warriors-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "0ec7eddaba822006dedffbafa2f9aa4b40abe1cbe39f76e19da2c284774ed9ad",
+    "modifiedAt": "2026-12-16T23:55:38+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/warriors-final-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "eb1162490c2ee920b2afad3abb07c3c2052a994e3c40886aeadd2b1ae016afa8",
+    "modifiedAt": "2026-12-16T23:55:54+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/performance/warriors-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "587a843181c8d7eaa876c3d9f93f88e8e5763f5e475cc85a49dc9dbeefa26b43",
+    "modifiedAt": "2026-12-16T23:55:54+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/bulls-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "88c7d19e7a28ce4688c782f88e275fe0bc793e47ecdbf4d606788ef6c603c1eb",
+    "modifiedAt": "2026-12-16T23:52:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/golden-gate-photo.png",
+    "width": 960,
+    "height": 640,
+    "sha256": "039d2b8de046e77b7f747b14fc2250bc3641929876d9a688afd1f4c85aa43a22",
+    "modifiedAt": "2026-12-16T23:53:15+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/lakers-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "4787d05c8d2fee474d5e69a07b3a5e7b00535ddd2a2c0386abe981abe452f69a",
+    "modifiedAt": "2026-12-16T23:52:49+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/mobile-rhythm.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "4c8f21f0dd0b1f308ee3d4d325982d6e0dff23c5130ae05c985452b2fd087030",
+    "modifiedAt": "2026-12-16T23:55:22+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/mobile-warriors.png",
+    "width": 780,
+    "height": 1688,
+    "sha256": "b0c3442c7f91a7e8f16f21f5e81909aa5ffd605b08b5860cb929639cb6b4400a",
+    "modifiedAt": "2026-12-16T23:55:16+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/overview-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "fdd4da5e55954d905c48407f91d7447f1b6d921473a6d4900417d55d1418a50c",
+    "modifiedAt": "2026-12-16T23:52:37+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/overview-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "470159a8b48e15cec0fb3bfeae0101f5ab079fc06d53829eab1e9246c34c8851",
+    "modifiedAt": "2026-12-16T23:55:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/warriors-day.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "31b7cf96c3a98ac79ee656987fc44980f4df0d4b2320d87b336dced087aa58ac",
+    "modifiedAt": "2026-12-16T23:52:42+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/warriors-night.png",
+    "width": 1440,
+    "height": 1000,
+    "sha256": "7eef7267081c3fe10bfe3fd4855df7a27f4d58c682573fe69032b09fbde97b29",
+    "modifiedAt": "2026-12-16T23:52:44+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/stylized/warriors-photo.png",
+    "width": 960,
+    "height": 640,
+    "sha256": "fcf210c02502bd33134979ef3e40cc03d2be1124adbe7e88b7f3b6ca204774c8",
+    "modifiedAt": "2026-12-16T23:53:05+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "4c4868d4de0b3854f81885833507b03a212e5e5d25da47d37551b33fab2084dd",
+    "modifiedAt": "2026-12-16T23:51:09+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/desktop_game.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "7577b2295eb93adaf77ac1dde3fb634b2e40d5eef964b0d97995268bed48392d",
+    "modifiedAt": "2026-12-16T23:51:20+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/desktop_history.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "90c885a722f82441487a2925b05a8d2f44232bcf71def38700ae1486eb7aa641",
+    "modifiedAt": "2026-12-16T23:51:14+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/desktop_map.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "67e4351fb3bb203a2e54129fb5401265d9466819d485615d921768e403cf60be",
+    "modifiedAt": "2026-12-16T23:51:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/desktop_teams.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "04dab82ae90e7cc68fd329d4fe55ae9eda07f3078c9c76f0f16972800186e943",
+    "modifiedAt": "2026-12-16T23:51:11+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/fix01_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "aef1a23e0a560ef3a6eea962233102f29196095953ac02a04a0f1e3e39f19ee7",
+    "modifiedAt": "2026-12-16T23:50:45+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/fix02_after.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "8440a191e7331c39e2eb03eb7d68f818a45b8c6a339c1ae7cbbc4107fb919a53",
+    "modifiedAt": "2026-12-16T23:50:58+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "aef1a23e0a560ef3a6eea962233102f29196095953ac02a04a0f1e3e39f19ee7",
+    "modifiedAt": "2026-12-16T23:50:45+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/mobile_game.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "b4aa122240447c288465f788665f51be5ff3ee15d3e8f843943a19da44160364",
+    "modifiedAt": "2026-12-16T23:50:51+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/mobile_history.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "7b54059dd323c444132212d10997fee4da6b024e3cd90653175df809c3188865",
+    "modifiedAt": "2026-12-16T23:50:48+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/mobile_teams.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "cc5211230fe879253dffd456f4d367e5a267a931831f4edaa80915413a1a6070",
+    "modifiedAt": "2026-12-16T23:50:46+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "5b9d0ced3afa9907cabbcf08e9ae098a3bae4bfa6c880298703c48d9b3434c9e",
+    "modifiedAt": "2026-12-16T23:50:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/tablet_game.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "0540e5db5ccd0910ac46619c66630ef9a69842a25661964ff37d7ae1326e7800",
+    "modifiedAt": "2026-12-16T23:51:03+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/tablet_history.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "da2b94dc28efba65ff9c3e8ea28169e295dab1a38540c5220cb970a7266c2df8",
+    "modifiedAt": "2026-12-16T23:50:58+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-three/tablet_teams.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "7edfb25e9257dfd07cb1fd32fe23f4c178d3a787aed9202ed6d09554a454eece",
+    "modifiedAt": "2026-12-16T23:50:56+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "a61732a42c2de380f60e42f3850ce1b069b6cad70aecaf37ec217dd4716ba785",
+    "modifiedAt": "2026-12-16T23:50:30+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/desktop_game.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "b6a798777744aab5fe243d8c084c4efdb605878fa4011fe3e22270c36878e8a1",
+    "modifiedAt": "2026-12-16T23:50:39+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/desktop_history.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "9478352f13c73a9d27d0ebb4b7ad18e4c343199b52d097e3b3ca9c2372fd28b7",
+    "modifiedAt": "2026-12-16T23:50:33+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/desktop_map.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "83602eba4772eca82d1ce7a8f3e9fa00d9fd361d26129af6c76481d8914aea2b",
+    "modifiedAt": "2026-12-16T23:50:29+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/desktop_teams.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "a4e0bfe68e490f4c403019f819a8a4b91c0020fbd83636363f14774cb2e032b6",
+    "modifiedAt": "2026-12-16T23:50:31+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/fix01_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "494897decfb8300b0a90f6ec9d3bbf9716dd66cb2e99b72763e8bba840944de4",
+    "modifiedAt": "2026-12-16T23:50:14+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/fix02_after.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "449ec0521d3626cf08865eb73a586fcc13cee5509c57f3aaece905fb6df06623",
+    "modifiedAt": "2026-12-16T23:50:23+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "f1d1bc42d398bce87607978ae1a3e0bfca2cf82e03ca80ed882cf5595c31879b",
+    "modifiedAt": "2026-12-16T23:50:14+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/mobile_game.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "fddcad562d2d8ec18741f21f88549e21959815569eee83365de79617374c3055",
+    "modifiedAt": "2026-12-16T23:50:18+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/mobile_history.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "866b90a1aea9cfa1db581cfea44c5a1769e8a90a4550820b8f04152cc9dd6a71",
+    "modifiedAt": "2026-12-16T23:50:15+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/mobile_teams.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "7c2e202795075d0718c2295d1a907f6a810255e8544e1e312c35789c33f5f9a7",
+    "modifiedAt": "2026-12-16T23:50:14+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "2903cba57a2ae782dfe5d272f570b430fa90d49f39b8dcfc456efe5c9db111bc",
+    "modifiedAt": "2026-12-16T23:50:21+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/tablet_game.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "51b00fa928e033c83c2ccd9a30829d66092b27fe79ce80fe040c8388e49e268b",
+    "modifiedAt": "2026-12-16T23:50:27+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/tablet_history.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "af92f1fdc4c17aef643c5510ba9577da0884c36f0517862723f0b3c485aba590",
+    "modifiedAt": "2026-12-16T23:50:23+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "reports/regression/w16-vector/tablet_teams.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "1120a0fddd1f2f520603630403121a070c1bc126f8c6f1e144010f743f111217",
+    "modifiedAt": "2026-12-16T23:50:21+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "1ab02b6b2fed3253fef58afbdf5fa8d7d515d2ddb66124c00f2fd061e3fdb2a0",
+    "modifiedAt": "2026-12-17T01:10:46+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/bulls.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "6632aedcfed4e70c3ce72d714de9f903a17971cdd2407f2c91eeb383ef92a3e2",
+    "modifiedAt": "2026-12-17T01:12:02+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/history_bulls.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "6c59471ce487c4b0163cfccefa14529c6c8ed3da9c7f8f00f3ee2862ca092631",
+    "modifiedAt": "2026-12-17T01:13:44+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/history_knicks.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "16e0139b35b4a9280ebd6ceb21e4df6ca3eb3752243e85ad6b242fa4514a57fb",
+    "modifiedAt": "2026-12-17T01:13:53+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/history_lakers.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "8d477345bc55956a479cb3e680dbe03f4388cbf6ca241ce43cbec25ba059b354",
+    "modifiedAt": "2026-12-17T01:13:39+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/history_warriors.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "433e03414bcc6d241dc77f823b849dcd627f36ca9a7c16056814639870f2f970",
+    "modifiedAt": "2026-12-17T01:13:49+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/knicks.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "4fdced6b7d7ed3cf06d80b4ef0cd2486262d5b4b759c92437c2f1d84c23bd75e",
+    "modifiedAt": "2026-12-17T01:12:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/lakers.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "ab08e2b584fed931df14970209c78fed98a586bd5293cedde82d46de04ef17ec",
+    "modifiedAt": "2026-12-17T01:11:47+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/my_franchise_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "0cce8ce8b0d5c73c4b84e1b76608add797422a8f3bb7bbdbd948a77344fed8aa",
+    "modifiedAt": "2026-12-17T01:11:33+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/my_franchise_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "b5368f8be08a0c78fa32b772102beb85aa8e9930d22be955dd3caaf8ac1d06c0",
+    "modifiedAt": "2026-12-17T01:11:04+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/my_franchise_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "7c6123577a702fbf9c5a44f163fff39b13b34d1484765f1ddee4518f3241eb8b",
+    "modifiedAt": "2026-12-17T01:11:19+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/my_island_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "5a0070018b9aa7d88e406ea8f296ac57a928aa5ea8c8dfbb1de1adbf93fb9d2e",
+    "modifiedAt": "2026-12-17T01:11:38+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/my_island_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "e9a516702c673bafcdbc4a5d431803bc243c50d0282d7f335d56f20890a49ab7",
+    "modifiedAt": "2026-12-17T01:11:09+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/my_island_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "6fd5da0cba68f44744b4034c092818c9897156799b3b3b104106cbd31a9a9be8",
+    "modifiedAt": "2026-12-17T01:11:24+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/exploration/warriors.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "e906aff4a8bcddd40d702df2158685c2050530b28792563926edd7e830c3061a",
+    "modifiedAt": "2026-12-17T01:11:43+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/failures/F13.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "e82e717ba64fc6495015e451bb3c9a27052f9d113479b1085c70c9b5c1d18845",
+    "modifiedAt": "2026-12-16T23:22:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/loading_manual.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "c5b4fe53b5b2a53efb6820fa7f8e8ae8090c515ebba760af82d192bd8b544078",
+    "modifiedAt": "2026-12-17T01:10:24+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/loading_timeout.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "c5b4fe53b5b2a53efb6820fa7f8e8ae8090c515ebba760af82d192bd8b544078",
+    "modifiedAt": "2026-12-17T01:10:21+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_1024.png",
+    "width": 1024,
+    "height": 768,
+    "sha256": "f719d717996cd3c4165f23e6273f5f3a483b21390d6746ef0856b6ec284d901e",
+    "modifiedAt": "2026-12-17T01:10:37+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "1faa302935c149dbc79f39e373f5504696451a07a14f2c9abec22325bd8c0b10",
+    "modifiedAt": "2026-12-17T01:10:32+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_1920.png",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "6316aa27b4887ea2b11dc228db986f243267e88e266d457a6f0370f1ddc6fb66",
+    "modifiedAt": "2026-12-17T01:10:39+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_320.png",
+    "width": 320,
+    "height": 568,
+    "sha256": "6e6296fbdd51ec3d3cb0ccf16ff317644f134dce9124e31621c4bc5c77277b76",
+    "modifiedAt": "2026-12-17T01:10:34+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "387ff7648ef14f712c6441ae1511fc548fa451d700ffadc2c78f59dacb2e14e7",
+    "modifiedAt": "2026-12-17T01:10:29+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_390.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "4600d8976eca9df7f672f7f51a07e22ac9f6b645a78bb967915a4590c6c55a4a",
+    "modifiedAt": "2026-12-17T01:10:35+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "e80c8de347e600fe4865777531d8a7648e61f227890d9a528fa1769a42bd33f0",
+    "modifiedAt": "2026-12-17T01:10:31+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/map_vector_844.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "07f4b71b8551d9246278c7254c6022f8434a82a1276c0bcb27da6ea92fab57c6",
+    "modifiedAt": "2026-12-17T01:10:36+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/vector_history.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "796026f6c367e5a0c9c9bea1f081adb2308475f1d8227d27846e07458a0d2ab9",
+    "modifiedAt": "2026-12-17T01:14:36+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/webgl_failure.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "b7e8269409b3ac9dca6756ef1bab741d916a3095a15e3d11ce866c47f43b8fae",
+    "modifiedAt": "2026-12-16T23:22:12+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/webgl_failure_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "06bdf671bddce43544bafb2fbafc44af996c5cfb7d048266929327e1404452ad",
+    "modifiedAt": "2026-12-17T01:14:38+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/webgl_failure_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "ca2139fa82810f059036f66793e8a1c1693b16a004d07008fc95257772c8f830",
+    "modifiedAt": "2026-12-17T01:14:37+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/fallback/webgl_failure_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "b7e8269409b3ac9dca6756ef1bab741d916a3095a15e3d11ce866c47f43b8fae",
+    "modifiedAt": "2026-12-17T01:14:38+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/improvements/issue01_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "1c731b9adff5e5a9aa7803221b09a5b77b7f78abfdcafde33128f08f4c29373e",
+    "modifiedAt": "2026-12-17T01:10:28+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/improvements/issue01_before.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "a6783bfc974ec4e9093506090c2fa5ba75d50a2cbcdc8b3ec5fc445723ed77ee",
+    "modifiedAt": "2026-12-16T23:16:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/improvements/issue02_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "ac1796e64e96f4e770caa5e406296d7adfe4811446e0164b6c0963e4b8bb8b3b",
+    "modifiedAt": "2026-12-17T01:10:28+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/improvements/issue02_before.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "54e6a972d838cacd7cd7aa1ad14d15819a69346f40031118d5043486792bb67d",
+    "modifiedAt": "2026-12-16T23:16:10+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/improvements/issue03_after.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "66fb7308347692ebe8de6271d3ad6e943458cf5e73d4d2479afc4f167577185f",
+    "modifiedAt": "2026-12-17T01:10:08+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/improvements/issue03_before.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "2770f687bcdac37c64cb0f960707cdaa501c9c704128f97566ff6806041a1448",
+    "modifiedAt": "2026-12-16T23:45:29+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/championship_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "1e195028cec5c2a09720b6ecf5aab439dc24e1668b53d94a782c0438a5d6d0e8",
+    "modifiedAt": "2026-12-17T01:11:40+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/championship_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "9c629a202812b9d547b1df2ea77b25feb1564f94c4aaae98a85aa4b590ac2eba",
+    "modifiedAt": "2026-12-17T01:11:11+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/championship_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "e4e11c31a65d11e6eee4f45bacf75545b380e5b472702223bf5526ff22ac442a",
+    "modifiedAt": "2026-12-17T01:11:25+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/checkout.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "7bf16bb7653331a2c6c02a25934398b5997c610df909337052a4303cb33e7dfc",
+    "modifiedAt": "2026-12-17T01:14:00+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/data_reload.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "59bfa671bdde4d9f81a50a8dda1933115c6e94b5a75b0db41a9e8e11c96a5b73",
+    "modifiedAt": "2026-12-17T01:14:35+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/fan_photo.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "042d3f5be68d4199975e27ccf1702a2fc10034d092627a27fc13255b95e57dc7",
+    "modifiedAt": "2026-12-17T01:13:59+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/invalid_number.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "3a10fa068e10f6a802b8705838e420abe664c55737b8a5cf5ac3492dd20ad66b",
+    "modifiedAt": "2026-12-17T01:14:40+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_1024.png",
+    "width": 1024,
+    "height": 768,
+    "sha256": "88a6aaa66bb622b57ef192ead39c25afd96c250ecfaf28fd7b47579daff12099",
+    "modifiedAt": "2026-12-17T01:10:55+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "f08a88d8b8f449c20470a7d0ff47861b8c02ca63720ec594228fa13c25abfe69",
+    "modifiedAt": "2026-12-17T01:10:46+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_1920.png",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9b140b70094432dd3cb2d7eed02d3dbf4e71119203fbbf3c2ce5395c0e45d586",
+    "modifiedAt": "2026-12-17T01:10:57+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_320.png",
+    "width": 320,
+    "height": 568,
+    "sha256": "b66c8574dacc51ef5a48a369b6821bd4a72c315909849389678a6232366d997f",
+    "modifiedAt": "2026-12-17T01:10:48+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "a65f4ff363643eea6411c986c06128ecedb2fbb8d20a4a708b4f58f3dacfa0df",
+    "modifiedAt": "2026-12-17T01:10:41+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_390.png",
+    "width": 390,
+    "height": 844,
+    "sha256": "05828d8a5a6dc57ae948a98bf5d48eaff1d8d625155434e264b1f0fdd1f7958e",
+    "modifiedAt": "2026-12-17T01:10:51+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "827363244cd3db8d8dbffebd77290d4cd4a36c86cfc4dae6d935dce63a700b09",
+    "modifiedAt": "2026-12-17T01:10:44+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/map_three_844.png",
+    "width": 844,
+    "height": 390,
+    "sha256": "cc57ebfc7b04e81cfe232748a8a23bbb670f4fecc703565baad642399ecf850a",
+    "modifiedAt": "2026-12-17T01:10:53+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/memory_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "d4b19f443938fd03985f75e7a8b982d43b17f17ea714ead6d5eb7942a9adf964",
+    "modifiedAt": "2026-12-17T01:11:31+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/memory_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "4cc786bd827cbaf1b9969d2ef81194d668fb09abac66c6b3bb87ff5c4e915f7a",
+    "modifiedAt": "2026-12-17T01:11:02+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/memory_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "477f53d3a52951c1e0704b1dbfd458fd99d65ee0e792196f4a582e460deed534",
+    "modifiedAt": "2026-12-17T01:11:17+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/policy.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "111e19e021749139965024f5b4d92ad58c5fd3d4fb1990cf56fb301427dbb3fa",
+    "modifiedAt": "2026-12-17T01:13:37+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/rapid_click_result.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "eadc59281a94b2bc833488aa0e832b854a80e40047e9613a756e01bd9f123830",
+    "modifiedAt": "2026-12-17T01:14:41+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/search_empty_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "7d8f9a9ab8671df93547c6407e33183e412fc62169d75d32890dc2cc9c0c1d91",
+    "modifiedAt": "2026-12-17T01:11:28+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/search_empty_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "97ca22aefca2f9a33876e495ad9ac509a2d1b94857bdb644920caa8f6e99dbec",
+    "modifiedAt": "2026-12-17T01:11:00+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/search_empty_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "0ba00902fca7732b42b89597f65f39d9e16a0fa8ed022b3a447f54c6ccd5e5dc",
+    "modifiedAt": "2026-12-17T01:11:14+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/interactions/shooting_result.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "f29457523d3c7105a903b405f7ae1279bb980718b49f58a7fbd8320a2ee602b7",
+    "modifiedAt": "2026-12-17T01:14:32+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "5727bd1e807a3cda0e01db161f7bd964f274a875b7aea1934cbb43f29cbfc730",
+    "modifiedAt": "2026-12-17T01:10:41+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/public/desktop_1440.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "dfc90deddca7a29ef4c5fcc3b9438990edad8bd78cbc85b5030fb286472e7678",
+    "modifiedAt": "2026-12-17T01:22:28+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/public/desktop_match.png",
+    "width": 1440,
+    "height": 900,
+    "sha256": "b19dd740a0311d17e31eb4c77eb79af30ffddce453cff11434392d11dc37eab4",
+    "modifiedAt": "2026-12-17T01:22:30+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/public/mobile_375.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "5727bd1e807a3cda0e01db161f7bd964f274a875b7aea1934cbb43f29cbfc730",
+    "modifiedAt": "2026-12-17T01:22:13+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/public/mobile_match.png",
+    "width": 375,
+    "height": 812,
+    "sha256": "82f2f4d7b904db9a90798f78b2c0de06fcf41a29e8fe7be19d15d380f60ef254",
+    "modifiedAt": "2026-12-17T01:22:16+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/public/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "a01a8878d2b59a2ccd946a82c9a5d6f6714196d42815ee6f610391d4de159b14",
+    "modifiedAt": "2026-12-17T01:22:21+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/public/tablet_match.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "4604377f2333c88f5953c96f57a85f69bb24da88f9d3c7eb03c0162e335806aa",
+    "modifiedAt": "2026-12-17T01:22:23+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  },
+  {
+    "path": "screenshots/tablet_768.png",
+    "width": 768,
+    "height": 1024,
+    "sha256": "9f033cb063495cded05982217fdb044f9b4cf50d1cebbcbc1d7cfe84965c0464",
+    "modifiedAt": "2026-12-17T01:10:44+08:00",
+    "origin": "實際 Chrome／Playwright 截圖或實際照片 PNG 匯出；非 Image AI、非合成介面"
+  }
+]

@@ -1,0 +1,192 @@
+素材授權與參考說明（依專案現存紀錄整理）
+
+Three.js r187／0.187.0：three.js authors，MIT；https://github.com/mrdoob/three.js/tree/r187 。本地 prototype/three-islands/vendor/three-r187/ 保留 LICENSE；沒有重新授權。
+模型逐件來源如下。CC0、CC BY 3.0、CC BY 4.0 分別沿用各作者原授權；修改為統一色盤、移除攝影 PBR、靜態網格合併與量化，保留必要骨架／動畫。完整原始與優化雜湊見 assets/models/manifest.json、sources.json。
+
+名稱：Arena（innerscene-arena）
+作者：Innerscene Corp；授權：CC0-1.0
+來源：https://www.innerscene.com/tools/library/3d-parts/arena-2eda82fe
+使用檔案：./assets/models/arenas/innerscene-arena.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Basket ball and hoop（poly-animated-hoop）
+作者：Armory_3D；授權：CC0-1.0
+來源：https://poly.pizza/m/i3LLacyQP4
+使用檔案：./assets/models/basketball/poly-animated-hoop.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Animated Human（poly-animated-human）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/c3Ibh9I3udk
+使用檔案：./assets/models/characters/poly-animated-human.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Sushi Truck（poly-city-food-van）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/OgrROxABGT
+使用檔案：./assets/models/vehicles/poly-city-food-van.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：SUV（poly-city-suv）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/xsMtZhBkxL
+使用檔案：./assets/models/vehicles/poly-city-suv.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Taxi（poly-city-taxi）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/x43lOScTpN
+使用檔案：./assets/models/vehicles/poly-city-taxi.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Empire State Building（poly-empire-state）
+作者：Courday Farnam；授權：CC-BY-3.0
+來源：https://poly.pizza/m/7egp-6G6S57
+使用檔案：./assets/models/landmarks/poly-empire-state.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Endurance Race Car（poly-endurance）
+作者：Streetsrak3r；授權：CC-BY-3.0
+來源：https://poly.pizza/m/O2ctIKoLrr
+使用檔案：./assets/models/vehicles/poly-endurance.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Ferrari F40（poly-f40）
+作者：PuKkBuMXDD；授權：CC-BY-3.0
+來源：https://poly.pizza/m/RTwim9bhNd
+使用檔案：./assets/models/vehicles/poly-f40.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Basketball court（poly-full-court）
+作者：Poly by Google；授權：CC-BY-3.0
+來源：https://poly.pizza/m/85FpUr2fHkH
+使用檔案：./assets/models/basketball/poly-full-court.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Golden Gate bridge（poly-golden-gate）
+作者：Steren Giannini；授權：CC-BY-3.0
+來源：https://poly.pizza/m/a648BwpXx-A
+使用檔案：./assets/models/landmarks/poly-golden-gate.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Nissan GTR（poly-gtr）
+作者：David Sirera；授權：CC-BY-3.0
+來源：https://poly.pizza/m/a_HKCtYAv2W
+使用檔案：./assets/models/vehicles/poly-gtr.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：CAR Model（poly-lambo）
+作者：Ignition Labs；授權：CC-BY-3.0
+來源：https://poly.pizza/m/5zUWP5UsLg-
+使用檔案：./assets/models/vehicles/poly-lambo.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Large Building（poly-large-building）
+作者：Kenney；授權：CC0-1.0
+來源：https://poly.pizza/m/JgGLJH2iXj
+使用檔案：./assets/models/city/poly-large-building.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Lady Liberty（poly-liberty）
+作者：Anna M；授權：CC-BY-3.0
+來源：https://poly.pizza/m/ef9Yd09Doxh
+使用檔案：./assets/models/landmarks/poly-liberty.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Palm Tree（poly-palm-tree）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/DsrrAYmucG
+使用檔案：./assets/models/nature/poly-palm-tree.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Sports Car（poly-sport-coupe）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/1mkmFkAz5v
+使用檔案：./assets/models/vehicles/poly-sport-coupe.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Sports Car（poly-sport-roadster）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/OyqKvX9xNh
+使用檔案：./assets/models/vehicles/poly-sport-roadster.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Sports Car（poly-sport-yellow）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/Gzj704DXdr
+使用檔案：./assets/models/vehicles/poly-sport-yellow.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Street Straight（poly-street-straight）
+作者：Quaternius；授權：CC0-1.0
+來源：https://poly.pizza/m/UA4axT3nIQ
+使用檔案：./assets/models/roads/poly-street-straight.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Painted Wooden Bench（polyhaven-bench）
+作者：Kirill Sannikov；授權：CC0-1.0
+來源：https://polyhaven.com/a/painted_wooden_bench
+使用檔案：./assets/models/street/polyhaven-bench.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Arena Hoop（vinish-arena-hoop）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-arena-hoop.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Ball Rack（vinish-ball-rack）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-ball-rack.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Bleachers（vinish-bleachers）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-bleachers.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Coconut Palm（vinish-coconut-palm）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/palms
+使用檔案：./assets/models/nature/vinish-coconut-palm.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Flip Scoreboard（vinish-flip-scoreboard）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-flip-scoreboard.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Half Court（vinish-half-court）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-half-court.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Led Scoreboard（vinish-led-scoreboard）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-led-scoreboard.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Portable Shot Clock（vinish-portable-shot-clock）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-portable-shot-clock.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Scorers Table（vinish-scorers-table）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-scorers-table.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Security Guard（vinish-security-guard）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/workers-and-jobs
+使用檔案：./assets/models/characters/vinish-security-guard.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Street Hoop（vinish-street-hoop）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-street-hoop.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Team Bench（vinish-team-bench）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-team-bench.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Two Tone Basketball（vinish-two-tone-basketball）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-two-tone-basketball.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Wedge Supercar（vinish-wedge-supercar）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/supercars
+使用檔案：./assets/models/vehicles/vinish-wedge-supercar.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+名稱：Youth Hoop（vinish-youth-hoop）
+作者：vinish.dev；授權：CC-BY-4.0
+來源：https://vinish.dev/free-3d-models/basketball
+使用檔案：./assets/models/basketball/vinish-youth-hoop.glb；依 assets/three-map/model-catalog.js 與 downloaded-assets.js 按需布置。
+
+原創程序模型：assets/three-map/models.js、cities.js、world.js；城市、圓角人物、基地、道路與地標藝術化配置由本專案程式生成。虛構球隊三種幾何隊徽位於 franchise-core.js；不等同真實隊徽。
+NBA 30 隊隊徽與商標：使用者提供原圖及等比衍生圖，位於 assets/team/、prototype/three-islands/assets/team/。商標與圖像權利屬各權利人；不屬 CC0，本次未確認額外使用授權。不宣稱可商用或官方背書。原圖未替換，可另外提供原創幾何隊徽方案。
+地理資料：Natural Earth contributors／Tom Patterson、Nathaniel Vaughn Kelso；Public Domain；https://www.naturalearthdata.com/about/terms-of-use/ 。投影與遊戲位移見 assets/geography/sources.json。
+音效：assets/audio/journey-bounce.wav、assets/shot-hit.wav、assets/round-end.wav 為專案合成音效，非轉播或商業歌曲。
+歷史內容：memory-core.js 的專案策展短文，附 NBA／球隊官方連結；展板、紀念點與遊戲畫面不是歷史影像。本次核對勇士2015冠軍、Jordan1998關鍵球、Willis Reed1970回歸及Kobe紀念頁；其他未公開事件未擴張發布。
+HEART 政策島：本次要求列為參考項目，但現有 ASSET_LICENSES.md 沒有 HEART 的具體網址、作者、素材或授權紀錄。尚無法確認實際借鑑程度；請學生補上原始來源及參考方式。不把 HEART 圖片／程式視為已取得授權，也不宣稱曾下載。
+本次未新增外部圖片、模型、付費 API 或 AI 生成截圖。

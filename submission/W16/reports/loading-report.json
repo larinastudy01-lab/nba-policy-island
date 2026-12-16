@@ -1,0 +1,48 @@
+{
+  "startedAt": "2026-12-16T17:10:06.591Z",
+  "physicalDevices": false,
+  "cases": [
+    {
+      "id": "LOAD-TIMEOUT",
+      "startedAt": "2026-12-16T17:10:07.123Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "steps": "Hold actual 3D module network response → inspect static loading message → manual or real 12s timeout → release delayed module",
+      "expected": "Visible loading message; single vector renderer; state retained; late module cannot replace renderer",
+      "status": "passed",
+      "actual": {
+        "elapsedMs": 10975,
+        "renderer": "vector",
+        "canvasCount": 1,
+        "lateImportIgnored": true,
+        "savedSentinel": "keep"
+      }
+    },
+    {
+      "id": "LOAD-MANUAL",
+      "startedAt": "2026-12-16T17:10:21.975Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "steps": "Hold actual 3D module network response → inspect static loading message → manual or real 12s timeout → release delayed module",
+      "expected": "Visible loading message; single vector renderer; state retained; late module cannot replace renderer",
+      "status": "passed",
+      "actual": {
+        "elapsedMs": 235,
+        "renderer": "vector",
+        "canvasCount": 1,
+        "lateImportIgnored": true,
+        "savedSentinel": "keep"
+      }
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-12-16T17:10:24.484Z",
+  "summary": {
+    "passed": 2,
+    "failed": 0
+  }
+}

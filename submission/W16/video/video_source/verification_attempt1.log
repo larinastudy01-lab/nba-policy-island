@@ -1,0 +1,15 @@
+decoded W16_夢回NBA_期末作品導覽_60秒.mp4 1785
+decoded W16_夢回NBA_純字幕版.mp4 1785
+py : [ WARN:0@26.671] global loadsave.cpp:278 cv::findDecoder imread_('C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\submission
+\W16\video\W16_夢回NBA_影片封面.png'): can't open/read file: check file path/integrity
+位於 線路:2 字元:87
++ ... g']='utf8'; py -3 submission/W16/video/video_source/verify.py *> subm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ WARN:0@26.671... path/integrity:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Traceback (most recent call last):
+  File "C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\submission\W16\video\video_source\verify.py", line 48, in <module>
+    cover=cv2.imread(str(OUT/'W16_夢回NBA_影片封面.png'));assert cover is not None
+                                                                 ^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,5 +1,13 @@
 # W16 — 夢回 NBA 響應式設計（vW16）
 
+## 本次正式驗收（2026-12-16）
+
+本次基於 `16ddfcd`，備份分支 `backup/pre-w16-final-16ddfcd`、驗收分支 `integration/w16-final-acceptance`。沿用原網站與所有資料鍵，修正自創球隊表單送出錯誤後無法定位欄位的問題，並在既有主選單增加歷史直達、清楚標示返回地圖。
+
+新證據集中於 [submission/W16](../submission/W16/README_繳交說明.txt)：375×812、768×1024、1440×900，另加五種尺寸，各跑實際 Chrome 的 3D／2D；三種指定尺寸各完成搜尋、歷史存讀及球隊建立與四回合對戰。截圖是實際瀏覽器原圖，僅為尺寸／觸控模擬，並非實體裝置。
+
+詳見[需求矩陣](../submission/W16/W16_requirements_matrix.md)、[兩項改善及重測](../submission/W16/change_log.txt)、[本次測試報告](../submission/W16/test_report.txt)。下方保留前次 W16 設計及重現指令，不能以舊結果代替本次測試。
+
 本次延續 0522a98，不移除原有世界、30 支球隊、歷史資料、遊戲、模型或 31 隊自創球隊。原有 GitHub Pages 主分支不受影響。
 
 ## 學習目標

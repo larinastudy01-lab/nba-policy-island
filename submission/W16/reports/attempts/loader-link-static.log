@@ -1,0 +1,12 @@
+Map: terrain/layers use one world; scoreboard stays outside camera transform
+py : Traceback (most recent call last):
+位於 線路:2 字元:157
++ ... STEXITCODE; py -3 tests/check-static.py *> submission/W16/reports/reg ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "C:\00_larina\�Ǯ�\�j�|�W_ILT\����{���]�p\01_nba\tests\check-static.py", line 53, in <module>
+    assert ref.startswith("./"), ref
+           ~~~~~~~~~~~~~~^^^^^^
+AssertionError: ?map=2d&intro=skip

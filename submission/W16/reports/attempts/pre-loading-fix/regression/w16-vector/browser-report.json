@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-16T15:25:59.593Z",
+  "browser": "158.0.8127.108",
+  "mode": "Chromium headless, CSS viewport; simulated touch, not physical devices",
+  "layouts": [
+    {
+      "width": 375,
+      "height": 812,
+      "checks": {
+        "landing": true,
+        "menu": true,
+        "teamSearch": true,
+        "era": true,
+        "history": true,
+        "form": true,
+        "game": true,
+        "resize": true
+      },
+      "errors": [],
+      "renderer": "vector",
+      "autoLanding": true,
+      "menu": {
+        "viewport": 375,
+        "documentWidth": 375,
+        "dialogWidth": 375,
+        "dialogScroll": 375,
+        "gridColumns": 1,
+        "buttons": [
+          {
+            "text": "Explore America探索美國30 支球隊與城市旅程",
+            "height": 80
+          },
+          {
+            "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+            "height": 80
+          },
+          {
+            "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+            "height": 80
+          },
+          {
+            "text": "My Island我的城市球場、辦公室與訓練基地",
+            "height": 80
+          },
+          {
+            "text": "Championship冠軍挑戰離線快速對戰 MVP",
+            "height": 80
+          },
+          {
+            "text": "Collection收藏中心球迷造型、合影與周邊",
+            "height": 80
+          },
+          {
+            "text": "Settings遊戲設定光照、年代、畫質與音效",
+            "height": 80
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "era": {
+        "viewport": 375,
+        "documentWidth": 375,
+        "dialogWidth": 375,
+        "dialogScroll": 375,
+        "gridColumns": 1,
+        "buttons": [
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "已選擇",
+            "height": 48
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "historyButtonY": 307
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": {
+        "landing": true,
+        "menu": true,
+        "teamSearch": true,
+        "era": true,
+        "history": true,
+        "form": true,
+        "game": true,
+        "resize": true
+      },
+      "errors": [],
+      "renderer": "vector",
+      "autoLanding": true,
+      "menu": {
+        "viewport": 768,
+        "documentWidth": 768,
+        "dialogWidth": 730,
+        "dialogScroll": 730,
+        "gridColumns": 2,
+        "buttons": [
+          {
+            "text": "Explore America探索美國30 支球隊與城市旅程",
+            "height": 100
+          },
+          {
+            "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+            "height": 100
+          },
+          {
+            "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+            "height": 100
+          },
+          {
+            "text": "My Island我的城市球場、辦公室與訓練基地",
+            "height": 100
+          },
+          {
+            "text": "Championship冠軍挑戰離線快速對戰 MVP",
+            "height": 100
+          },
+          {
+            "text": "Collection收藏中心球迷造型、合影與周邊",
+            "height": 100
+          },
+          {
+            "text": "Settings遊戲設定光照、年代、畫質與音效",
+            "height": 100
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "era": {
+        "viewport": 768,
+        "documentWidth": 768,
+        "dialogWidth": 730,
+        "dialogScroll": 730,
+        "gridColumns": 2,
+        "buttons": [
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "已選擇",
+            "height": 48
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "historyButtonY": 269
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": {
+        "landing": true,
+        "menu": true,
+        "teamSearch": true,
+        "era": true,
+        "history": true,
+        "form": true,
+        "game": true,
+        "resize": true
+      },
+      "errors": [],
+      "renderer": "vector",
+      "autoLanding": false,
+      "menu": {
+        "viewport": 1440,
+        "documentWidth": 1440,
+        "dialogWidth": 1038,
+        "dialogScroll": 1038,
+        "gridColumns": 4,
+        "buttons": [
+          {
+            "text": "Explore America探索美國30 支球隊與城市旅程",
+            "height": 100
+          },
+          {
+            "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+            "height": 100
+          },
+          {
+            "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+            "height": 100
+          },
+          {
+            "text": "My Island我的城市球場、辦公室與訓練基地",
+            "height": 100
+          },
+          {
+            "text": "Championship冠軍挑戰離線快速對戰 MVP",
+            "height": 100
+          },
+          {
+            "text": "Collection收藏中心球迷造型、合影與周邊",
+            "height": 100
+          },
+          {
+            "text": "Settings遊戲設定光照、年代、畫質與音效",
+            "height": 100
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "era": {
+        "viewport": 1440,
+        "documentWidth": 1440,
+        "dialogWidth": 1038,
+        "dialogScroll": 1038,
+        "gridColumns": 3,
+        "buttons": [
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "套用這個年代",
+            "height": 48
+          },
+          {
+            "text": "已選擇",
+            "height": 48
+          }
+        ],
+        "horizontalOverflow": false
+      },
+      "historyButtonY": 263
+    }
+  ],
+  "errors": []
+}

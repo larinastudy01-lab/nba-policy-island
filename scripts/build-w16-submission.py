@@ -8,7 +8,7 @@ OUT = ROOT / 'submission/W16'
 TZ = timezone(timedelta(hours=8))
 def read(path):
     data = path.read_bytes()
-    return data.decode('utf-16' if data.startswith((b'\xff\xfe', b'\xfe\xff')) else 'utf-8-sig')
+    return data.decode('utf-16' if data.startswith((b'\xff\xfe', b'\xfe\xff')) else 'utf-8-sig').replace('\r','')
 def load(path, default=None):
     return json.loads(read(path)) if path.exists() else default
 def write(name, text):
@@ -20,8 +20,8 @@ def dump(name, data):
 def git(*args):
     return subprocess.check_output(['git', '-c', f'safe.directory={ROOT}', *args], cwd=ROOT).decode('utf-8').strip()
 
-for p in OUT.rglob('*.log'):
-    p.write_text(read(p), encoding='utf-8')
+for p in (OUT/'reports').rglob('*.log'):
+    p.write_text('\n'.join(line.rstrip() for line in read(p).splitlines()).rstrip()+'\n', encoding='utf-8', newline='\n')
 final = load(OUT/'reports/final/browser-report.json', {})
 public = load(OUT/'reports/public/browser-report.json', {})
 baseline = load(OUT/'reports/baseline/browser-report.json', {})
@@ -54,10 +54,10 @@ perf = load(OUT/'reports/regression/performance/performance-report.json', {})
 perf_rows = perf.get('performance', [])
 perf_summary = '\n'.join(f"{r.get('scenario')}：{r.get('fps',0):.2f} FPS，draw calls {r.get('drawCalls')}" for r in perf_rows if 'soak' not in r.get('scenario',''))
 dump('reports/performance-report.json', {'generatedAt':now,'physicalDevices':False,'source':legacy['performance']['record'],'measurements':perf,'localAcceptanceSnapshots':final.get('performance',[]),'limitations':'桌面 Chrome 與同一硬體的手機模擬。FPS 不等同實體手機／網際網路冷載效能。'})
-dump('reports/regression-report.json', {'generatedAt':now,'sourceCommit':source_commit,'unit':unit,'acceptance':summary,'suites':legacy,'public':public.get('summary',{}),'historical':'2026-11-29 的 311 項只屬歷史；baseline/unit.log 為本次修改前重新執行的 311 項。','notTestedScopeCount':4,'notTested':['實體手機與平板','macOS Safari','真人跨裝置 PK（未配置）','不同 GPU／弱網長時間穩定度']})
+dump('reports/regression-report.json', {'generatedAt':now,'sourceCommit':source_commit,'unit':unit,'acceptance':summary,'suites':legacy,'public':public.get('summary',{}),'loading':loading.get('summary',{}),'initialPublic':initial_public.get('summary',{}),'historical':'2026-11-29 的 311 項只屬歷史；baseline/unit.log 為本次修改前重新執行的 311 項。','notTestedScopeCount':4,'notTested':['實體手機與平板','macOS Safari','真人跨裝置 PK（未配置）','不同 GPU／弱網長時間穩定度']})
 
 images=[]
-for p in sorted(OUT.rglob('*.png')):
+for p in sorted([* (OUT/'screenshots').rglob('*.png'), * (OUT/'reports').rglob('*.png')]):
     data=p.read_bytes()
     assert data[:8]==b'\x89PNG\r\n\x1a\n',p
     w,h=struct.unpack('>II',data[16:24])
@@ -121,6 +121,9 @@ write('README_繳交說明.txt',f'''夢回 NBA｜NBA Through the Ages — W16 �
 五個區域及互動畫面：screenshots/exploration/、interactions/、fallback/。
 機器原始報告、環境、時間、步驟及 SHA-256：reports/。
 本機與公開網站測試分開；公開網站結果見 reports/public/。
+Phase12：video/ 有59.5秒正式配音影片、純字幕版、封面、SRT、旁白稿、分鏡、製作程式與品質報告。
+正式配音MP4已納入最終ZIP；原始錄影、音訊母帶及純字幕版MP4保留本機，沒有重複裝入ZIP。
+影片真實四島、三類以上互動與三種視窗尺寸均有展示；語音訊號與長度已檢查，主觀聽感請本人審聽。
 
 這是可透過網址展示的作品與繳交文件包，沒有內含整個大型模型庫。
 工作區沒有找到老師的 W16-期末作業.docx，因此提供 W16_Stage1-6_作答內容.md；未假造五頁原始版型。
@@ -211,6 +214,7 @@ history='''AI 共創紀錄的可取得範圍
 Three.js：36 個本地 GLB 與程序幾何；見 ASSET_LICENSES.md、FRANCHISE_JOURNEY_V2.md。
 本次實際代理工作指令（作業摘要，不是學生逐字發言）：先跑原測試、記錄基準；以真實 Chrome 重現空白表單；比較原生驗證與欄位定位方案；在既有主選單加歷史直達；重跑三尺寸完整流程、30 隊、15 互動、WebGL 故障備援；保存原始報告與前後圖。
 本次 AI 的兩組解法與工程採用理由見 change_log.txt；學生採納與反思需本人確認。
+Phase 12 使用者指令摘要（不是逐字原文）：以最新版真實網站錄影，製作不超過60秒、1080p、繁體字幕與台灣中文女聲的作品導覽，保存原始素材及製作程式，將正式影片納入W16繳交ZIP。依原始規格實測旁白長度，不生成假網站功能、不偽造比分與測試通過。
 
 以下為可供日後使用的「建議提示詞」，未聲稱曾於歷史對話使用：
 「請比較像素與非像素微縮城市對 NBA 歷史探索的可讀性與效能。」
@@ -269,7 +273,7 @@ write('作品導覽稿.txt','''30 秒精簡版（草稿，請實際朗讀計時�
 6:40–7:25 AI 除錯：展示 issue01／02 前後圖、AI兩方案、選擇理由與重測；學生區分自己的決策和 AI 建議。
 7:25–8:00 授權、限制與反思：模型署名、隊徽使用權待確認、真人PK未配置、真機待驗，以及下一步。
 
-本檔是導覽講稿，沒有宣稱已製作或錄製導覽影片。
+本檔是課堂口頭導覽講稿。Phase 12 的影片、實測旁白長度、字幕及製作程式另見 video/；以 video/video_manifest.json 實際存在的輸出為準。
 ''')
 
 requirements=[

@@ -1,0 +1,12 @@
+{
+  "createdAt": "2026-12-16T17:41:27.871062+00:00",
+  "stagedFiles": 344,
+  "secretPatternFindings": 0,
+  "filesOver50MiB": [],
+  "excludedPrivateUserPromptFiles": true,
+  "excludedNodeModulesAndRawMedia": true,
+  "pythonAndRecordingSyntax": "passed",
+  "jsonParse": "passed",
+  "gitDiffCheck": "passed",
+  "logFormatting": "UTF-8/LF normalized; original report log bytes retained in reports/original-log-bytes.zip"
+}

@@ -7,3 +7,10 @@ node_modules/
 .env.*
 __pycache__/
 *.pyc
+/W16_期末專題_陳彥妤_S11127044.zip
+/submission/W16/video/raw_recordings/
+/submission/W16/video/video_source/audio/
+/submission/W16/video/video_source/rendered/
+/submission/W16/video/*.mp4
+/submission/W16_package_verification.json
+/submission/W16/reports/final-release.json

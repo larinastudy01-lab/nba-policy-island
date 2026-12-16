@@ -1,0 +1,20 @@
+{
+  "commit": "3200e3410d34114bf55a1d14c911abd1499190f0",
+  "baseline": "16ddfcdd4413d19388f8f05058baaf302acdcf79",
+  "branch": "integration/w16-final-acceptance",
+  "recordedAt": "2026-12-16T15:38:09.390344+00:00",
+  "files": {
+    "index.html": "40d4f57053839e2480b67063b75cb7c4317a2263fb3e7558ececbe2679cb1a58",
+    "style.css": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+    "script.js": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+    "assets/franchise-core.js": "914695fb33735c0fd8f7aafc1949ecadbc934dbdec848606db440faa081163a9",
+    "assets/franchise-ui.js": "b6096dbcb323da2e5224063805c7fb0b0d8158bc0b9d5574ebd447efe46de250",
+    "assets/franchise.css": "b2e2ef3482637fcf736a7cc7dce2cbe1de9f2b1da5933a9391b6ea4476be3e13",
+    "assets/w16-rwd.css": "1e964a16d1c64b00d288d39044f9f787d11b60263d72fa4c30c3e0e6bdad4ce3",
+    "assets/map-bootstrap.js": "3dbe9d978895168c2774683e4a99f2a8109aa245f673ae563441f339f476aa03",
+    "assets/map-controller.js": "89dacc763ab1d3ca0b715dcf06f9a1a00bc9cab8b89a208ba1eaf4e9877d0461",
+    "assets/three-map/main.js": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5",
+    "assets/three-map/version.json": "2e0c53940781b15b9c21e075011a60fe26b1c858f18f501d8b1426f858e4729d"
+  },
+  "runtimeMatchesCapturedTests": true
+}

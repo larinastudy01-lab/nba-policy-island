@@ -1,0 +1,2410 @@
+{
+  "generatedAt": "2026-12-17T01:40:48+08:00",
+  "physicalDevices": false,
+  "source": "reports/regression/performance/performance-report.json",
+  "measurements": {
+    "version": "journey-franchise-v2",
+    "recordedAt": "2026-12-16T15:56:25.281Z",
+    "measurement": "fresh 6.5-second near-view window after idle reset",
+    "checks": [
+      "Static overview stops rendering: desktop",
+      "Actual scene: final removes LIVE rings while night lighting/headlights remain",
+      "Actual scene: away Warriors do not glow, home Lakers do",
+      "Three repeated 3-island cycles: detail cache <= 2, geometry/texture counts stable",
+      "Static overview stops rendering: mobile emulation",
+      "No real-browser runtime/shader errors"
+    ],
+    "errors": [],
+    "performance": [
+      {
+        "scenario": "warriors-desktop",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 2556.899999976158,
+        "modelsReadyMs": 6095.799999982119,
+        "fps": 60.00800106680894,
+        "frameMsP95": 18.600000000000364,
+        "drawCalls": 614,
+        "triangles": 784398,
+        "geometries": 735,
+        "textures": 38,
+        "jsHeapBytes": 116348077,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 347,
+        "quality": "medium",
+        "activeDetails": 1,
+        "cachedDetails": 1,
+        "modelFiles": 20,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "warriors",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 19,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-sport-yellow",
+            "poly-sport-coupe",
+            "poly-sport-roadster",
+            "poly-city-taxi",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "vinish-security-guard"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": true,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": true,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": true,
+            "lights": false,
+            "position": [
+              88.65964368123132,
+              2.3400000000000003,
+              135.54739965635878
+            ],
+            "heading": -0.7182495809217869,
+            "route": "bay-cruise",
+            "distance": 110.12752799999993,
+            "speed": 12,
+            "wheelAngle": 36.70917599999998,
+            "paused": false
+          },
+          {
+            "id": "park-poly-sport-coupe",
+            "model": "poly-sport-coupe",
+            "visible": true,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-sport-roadster",
+            "model": "poly-sport-roadster",
+            "visible": true,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": true,
+            "lights": false,
+            "position": [
+              79.49805208401843,
+              2.3400000000000003,
+              139.4373169895701
+            ],
+            "heading": -3.8598422345115795,
+            "route": "bay-cruise",
+            "distance": 243.59356706164021,
+            "speed": 12,
+            "wheelAngle": 36.75948799999996,
+            "paused": false
+          },
+          {
+            "id": "park-poly-sport-yellow",
+            "model": "poly-sport-yellow",
+            "visible": true,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": true,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 886.5964368123131,
+          "y": 1355.4739965635877,
+          "heading": -0.7182495809217873,
+          "view": "rear",
+          "flip": false,
+          "corner": false,
+          "speed": 12,
+          "distance": 110.12752799999993
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "vinish-street-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-portable-shot-clock",
+          "vinish-ball-rack",
+          "innerscene-arena",
+          "poly-golden-gate",
+          "polyhaven-bench",
+          "vinish-wedge-supercar",
+          "vinish-security-guard"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 73.26303704241296,
+          "z": 148.4507913386412,
+          "span": 57.00000000000003
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 1000
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "recordedAt": "2026-12-16T15:55:38.134Z"
+      },
+      {
+        "scenario": "lakers-desktop",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 2556.899999976158,
+        "modelsReadyMs": 6095.799999982119,
+        "fps": 59.990001666388935,
+        "frameMsP95": 18.700000000000728,
+        "drawCalls": 303,
+        "triangles": 368160,
+        "geometries": 823,
+        "textures": 47,
+        "jsHeapBytes": 121347626,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 744,
+        "quality": "medium",
+        "activeDetails": 1,
+        "cachedDetails": 2,
+        "modelFiles": 31,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "lakers",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 30,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-sport-yellow",
+            "poly-sport-coupe",
+            "poly-sport-roadster",
+            "poly-city-taxi",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "vinish-security-guard",
+            "vinish-arena-hoop",
+            "vinish-team-bench",
+            "vinish-scorers-table",
+            "vinish-flip-scoreboard",
+            "vinish-youth-hoop",
+            "poly-large-building",
+            "poly-city-food-van",
+            "poly-palm-tree",
+            "vinish-coconut-palm",
+            "poly-animated-human",
+            "poly-street-straight"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              88.75918455453198,
+              2.3400000000000003,
+              135.44886313107017
+            ],
+            "heading": -0.7848177446975939,
+            "route": "bay-cruise",
+            "distance": 111.52835999999995,
+            "speed": 0,
+            "wheelAngle": 37.17611999999998,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-coupe",
+            "model": "poly-sport-coupe",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-sport-roadster",
+            "model": "poly-sport-roadster",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": false,
+            "lights": false,
+            "position": [
+              79.29005475165125,
+              2.3400000000000003,
+              139.61910160753357
+            ],
+            "heading": -3.85984223451158,
+            "route": "bay-cruise",
+            "distance": 246.35596706164017,
+            "speed": 0,
+            "wheelAngle": 37.680287999999976,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-yellow",
+            "model": "poly-sport-yellow",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 887.5918455453198,
+          "y": 1354.4886313107017,
+          "heading": -0.7848177446975941,
+          "view": "rear",
+          "flip": false,
+          "corner": true,
+          "speed": 0,
+          "distance": 111.52835999999995
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "vinish-arena-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-team-bench",
+          "vinish-scorers-table",
+          "vinish-flip-scoreboard",
+          "vinish-youth-hoop",
+          "poly-large-building",
+          "poly-city-food-van",
+          "poly-palm-tree",
+          "vinish-coconut-palm",
+          "poly-animated-human",
+          "poly-street-straight"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 86.38721511300287,
+          "z": 182.31611518005502,
+          "span": 53.00000000000003
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 1000
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "recordedAt": "2026-12-16T15:55:45.107Z"
+      },
+      {
+        "scenario": "bulls-desktop",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 2556.899999976158,
+        "modelsReadyMs": 6095.799999982119,
+        "fps": 59.99200106652451,
+        "frameMsP95": 18.700000000000728,
+        "drawCalls": 194,
+        "triangles": 236842,
+        "geometries": 839,
+        "textures": 31,
+        "jsHeapBytes": 112574172,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 1155,
+        "quality": "medium",
+        "activeDetails": 1,
+        "cachedDetails": 2,
+        "modelFiles": 32,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "bulls",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 31,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-sport-yellow",
+            "poly-sport-coupe",
+            "poly-sport-roadster",
+            "poly-city-taxi",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "vinish-security-guard",
+            "vinish-arena-hoop",
+            "vinish-team-bench",
+            "vinish-scorers-table",
+            "vinish-flip-scoreboard",
+            "vinish-youth-hoop",
+            "poly-large-building",
+            "poly-city-food-van",
+            "poly-palm-tree",
+            "vinish-coconut-palm",
+            "poly-animated-human",
+            "poly-street-straight",
+            "poly-animated-hoop"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              88.75918455453198,
+              2.3400000000000003,
+              135.44886313107017
+            ],
+            "heading": -0.784817744697594,
+            "route": "bay-cruise",
+            "distance": 111.52835999999995,
+            "speed": 0,
+            "wheelAngle": 37.17611999999998,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-coupe",
+            "model": "poly-sport-coupe",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-sport-roadster",
+            "model": "poly-sport-roadster",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": false,
+            "lights": false,
+            "position": [
+              79.29005475165125,
+              2.3400000000000003,
+              139.61910160753357
+            ],
+            "heading": -3.85984223451158,
+            "route": "bay-cruise",
+            "distance": 246.35596706164017,
+            "speed": 0,
+            "wheelAngle": 37.680287999999976,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-yellow",
+            "model": "poly-sport-yellow",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 887.5918455453198,
+          "y": 1354.4886313107017,
+          "heading": -0.7848177446975941,
+          "view": "rear",
+          "flip": false,
+          "corner": true,
+          "speed": 0,
+          "distance": 111.52835999999995
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "poly-animated-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "poly-large-building",
+          "polyhaven-bench"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 307.45088113931627,
+          "z": 136.07924055371643,
+          "span": 53.00000000000002
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 1000
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "recordedAt": "2026-12-16T15:55:51.948Z"
+      },
+      {
+        "scenario": "detail-soak-cycle-1",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 2556.899999976158,
+        "modelsReadyMs": 6095.799999982119,
+        "fps": 59.69847212384908,
+        "frameMsP95": 24.200000000000728,
+        "drawCalls": 194,
+        "triangles": 236842,
+        "geometries": 836,
+        "textures": 32,
+        "jsHeapBytes": 124270987,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 1540,
+        "quality": "medium",
+        "activeDetails": 1,
+        "cachedDetails": 2,
+        "modelFiles": 32,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "bulls",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 31,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-sport-yellow",
+            "poly-sport-coupe",
+            "poly-sport-roadster",
+            "poly-city-taxi",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "vinish-security-guard",
+            "vinish-arena-hoop",
+            "vinish-team-bench",
+            "vinish-scorers-table",
+            "vinish-flip-scoreboard",
+            "vinish-youth-hoop",
+            "poly-large-building",
+            "poly-city-food-van",
+            "poly-palm-tree",
+            "vinish-coconut-palm",
+            "poly-animated-human",
+            "poly-street-straight",
+            "poly-animated-hoop"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              86.91927388176627,
+              2.3400000000000003,
+              133.03883654454395
+            ],
+            "heading": -3.4332147375351934,
+            "route": "bay-cruise",
+            "distance": 145.51341599999995,
+            "speed": 0,
+            "wheelAngle": 48.50447200000009,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-coupe",
+            "model": "poly-sport-coupe",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-sport-roadster",
+            "model": "poly-sport-roadster",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": false,
+            "lights": false,
+            "position": [
+              80.57988558706498,
+              2.3400000000000003,
+              142.30476890860373
+            ],
+            "heading": -6.091681723935912,
+            "route": "bay-cruise",
+            "distance": 4.086345016557318,
+            "speed": 0,
+            "wheelAngle": 49.503680000000074,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-yellow",
+            "model": "poly-sport-yellow",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 869.1927388176626,
+          "y": 1330.3883654454396,
+          "heading": 2.849970565794734,
+          "view": "front",
+          "flip": true,
+          "corner": true,
+          "speed": 0,
+          "distance": 145.51341599999995
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "poly-animated-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "poly-large-building",
+          "polyhaven-bench"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 307.17748601615415,
+          "z": 136.1363882634855,
+          "span": 53.00000378282689
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 1000
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "recordedAt": "2026-12-16T15:55:58.428Z"
+      },
+      {
+        "scenario": "detail-soak-cycle-2",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 2556.899999976158,
+        "modelsReadyMs": 6095.799999982119,
+        "fps": 59.692432213678586,
+        "frameMsP95": 24.599999999998545,
+        "drawCalls": 194,
+        "triangles": 236842,
+        "geometries": 836,
+        "textures": 32,
+        "jsHeapBytes": 124038556,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 1729,
+        "quality": "medium",
+        "activeDetails": 1,
+        "cachedDetails": 2,
+        "modelFiles": 32,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "bulls",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 31,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-sport-yellow",
+            "poly-sport-coupe",
+            "poly-sport-roadster",
+            "poly-city-taxi",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "vinish-security-guard",
+            "vinish-arena-hoop",
+            "vinish-team-bench",
+            "vinish-scorers-table",
+            "vinish-flip-scoreboard",
+            "vinish-youth-hoop",
+            "poly-large-building",
+            "poly-city-food-van",
+            "poly-palm-tree",
+            "vinish-coconut-palm",
+            "poly-animated-human",
+            "poly-street-straight",
+            "poly-animated-hoop"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              85.15584329050665,
+              2.3400000000000003,
+              134.49254485579596
+            ],
+            "heading": -3.8598422344906043,
+            "route": "bay-cruise",
+            "distance": 168.45278400000004,
+            "speed": 0,
+            "wheelAngle": 56.150928000000086,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-coupe",
+            "model": "poly-sport-coupe",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-sport-roadster",
+            "model": "poly-sport-roadster",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": false,
+            "lights": false,
+            "position": [
+              81.59174140271335,
+              2.3400000000000003,
+              141.72457462721584
+            ],
+            "heading": -7.001434887261597,
+            "route": "bay-cruise",
+            "distance": 16.259145016557255,
+            "speed": 0,
+            "wheelAngle": 53.56128000000005,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-yellow",
+            "model": "poly-sport-yellow",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 851.5584329050665,
+          "y": 1344.9254485579595,
+          "heading": 2.423343072668006,
+          "view": "front",
+          "flip": true,
+          "corner": false,
+          "speed": 0,
+          "distance": 168.45278400000004
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "poly-animated-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "poly-large-building",
+          "polyhaven-bench"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 307.1776662354829,
+          "z": 136.13634461554457,
+          "span": 53.000004433344905
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 1000
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "recordedAt": "2026-12-16T15:56:01.619Z"
+      },
+      {
+        "scenario": "detail-soak-cycle-3",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 2556.899999976158,
+        "modelsReadyMs": 6095.799999982119,
+        "fps": 59.98200539838031,
+        "frameMsP95": 24.5,
+        "drawCalls": 194,
+        "triangles": 236842,
+        "geometries": 836,
+        "textures": 32,
+        "jsHeapBytes": 121110405,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 1922,
+        "quality": "medium",
+        "activeDetails": 1,
+        "cachedDetails": 2,
+        "modelFiles": 32,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "bulls",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 31,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-sport-yellow",
+            "poly-sport-coupe",
+            "poly-sport-roadster",
+            "poly-city-taxi",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "vinish-security-guard",
+            "vinish-arena-hoop",
+            "vinish-team-bench",
+            "vinish-scorers-table",
+            "vinish-flip-scoreboard",
+            "vinish-youth-hoop",
+            "poly-large-building",
+            "poly-city-food-van",
+            "poly-palm-tree",
+            "vinish-coconut-palm",
+            "poly-animated-human",
+            "poly-street-straight",
+            "poly-animated-hoop"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": false,
+            "lights": false,
+            "position": [
+              82.77905361721429,
+              2.3400000000000003,
+              136.56980131779838
+            ],
+            "heading": -3.85984223451158,
+            "route": "bay-cruise",
+            "distance": 200.01878400000024,
+            "speed": 0,
+            "wheelAngle": 66.67292800000016,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-coupe",
+            "model": "poly-sport-coupe",
+            "visible": false,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-sport-roadster",
+            "model": "poly-sport-roadster",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": false,
+            "lights": false,
+            "position": [
+              83.96853107600572,
+              2.3400000000000003,
+              139.64731816521342
+            ],
+            "heading": -7.001434888101373,
+            "route": "bay-cruise",
+            "distance": 47.82514501655741,
+            "speed": 0,
+            "wheelAngle": 64.08328000000009,
+            "paused": true
+          },
+          {
+            "id": "park-poly-sport-yellow",
+            "model": "poly-sport-yellow",
+            "visible": false,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              157.15079133864114
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": false,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 827.7905361721429,
+          "y": 1365.6980131779837,
+          "heading": 2.423343072668006,
+          "view": "front",
+          "flip": true,
+          "corner": false,
+          "speed": 0,
+          "distance": 200.01878400000024
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "poly-animated-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "poly-large-building",
+          "polyhaven-bench"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 307.19850750176084,
+          "z": 136.1319989521435,
+          "span": 53.000002967063004
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 1440,
+          "height": 1000
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "recordedAt": "2026-12-16T15:56:04.834Z"
+      },
+      {
+        "scenario": "warriors-mobile-emulation-cold",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 1689.5,
+        "modelsReadyMs": 4434.4000000059605,
+        "fps": 27.628973583631367,
+        "frameMsP95": 42.5,
+        "drawCalls": 291,
+        "triangles": 381188,
+        "geometries": 693,
+        "textures": 41,
+        "jsHeapBytes": 99735704,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 187,
+        "quality": "low",
+        "activeDetails": 1,
+        "cachedDetails": 1,
+        "modelFiles": 17,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "warriors",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 16,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-city-taxi",
+            "vinish-security-guard"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": true,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": true,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": true,
+            "lights": false,
+            "position": [
+              88.63893611014882,
+              2.3400000000000003,
+              135.56549757067017
+            ],
+            "heading": -0.7182495809217871,
+            "route": "bay-cruise",
+            "distance": 109.85251199999998,
+            "speed": 12,
+            "wheelAngle": 36.61750399999999,
+            "paused": false
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": true,
+            "lights": false,
+            "position": [
+              79.50893263951957,
+              2.3400000000000003,
+              139.42780764826028
+            ],
+            "heading": -3.859842234511579,
+            "route": "bay-cruise",
+            "distance": 243.44906306164032,
+            "speed": 12,
+            "wheelAngle": 36.71132000000001,
+            "paused": false
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": true,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 886.3893611014881,
+          "y": 1355.6549757067016,
+          "heading": -0.7182495809217873,
+          "view": "rear",
+          "flip": false,
+          "corner": false,
+          "speed": 12,
+          "distance": 109.85251199999998
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "vinish-street-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-portable-shot-clock",
+          "vinish-ball-rack",
+          "innerscene-arena",
+          "poly-golden-gate",
+          "polyhaven-bench",
+          "vinish-wedge-supercar",
+          "vinish-security-guard"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 73.26303704241293,
+          "z": 148.45079133864118,
+          "span": 57.000000000000014
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 390,
+          "height": 844
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "recordedAt": "2026-12-16T15:56:18.090Z"
+      },
+      {
+        "scenario": "warriors-mobile-emulation-warm",
+        "version": "journey-franchise-v2",
+        "firstFrameMs": 1689.5,
+        "modelsReadyMs": 4434.4000000059605,
+        "fps": 29.971527049303166,
+        "frameMsP95": 42.19999999999891,
+        "drawCalls": 291,
+        "triangles": 381188,
+        "geometries": 693,
+        "textures": 41,
+        "jsHeapBytes": 98227698,
+        "errors": [],
+        "modelErrors": [],
+        "frames": 384,
+        "quality": "low",
+        "activeDetails": 1,
+        "cachedDetails": 1,
+        "modelFiles": 17,
+        "renderer": "journey-franchise-v2",
+        "era": "new-generation",
+        "adaptiveLow": false,
+        "intro": {
+          "elapsed": 0,
+          "stage": 0,
+          "complete": false,
+          "active": false
+        },
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "teamId": "warriors",
+        "overview": false,
+        "theme": "day",
+        "position": {
+          "x": 677.630370424129,
+          "y": 1498.5079133864112,
+          "locationId": "warriors",
+          "targetId": "warriors",
+          "direction": "se",
+          "frame": 0,
+          "moving": false
+        },
+        "downloadedModels": {
+          "cached": 16,
+          "ids": [
+            "vinish-half-court",
+            "vinish-street-hoop",
+            "vinish-led-scoreboard",
+            "vinish-bleachers",
+            "vinish-two-tone-basketball",
+            "vinish-portable-shot-clock",
+            "vinish-ball-rack",
+            "innerscene-arena",
+            "poly-golden-gate",
+            "polyhaven-bench",
+            "vinish-wedge-supercar",
+            "poly-f40",
+            "poly-gtr",
+            "poly-lambo",
+            "poly-city-taxi",
+            "vinish-security-guard"
+          ],
+          "failures": []
+        },
+        "vehicles": [
+          {
+            "id": "park-poly-f40",
+            "model": "poly-f40",
+            "visible": true,
+            "lights": false,
+            "position": [
+              87.2630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "park-poly-gtr",
+            "model": "poly-gtr",
+            "visible": true,
+            "lights": false,
+            "position": [
+              90.8630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          },
+          {
+            "id": "bay-gt",
+            "model": "poly-gtr",
+            "visible": true,
+            "lights": false,
+            "position": [
+              82.90698733697916,
+              2.3400000000000003,
+              136.45799035317003
+            ],
+            "heading": -3.8598421020917297,
+            "route": "bay-cruise",
+            "distance": 198.31970400000023,
+            "speed": 30,
+            "wheelAngle": 66.10656799999998,
+            "paused": false
+          },
+          {
+            "id": "bay-taxi",
+            "model": "poly-city-taxi",
+            "visible": true,
+            "lights": false,
+            "position": [
+              83.85780095836184,
+              2.3400000000000003,
+              139.74409359932048
+            ],
+            "heading": -7.001429992758959,
+            "route": "bay-cruise",
+            "distance": 46.35454501655607,
+            "speed": 30,
+            "wheelAngle": 63.59307999999997,
+            "paused": false
+          },
+          {
+            "id": "park-poly-lambo",
+            "model": "poly-lambo",
+            "visible": true,
+            "lights": false,
+            "position": [
+              94.4630370424129,
+              2.3200000000000003,
+              153.45079133864112
+            ],
+            "heading": 3.141592653589793
+          }
+        ],
+        "drive": {
+          "active": false,
+          "throttle": 0,
+          "x": 829.0698733697915,
+          "y": 1364.5799035317002,
+          "heading": 2.423343072668006,
+          "view": "front",
+          "flip": true,
+          "corner": false,
+          "speed": 30,
+          "distance": 198.31970400000023
+        },
+        "visuals": {
+          "cached": 1,
+          "game": null,
+          "errors": [],
+          "gameFPS": null,
+          "gameAnimation": false
+        },
+        "placedModels": [
+          "vinish-half-court",
+          "vinish-street-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-portable-shot-clock",
+          "vinish-ball-rack",
+          "innerscene-arena",
+          "poly-golden-gate",
+          "polyhaven-bench",
+          "vinish-wedge-supercar",
+          "vinish-security-guard"
+        ],
+        "cityLandmarks": [
+          "city-warriors",
+          "city-lakers",
+          "city-clippers",
+          "city-kings",
+          "city-suns",
+          "city-blazers",
+          "city-jazz",
+          "city-nuggets",
+          "city-thunder",
+          "city-timberwolves",
+          "city-mavericks",
+          "city-rockets",
+          "city-spurs",
+          "city-grizzlies",
+          "city-pelicans",
+          "city-celtics",
+          "city-knicks",
+          "city-nets",
+          "city-sixers",
+          "city-raptors",
+          "city-bulls",
+          "city-bucks",
+          "city-pistons",
+          "city-pacers",
+          "city-cavaliers",
+          "city-hawks",
+          "city-hornets",
+          "city-heat",
+          "city-magic",
+          "city-wizards"
+        ],
+        "franchiseIsland": true,
+        "exploreLevel": "city",
+        "lighting": {
+          "night": false,
+          "phase": "day",
+          "lamps": false,
+          "live": [
+            "lakers",
+            "clippers",
+            "mavericks",
+            "celtics",
+            "spurs",
+            "suns",
+            "bucks",
+            "heat",
+            "nets",
+            "jazz",
+            "blazers",
+            "grizzlies",
+            "pistons",
+            "wizards",
+            "hornets"
+          ],
+          "beams": []
+        },
+        "encounterVisible": false,
+        "camera": {
+          "x": 73.26303704241292,
+          "z": 148.45079133864115,
+          "span": 57.00000000000001
+        },
+        "loopScheduled": true,
+        "paused": false,
+        "devicePixelRatio": 1,
+        "canvas": {
+          "width": 390,
+          "height": 844
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "recordedAt": "2026-12-16T15:56:24.626Z"
+      }
+    ],
+    "note": "Mobile is Chrome emulation on recorded desktop GPU. Physical device FPS and long session remain pending."
+  },
+  "localAcceptanceSnapshots": [
+    {
+      "scenario": "local-desktop-warriors",
+      "measuredAt": "2026-12-16T17:14:35.236Z",
+      "version": "journey-franchise-v2",
+      "firstFrameMs": 1356.5,
+      "modelsReadyMs": 1708.2999999821186,
+      "fps": 7.857928650007857,
+      "frameMsP95": 1060.5,
+      "drawCalls": 251,
+      "triangles": 289770,
+      "geometries": 506,
+      "textures": 19,
+      "jsHeapBytes": 192623867,
+      "errors": [],
+      "modelErrors": [],
+      "frames": 11,
+      "quality": "medium",
+      "activeDetails": 0,
+      "cachedDetails": 1,
+      "modelFiles": 6,
+      "renderer": "journey-franchise-v2",
+      "era": "new-generation",
+      "adaptiveLow": false,
+      "intro": {
+        "elapsed": 0,
+        "stage": 0,
+        "complete": false,
+        "active": false
+      },
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "teamId": "warriors",
+      "overview": false,
+      "theme": "day",
+      "position": {
+        "x": 791.6303704241291,
+        "y": 1554.507913386411,
+        "locationId": "harbor-01",
+        "targetId": "harbor-01",
+        "direction": "se",
+        "frame": 0,
+        "moving": false
+      },
+      "downloadedModels": {
+        "cached": 12,
+        "ids": [
+          "vinish-half-court",
+          "vinish-street-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-portable-shot-clock",
+          "vinish-ball-rack",
+          "innerscene-arena",
+          "poly-golden-gate",
+          "polyhaven-bench",
+          "vinish-wedge-supercar",
+          "vinish-security-guard"
+        ],
+        "failures": []
+      },
+      "vehicles": [],
+      "drive": {
+        "active": false,
+        "throttle": 0,
+        "x": 802.4921847659865,
+        "y": 1420.7448881314635,
+        "heading": 0.7859785820973025,
+        "view": "front",
+        "flip": false,
+        "corner": true,
+        "speed": 0,
+        "distance": 0
+      },
+      "visuals": {
+        "cached": 1,
+        "game": null,
+        "errors": [],
+        "gameFPS": null,
+        "gameAnimation": false
+      },
+      "placedModels": [],
+      "cityLandmarks": [
+        "city-warriors",
+        "city-lakers",
+        "city-clippers",
+        "city-kings",
+        "city-suns",
+        "city-blazers",
+        "city-jazz",
+        "city-nuggets",
+        "city-thunder",
+        "city-timberwolves",
+        "city-mavericks",
+        "city-rockets",
+        "city-spurs",
+        "city-grizzlies",
+        "city-pelicans",
+        "city-celtics",
+        "city-knicks",
+        "city-nets",
+        "city-sixers",
+        "city-raptors",
+        "city-bulls",
+        "city-bucks",
+        "city-pistons",
+        "city-pacers",
+        "city-cavaliers",
+        "city-hawks",
+        "city-hornets",
+        "city-heat",
+        "city-magic",
+        "city-wizards"
+      ],
+      "franchiseIsland": true,
+      "exploreLevel": "city",
+      "lighting": {
+        "night": false,
+        "phase": "day",
+        "lamps": false,
+        "live": [
+          "lakers",
+          "clippers",
+          "mavericks",
+          "celtics",
+          "spurs",
+          "suns",
+          "bucks",
+          "heat",
+          "nets",
+          "jazz",
+          "blazers",
+          "grizzlies",
+          "pistons",
+          "wizards",
+          "hornets"
+        ],
+        "beams": []
+      },
+      "encounterVisible": false,
+      "camera": {
+        "x": 98.48884569050914,
+        "z": 150.57274729797376,
+        "span": 122.39270616524952
+      },
+      "loopScheduled": false,
+      "paused": true,
+      "devicePixelRatio": 1,
+      "canvas": {
+        "width": 1440,
+        "height": 900
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "recordedAt": "2026-12-16T17:14:35.239Z"
+    }
+  ],
+  "limitations": "桌面 Chrome 與同一硬體的手機模擬。FPS 不等同實體手機／網際網路冷載效能。"
+}

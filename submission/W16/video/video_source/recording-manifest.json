@@ -1,0 +1,256 @@
+{
+  "createdAt": "2026-12-16T17:26:22.963Z",
+  "physicalDevices": false,
+  "source": "Actual Chrome / local HTTP / original project / isolated demo storage",
+  "clips": {
+    "avatar": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 4.265,
+        "edit": 4.642,
+        "saved": 6.356
+      },
+      "recordedAt": "2026-12-16T17:26:23.708Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/avatar.webm",
+      "elapsed": 9.905
+    },
+    "overview": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 4.101,
+        "overview": 5.362,
+        "night": 8.64,
+        "day": 11.748
+      },
+      "recordedAt": "2026-12-16T17:35:30.438Z",
+      "localStorageKeys": 5,
+      "file": "raw_recordings/overview.webm",
+      "elapsed": 15.499
+    },
+    "warriors": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 2.988,
+        "panel": 5.073,
+        "city": 6.562,
+        "home": 15.25
+      },
+      "recordedAt": "2026-12-16T17:26:47.747Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/warriors.webm",
+      "elapsed": 18.038
+    },
+    "lakers": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 2.978,
+        "panel": 7.001,
+        "city": 8.485,
+        "home": 12.327
+      },
+      "recordedAt": "2026-12-16T17:27:06.058Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/lakers.webm",
+      "elapsed": 15.094
+    },
+    "bulls": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 2.942,
+        "panel": 9.101,
+        "city": 10.551,
+        "home": 14.322
+      },
+      "recordedAt": "2026-12-16T17:27:21.393Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/bulls.webm",
+      "elapsed": 17.085
+    },
+    "knicks": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 3.049,
+        "panel": 9.156,
+        "city": 10.633,
+        "home": 14.433
+      },
+      "recordedAt": "2026-12-16T17:27:38.748Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/knicks.webm",
+      "elapsed": 17.192
+    },
+    "shooting": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 3.037,
+        "gameReady": 5.676,
+        "scored": 6.254,
+        "result": 35.903
+      },
+      "recordedAt": "2026-12-16T17:27:56.179Z",
+      "hits": 1,
+      "finalHits": 1,
+      "localStorageKeys": 6,
+      "file": "raw_recordings/shooting.webm",
+      "elapsed": 39.448
+    },
+    "memory": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 2.961,
+        "read": 4.405,
+        "marked": 5.335,
+        "progress": 6.566
+      },
+      "recordedAt": "2026-12-16T17:28:35.873Z",
+      "localStorageKeys": 7,
+      "file": "raw_recordings/memory.webm",
+      "elapsed": 9.789
+    },
+    "franchise": {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "events": {
+        "ready": 2.965,
+        "edit": 3.245,
+        "saved": 4.769,
+        "island": 12.276,
+        "match": 16.241,
+        "action": 16.534,
+        "result": 20.275
+      },
+      "recordedAt": "2026-12-16T17:28:45.921Z",
+      "result": {
+        "id": "match-1797442142036-2378447243",
+        "opponentId": "warriors",
+        "opponentAbilities": {
+          "attack": 67,
+          "defense": 69,
+          "fictional": true
+        },
+        "teamName": "星海旅人",
+        "home": 106,
+        "away": 78,
+        "outcome": "win",
+        "reward": 120,
+        "seed": 2378447243,
+        "turns": [
+          {
+            "type": "shoot",
+            "hit": true,
+            "elapsed": 301
+          },
+          {
+            "type": "defense",
+            "hit": true,
+            "elapsed": 1718
+          },
+          {
+            "type": "shoot",
+            "hit": true,
+            "elapsed": 288
+          },
+          {
+            "type": "defense",
+            "hit": true,
+            "elapsed": 1722
+          }
+        ],
+        "date": "2026-12-16T17:29:02.036Z",
+        "offense": "balanced",
+        "defense": "balanced",
+        "lineup": [
+          "custom-0",
+          "custom-1",
+          "custom-2",
+          "custom-3",
+          "custom-4"
+        ]
+      },
+      "localStorageKeys": 7,
+      "file": "raw_recordings/franchise.webm",
+      "elapsed": 24.496
+    },
+    "rwd_375": {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "events": {
+        "ready": 3.252,
+        "menu": 3.37,
+        "history": 4.626,
+        "selected": 5.664,
+        "back": 6.881
+      },
+      "recordedAt": "2026-12-16T17:29:10.669Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/rwd_375.webm",
+      "elapsed": 10.063
+    },
+    "rwd_768": {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "events": {
+        "ready": 2.979,
+        "menu": 3.088,
+        "history": 4.345,
+        "selected": 5.372,
+        "back": 6.602
+      },
+      "recordedAt": "2026-12-16T17:29:20.965Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/rwd_768.webm",
+      "elapsed": 10.146
+    },
+    "rwd_1440": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "events": {
+        "ready": 3.072,
+        "menu": 3.168,
+        "history": 4.428,
+        "selected": 5.473,
+        "back": 6.703
+      },
+      "recordedAt": "2026-12-16T17:29:31.422Z",
+      "localStorageKeys": 6,
+      "file": "raw_recordings/rwd_1440.webm",
+      "elapsed": 10.554
+    }
+  },
+  "errors": [],
+  "browser": "158.0.8127.108",
+  "completedAt": "2026-12-16T17:35:46.104Z"
+}

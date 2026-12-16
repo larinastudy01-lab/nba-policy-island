@@ -1,0 +1,47 @@
+{
+  "startedAt": "2026-12-16T15:16:07.515Z",
+  "timezone": "Asia/Taipei",
+  "phase": "baseline",
+  "scope": "local",
+  "commit": "16ddfcdd4413d19388f8f05058baaf302acdcf79",
+  "sourceSHA256": {
+    "index.html": "40d4f57053839e2480b67063b75cb7c4317a2263fb3e7558ececbe2679cb1a58",
+    "script.js": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+    "style.css": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+    "assets/franchise-ui.js": "2dc62800afc95d029a54648d3739d46f62c414b8590536a57b4c68973faa9232",
+    "assets/w16-rwd.css": "526a0c6faa22b51d1a6292ad6cf98a0e0950f521dcc37ddb04dbe17dbbcc182f",
+    "assets/franchise-core.js": "9e5dd8e25c69f88bbea1340dc205659f3b111001893d5e0bf2dff468a3a66ca6",
+    "assets/map-bootstrap.js": "3dbe9d978895168c2774683e4a99f2a8109aa245f673ae563441f339f476aa03",
+    "assets/three-map/main.js": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5"
+  },
+  "environment": {
+    "platform": "win32",
+    "node": "v24.15.0",
+    "playwright": "1.64.1",
+    "physicalDevices": false,
+    "touch": "Chrome simulated pointer/touch; not physical iPhone/iPad/Android",
+    "browser": "158.0.8127.108"
+  },
+  "cases": [],
+  "console": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [],
+  "performance": [],
+  "base": "http://127.0.0.1:57411/nba-policy-island/",
+  "improvement01": {
+    "focused": "",
+    "error": "中文隊名不可空白。",
+    "fieldInvalid": null,
+    "nameTop": -294.625
+  },
+  "improvement02": 0,
+  "endedAt": "2026-12-16T15:16:10.615Z",
+  "summary": {
+    "passed": 0,
+    "failed": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "http404": 0
+  }
+}

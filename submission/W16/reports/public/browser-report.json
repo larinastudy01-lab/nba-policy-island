@@ -1,0 +1,193 @@
+{
+  "startedAt": "2026-12-16T17:22:03.466Z",
+  "timezone": "Asia/Taipei",
+  "base": "https://larinastudy01-lab.github.io/nba-policy-island/",
+  "scope": "public",
+  "physicalDevices": false,
+  "sourceRelease": {
+    "commit": "b50add95ead9111262ffee36b059f5a7f1d81dc5",
+    "baseline": "16ddfcdd4413d19388f8f05058baaf302acdcf79",
+    "branch": "integration/w16-final-acceptance",
+    "recordedAt": "2026-12-16T17:18:02.526648+00:00",
+    "files": {
+      "index.html": "44b5b738fcf28083dd6519ab20ef0e1cef66dc4cd261e2de8ccd5ecc962fa07c",
+      "style.css": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+      "script.js": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+      "assets/franchise-core.js": "914695fb33735c0fd8f7aafc1949ecadbc934dbdec848606db440faa081163a9",
+      "assets/franchise-ui.js": "b6096dbcb323da2e5224063805c7fb0b0d8158bc0b9d5574ebd447efe46de250",
+      "assets/franchise.css": "b2e2ef3482637fcf736a7cc7dce2cbe1de9f2b1da5933a9391b6ea4476be3e13",
+      "assets/w16-rwd.css": "ffa736a1266db373534dabd4c67b9c2531bdf9de4164fe7f94bacb5adeca9944",
+      "assets/map-bootstrap.js": "97520097179f61c8e735dbb5f7ba873d1bf375df69c4cd16f8695ffdfe39683a",
+      "assets/map-controller.js": "89dacc763ab1d3ca0b715dcf06f9a1a00bc9cab8b89a208ba1eaf4e9877d0461",
+      "assets/three-map/main.js": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5",
+      "assets/three-map/version.json": "2e0c53940781b15b9c21e075011a60fe26b1c858f18f501d8b1426f858e4729d"
+    },
+    "runtimeMatchesCapturedTests": true
+  },
+  "hashes": [
+    {
+      "file": "index.html",
+      "localSHA256": "272166d3514a1efedc4924bb6dce0e17de0984b178bb73189e367bad542a2c55",
+      "publicSHA256": "272166d3514a1efedc4924bb6dce0e17de0984b178bb73189e367bad542a2c55",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "style.css",
+      "localSHA256": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+      "publicSHA256": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "script.js",
+      "localSHA256": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+      "publicSHA256": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/franchise-core.js",
+      "localSHA256": "914695fb33735c0fd8f7aafc1949ecadbc934dbdec848606db440faa081163a9",
+      "publicSHA256": "914695fb33735c0fd8f7aafc1949ecadbc934dbdec848606db440faa081163a9",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/franchise-ui.js",
+      "localSHA256": "67eb5b85696fc8cbbe5a0b12b86d44cedec99503ebe78d9b2bcab358a3719be6",
+      "publicSHA256": "67eb5b85696fc8cbbe5a0b12b86d44cedec99503ebe78d9b2bcab358a3719be6",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/franchise.css",
+      "localSHA256": "b2e2ef3482637fcf736a7cc7dce2cbe1de9f2b1da5933a9391b6ea4476be3e13",
+      "publicSHA256": "b2e2ef3482637fcf736a7cc7dce2cbe1de9f2b1da5933a9391b6ea4476be3e13",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/w16-rwd.css",
+      "localSHA256": "846cb1ed8b3ad7742c27d4c3ca744f6c70301a454b6b64032328215b6420135f",
+      "publicSHA256": "846cb1ed8b3ad7742c27d4c3ca744f6c70301a454b6b64032328215b6420135f",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/map-bootstrap.js",
+      "localSHA256": "97520097179f61c8e735dbb5f7ba873d1bf375df69c4cd16f8695ffdfe39683a",
+      "publicSHA256": "97520097179f61c8e735dbb5f7ba873d1bf375df69c4cd16f8695ffdfe39683a",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/map-controller.js",
+      "localSHA256": "89dacc763ab1d3ca0b715dcf06f9a1a00bc9cab8b89a208ba1eaf4e9877d0461",
+      "publicSHA256": "89dacc763ab1d3ca0b715dcf06f9a1a00bc9cab8b89a208ba1eaf4e9877d0461",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/three-map/main.js",
+      "localSHA256": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5",
+      "publicSHA256": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    },
+    {
+      "file": "assets/three-map/version.json",
+      "localSHA256": "2e0c53940781b15b9c21e075011a60fe26b1c858f18f501d8b1426f858e4729d",
+      "publicSHA256": "2e0c53940781b15b9c21e075011a60fe26b1c858f18f501d8b1426f858e4729d",
+      "matched": true,
+      "normalization": "UTF-8 text; CRLF normalized to LF"
+    }
+  ],
+  "cases": [
+    {
+      "id": "PUBLIC-375",
+      "startedAt": "2026-12-16T17:22:09.008Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "expected": "Same source as local; primary Three.js; no horizontal overflow; history/search/team validation/full match/reload usable",
+      "steps": "Load → menu screenshot → history → search → create invalid/valid → four turns → reload",
+      "status": "passed",
+      "actual": {
+        "renderer": "three",
+        "searchResults": [
+          1,
+          30
+        ],
+        "invalidFieldFocused": true,
+        "matchTurns": 4,
+        "history": 1,
+        "saveReload": true,
+        "evidence": "screenshots/public/mobile_375.png"
+      },
+      "endedAt": "2026-12-16T17:22:18.586Z"
+    },
+    {
+      "id": "PUBLIC-768",
+      "startedAt": "2026-12-16T17:22:18.795Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "expected": "Same source as local; primary Three.js; no horizontal overflow; history/search/team validation/full match/reload usable",
+      "steps": "Load → menu screenshot → history → search → create invalid/valid → four turns → reload",
+      "status": "passed",
+      "actual": {
+        "renderer": "three",
+        "searchResults": [
+          1,
+          30
+        ],
+        "invalidFieldFocused": true,
+        "matchTurns": 4,
+        "history": 1,
+        "saveReload": true,
+        "evidence": "screenshots/public/tablet_768.png"
+      },
+      "endedAt": "2026-12-16T17:22:25.396Z"
+    },
+    {
+      "id": "PUBLIC-1440",
+      "startedAt": "2026-12-16T17:22:25.596Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "expected": "Same source as local; primary Three.js; no horizontal overflow; history/search/team validation/full match/reload usable",
+      "steps": "Load → menu screenshot → history → search → create invalid/valid → four turns → reload",
+      "status": "passed",
+      "actual": {
+        "renderer": "three",
+        "searchResults": [
+          1,
+          30
+        ],
+        "invalidFieldFocused": true,
+        "matchTurns": 4,
+        "history": 1,
+        "saveReload": true,
+        "evidence": "screenshots/public/desktop_1440.png"
+      },
+      "endedAt": "2026-12-16T17:22:31.986Z"
+    }
+  ],
+  "console": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "browser": "158.0.8127.108",
+  "endedAt": "2026-12-16T17:22:32.361Z",
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "http404": 0,
+    "sourceFilesMatched": 11
+  }
+}

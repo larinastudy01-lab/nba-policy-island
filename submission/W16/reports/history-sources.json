@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-16T15:29:43.177918+00:00",
+  "method": "Opened primary NBA/Warriors pages with web browsing; concise factual cross-check, no article reproduction",
+  "sources": [
+    {
+      "event": "warriors-2015",
+      "url": "https://www.nba.com/warriors/gameday/20150616/recap",
+      "verified": "2015-06-16; Warriors won 105-97; 2015 championship"
+    },
+    {
+      "event": "bulls-1998",
+      "url": "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998",
+      "verified": "1998 Finals Game 6; Bulls sixth title; 87-86; not final career shot"
+    },
+    {
+      "event": "knicks-1970",
+      "url": "https://www.nba.com/news/history-finals-moments-hobbled-willis-reed-inspires-knicks-victory-in-game-7",
+      "verified": "1970 Game 7; Reed return; Knicks first title; page does not independently verify stored 113-99 score"
+    },
+    {
+      "event": "lakers-2020",
+      "url": "https://www.nba.com/kobe-bryant-tribute",
+      "verified": "2020-01-26; Kobe, Gianna and seven other victims"
+    }
+  ],
+  "limitations": [
+    "Not a verification of all 42 reserved history slots",
+    "HEART source URL absent from workspace records; student to supply"
+  ]
+}

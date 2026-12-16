@@ -1,0 +1,50 @@
+W16 正式驗收報告
+產生時間：2026-12-17T01:40:48+08:00
+程式提交：b50add95ead9111262ffee36b059f5a7f1d81dc5
+本機受測工作區原始HEAD：3200e3410d34114bf55a1d14c911abd1499190f0；工作區內容以 browser-report.json 的 sourceSHA256 為準。
+環境：{"platform": "win32", "node": "v24.15.0", "playwright": "1.64.1", "physicalDevices": false, "touch": "Chrome simulated pointer/touch; not physical iPhone/iPad/Android", "browser": "158.0.8127.108"}
+本機位址：http://127.0.0.1:56263/nba-policy-island/，保留 /nba-policy-island/ 子路徑。
+
+指定尺寸驗收：
+375×812：3D 通過；2D 通過；搜尋 通過；閱讀 通過；自創隊與對戰 通過
+768×1024：3D 通過；2D 通過；搜尋 通過；閱讀 通過；自創隊與對戰 通過
+1440×900：3D 通過；2D 通過；搜尋 通過；閱讀 通過；自創隊與對戰 通過
+額外尺寸：320×568、390×844、844×390、1024×768、1920×1080；各自3D／2D的結果見 RWD 案例。
+五區域：勇士、湖人、公牛、尼克及自創球隊；歷史只開啟已發布記憶，沒有虛構42個未公開內容。
+30隊入口：實際記錄 30／30 筆；通過。
+15代表互動：reports/F01-F15_案例對照.md；原始案例含時間、尺寸、前置條件、步驟、預期與實際。
+
+本次程式測試：總數 312，通過 312，失敗 0，略過 0。
+本機Chrome正式案例：通過 39、失敗 0。首次完整驗收為34通過／1失敗；該失敗是F13腳本誤找不存在的獨立資料重讀按鈕，核對原碼後改驗本機資料重新整理讀回。沒有新增即時API或降低既有測試標準。原始失敗保留於reports/attempts/pre-loading-fix/。
+舊stylized／performance手機腳本首次各有1筆操作逾時：未關閉既有W16自動主選單就點地圖設定。失敗log、報告及同版本重現畫面保留於reports/attempts/legacy-before-landing-fix/。修改測試前置動作為實際按「返回地圖」，所有原斷言保留，再重跑全套。最新退出碼見suite-exits.json，失敗沒有被刪除或忽略。
+未測試範圍共4類：實體手機平板、Safari、真人PK、不同GPU／弱網長時間效能；不把未測試算作通過。
+套件回歸：{"franchise": {"record": "reports/regression/franchise/browser-report.json", "checks": 7, "layouts": 6, "available": true, "exitCode": 0, "status": "passed"}, "opening": {"record": "reports/regression/opening/opening-report.json", "checks": 4, "layouts": 0, "available": true, "exitCode": 0, "status": "passed"}, "stylized": {"record": "reports/regression/stylized/browser-report.json", "checks": 19, "layouts": 0, "available": true, "exitCode": 0, "status": "passed"}, "performance": {"record": "reports/regression/performance/performance-report.json", "checks": 6, "layouts": 0, "available": true, "exitCode": 0, "status": "passed"}}
+Console error：0；未捕捉例外：0；HTTP404：0。
+故意停用WebGL的案例為預期故障注入，另列F15-WEBGL-FAIL，不將預期的WebGL建立失敗混稱正常載入錯誤。
+
+正常／邊界／錯誤：有效隊名與球員；空白隊名、重複背號；搜尋無結果；購物超額；四回合重複動作防護與一次發獎；重新整理存讀；投籃重開與離場；旋轉保存。具體範圍以原始案例及既有單元測試為準。
+三項改善與同條件重測詳見 change_log.txt。前後截圖均為真實Chrome。第三項來自公開手機冷載逾時，新增載入／手動／12秒備援測試：{"passed": 2, "failed": 0}。之後重跑完整程式與瀏覽器驗收。
+歷史2026/11/29的311項測試只保留為舊紀錄。本次baseline/unit.log是重新執行的修改前311項；regression/unit.log是修改後312項，不能相加當作不同功能數量。
+
+公開網站：https://larinastudy01-lab.github.io/nba-policy-island/
+公開測試：{"passed": 3, "failed": 0, "consoleErrors": 0, "pageErrors": 0, "http404": 0, "sourceFilesMatched": 11}；詳見 reports/public/，與本機報告分開。
+版本一致性：公開版受測檔案SHA-256與本機程式比對見公開報告；若尚無報告即為待驗。
+
+已知限制：
+1. Chrome尺寸與觸控模擬不是實體手機或平板；實體裝置、macOS Safari未測。
+2. 同一桌面硬體量得的FPS不是實體手機承諾；長時間、弱網與不同GPU待測。
+3. Supabase未配置，真人跨裝置PK未測且未開放；沒有假玩家。
+4. F13只驗收本機球隊與球員資料重讀；沒有NBA即時API或獨立遠端資料更新功能。
+5. 原15款小遊戲的回歸不表示15款歷史改造或90組完整真機終局都完成。
+6. 學習反思、個人動機及AI採用理由須學生確認；HEART來源與NBA隊徽使用權待補。
+7. 工作區無原始W16 docx，提供Stage1–6 Markdown，沒有假造老師版型。
+
+截圖檔案對照：reports/screenshots-manifest.json，含尺寸、時間及SHA-256。
+
+本次效能原始採樣（不是實體裝置）：
+warriors-desktop：60.01 FPS，draw calls 614
+lakers-desktop：59.99 FPS，draw calls 303
+bulls-desktop：59.99 FPS，draw calls 194
+warriors-mobile-emulation-cold：27.63 FPS，draw calls 291
+warriors-mobile-emulation-warm：29.97 FPS，draw calls 291
+手機模擬冷啟動若低於30 FPS，維持未達30目標的註記，不以暖機數字取代冷啟動結果。效能腳本的6項檢查是靜止停止重繪、照明、資源穩定與無執行錯誤，不代表保證任何裝置達到30／60FPS。

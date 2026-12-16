@@ -1,0 +1,2275 @@
+{
+  "startedAt": "2026-12-16T17:10:25.111Z",
+  "timezone": "Asia/Taipei",
+  "phase": "final",
+  "scope": "local",
+  "commit": "3200e3410d34114bf55a1d14c911abd1499190f0",
+  "sourceSHA256": {
+    "index.html": "44b5b738fcf28083dd6519ab20ef0e1cef66dc4cd261e2de8ccd5ecc962fa07c",
+    "script.js": "f75e6a2a2f6d9d74f6eb77b13d39f11d779afb2d837b4dd8af60e990829ec5d0",
+    "style.css": "808931900e96254040d24bc79951fdc9f6d344afd63597f86c89b127824bb55a",
+    "assets/franchise-ui.js": "b6096dbcb323da2e5224063805c7fb0b0d8158bc0b9d5574ebd447efe46de250",
+    "assets/w16-rwd.css": "ffa736a1266db373534dabd4c67b9c2531bdf9de4164fe7f94bacb5adeca9944",
+    "assets/franchise-core.js": "914695fb33735c0fd8f7aafc1949ecadbc934dbdec848606db440faa081163a9",
+    "assets/map-bootstrap.js": "97520097179f61c8e735dbb5f7ba873d1bf375df69c4cd16f8695ffdfe39683a",
+    "assets/three-map/main.js": "cfceba45ff790007833080e69236e8551e8422e77f7041efe9f12705e27a46a5"
+  },
+  "environment": {
+    "platform": "win32",
+    "node": "v24.15.0",
+    "playwright": "1.64.1",
+    "physicalDevices": false,
+    "touch": "Chrome simulated pointer/touch; not physical iPhone/iPad/Android",
+    "browser": "158.0.8127.108"
+  },
+  "cases": [
+    {
+      "id": "RWD-vector-375x812",
+      "startedAt": "2026-12-16T17:10:29.166Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 375,
+          "viewport": 375,
+          "dialogWidth": 375,
+          "dialogScroll": 375,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 315,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 315,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 343,
+              "height": 79.796875
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:29.976Z"
+    },
+    {
+      "id": "RWD-vector-768x1024",
+      "startedAt": "2026-12-16T17:10:30.719Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 768,
+          "viewport": 768,
+          "dialogWidth": 730,
+          "dialogScroll": 730,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 331,
+              "height": 100
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:31.385Z"
+    },
+    {
+      "id": "RWD-vector-1440x900",
+      "startedAt": "2026-12-16T17:10:32.050Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 1440,
+          "viewport": 1440,
+          "dialogWidth": 1038,
+          "dialogScroll": 1038,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 236.5,
+              "height": 100
+            }
+          ]
+        },
+        "touch": false,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:32.704Z"
+    },
+    {
+      "id": "RWD-vector-320x568",
+      "startedAt": "2026-12-16T17:10:33.352Z",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 320,
+          "viewport": 320,
+          "dialogWidth": 320,
+          "dialogScroll": 320,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 260,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 260,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 288,
+              "height": 79.796875
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:34.078Z"
+    },
+    {
+      "id": "RWD-vector-390x844",
+      "startedAt": "2026-12-16T17:10:34.771Z",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 390,
+          "viewport": 390,
+          "dialogWidth": 390,
+          "dialogScroll": 390,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 330,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 330,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 358,
+              "height": 79.796875
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:35.525Z"
+    },
+    {
+      "id": "RWD-vector-844x390",
+      "startedAt": "2026-12-16T17:10:36.173Z",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 844,
+          "viewport": 844,
+          "dialogWidth": 806,
+          "dialogScroll": 806,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 369,
+              "height": 100
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:36.773Z"
+    },
+    {
+      "id": "RWD-vector-1024x768",
+      "startedAt": "2026-12-16T17:10:37.431Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 1024,
+          "viewport": 1024,
+          "dialogWidth": 986,
+          "dialogScroll": 986,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 459,
+              "height": 100
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:37.991Z"
+    },
+    {
+      "id": "RWD-vector-1920x1080",
+      "startedAt": "2026-12-16T17:10:38.638Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 1920,
+          "viewport": 1920,
+          "dialogWidth": 1038,
+          "dialogScroll": 1038,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 236.5,
+              "height": 100
+            }
+          ]
+        },
+        "touch": false,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:39.308Z"
+    },
+    {
+      "id": "RWD-three-375x812",
+      "startedAt": "2026-12-16T17:10:40.920Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 375,
+          "viewport": 375,
+          "dialogWidth": 375,
+          "dialogScroll": 375,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 315,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 315,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 343,
+              "height": 79.796875
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 343,
+              "height": 79.796875
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:41.908Z"
+    },
+    {
+      "id": "RWD-three-768x1024",
+      "startedAt": "2026-12-16T17:10:43.483Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 768,
+          "viewport": 768,
+          "dialogWidth": 730,
+          "dialogScroll": 730,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 331,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 331,
+              "height": 100
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:44.466Z"
+    },
+    {
+      "id": "RWD-three-1440x900",
+      "startedAt": "2026-12-16T17:10:46.047Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 1440,
+          "viewport": 1440,
+          "dialogWidth": 1038,
+          "dialogScroll": 1038,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 236.5,
+              "height": 100
+            }
+          ]
+        },
+        "touch": false,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:46.851Z"
+    },
+    {
+      "id": "RWD-three-320x568",
+      "startedAt": "2026-12-16T17:10:48.367Z",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 320,
+          "viewport": 320,
+          "dialogWidth": 320,
+          "dialogScroll": 320,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 260,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 260,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 288,
+              "height": 79.796875
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 288,
+              "height": 79.796875
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:48.979Z"
+    },
+    {
+      "id": "RWD-three-390x844",
+      "startedAt": "2026-12-16T17:10:50.532Z",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 390,
+          "viewport": 390,
+          "dialogWidth": 390,
+          "dialogScroll": 390,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 330,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 330,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 358,
+              "height": 79.796875
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 358,
+              "height": 79.796875
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:51.193Z"
+    },
+    {
+      "id": "RWD-three-844x390",
+      "startedAt": "2026-12-16T17:10:52.744Z",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 844,
+          "viewport": 844,
+          "dialogWidth": 806,
+          "dialogScroll": 806,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 369,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 369,
+              "height": 100
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:53.403Z"
+    },
+    {
+      "id": "RWD-three-1024x768",
+      "startedAt": "2026-12-16T17:10:54.953Z",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 1024,
+          "viewport": 1024,
+          "dialogWidth": 986,
+          "dialogScroll": 986,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 459,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 459,
+              "height": 100
+            }
+          ]
+        },
+        "touch": true,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:55.643Z"
+    },
+    {
+      "id": "RWD-three-1920x1080",
+      "startedAt": "2026-12-16T17:10:57.203Z",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Load → menu → history → choose era → rotate → return",
+      "expected": "Correct renderer; no page/dialog horizontal overflow; readable controls; menu closes and viewport rotation preserves era",
+      "actual": {
+        "counts": {
+          "teams": 30,
+          "courts": 15,
+          "sights": 20
+        },
+        "geometry": {
+          "pageWidth": 1920,
+          "viewport": 1920,
+          "dialogWidth": 1038,
+          "dialogScroll": 1038,
+          "buttons": [
+            {
+              "text": "返回地圖 ×",
+              "width": 109.796875,
+              "height": 48
+            },
+            {
+              "text": "球隊百科 · 搜尋 30 隊 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "閱讀球迷記憶 →",
+              "width": 201.140625,
+              "height": 48
+            },
+            {
+              "text": "Explore America探索美國30 支球隊與城市旅程",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "NBA Time MachineNBA 時光隧道七個年代・歷史記憶",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Franchise我的球隊建立你的虛構第 31 隊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "My Island我的城市球場、辦公室與訓練基地",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Championship冠軍挑戰離線快速對戰 MVP",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Collection收藏中心球迷造型、合影與周邊",
+              "width": 236.5,
+              "height": 100
+            },
+            {
+              "text": "Settings遊戲設定光照、年代、畫質與音效",
+              "width": 236.5,
+              "height": 100
+            }
+          ]
+        },
+        "touch": false,
+        "rotated": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:10:57.927Z"
+    },
+    {
+      "id": "F04-375",
+      "startedAt": "2026-12-16T17:10:59.469Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Menu → teams → Lakers → nonsense → clear → close",
+      "expected": "Lakers search returns one team; nonsense gives zero; clear restores 30",
+      "actual": "One / zero / 30 results; no-result status present",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:00.221Z"
+    },
+    {
+      "id": "F05-375",
+      "startedAt": "2026-12-16T17:11:00.221Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Menu → history → book → Lakers island → interact → mark → reload",
+      "expected": "Open Lakers memorial from book; mark read once; reload preserves count",
+      "actual": {
+        "version": 1,
+        "read": [
+          {
+            "eventId": "memory-lakers-2020",
+            "readAt": "2026-12-16T17:11:02.698Z"
+          }
+        ]
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:04.190Z"
+    },
+    {
+      "id": "F11-F12-375",
+      "startedAt": "2026-12-16T17:11:04.190Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Create → blank + duplicate errors → valid save → visit island → 4 actions → result → reload",
+      "expected": "Invalid values rejected; valid team/colors/logo/roster persist; full four-turn match settles once and survives reload",
+      "actual": {
+        "team": "W16 星海 375",
+        "turns": 4,
+        "history": 1,
+        "funds": 1120
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:12.641Z"
+    },
+    {
+      "id": "F04-768",
+      "startedAt": "2026-12-16T17:11:14.216Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Menu → teams → Lakers → nonsense → clear → close",
+      "expected": "Lakers search returns one team; nonsense gives zero; clear restores 30",
+      "actual": "One / zero / 30 results; no-result status present",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:14.839Z"
+    },
+    {
+      "id": "F05-768",
+      "startedAt": "2026-12-16T17:11:14.840Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Menu → history → book → Lakers island → interact → mark → reload",
+      "expected": "Open Lakers memorial from book; mark read once; reload preserves count",
+      "actual": {
+        "version": 1,
+        "read": [
+          {
+            "eventId": "memory-lakers-2020",
+            "readAt": "2026-12-16T17:11:17.308Z"
+          }
+        ]
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:18.726Z"
+    },
+    {
+      "id": "F11-F12-768",
+      "startedAt": "2026-12-16T17:11:18.726Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Create → blank + duplicate errors → valid save → visit island → 4 actions → result → reload",
+      "expected": "Invalid values rejected; valid team/colors/logo/roster persist; full four-turn match settles once and survives reload",
+      "actual": {
+        "team": "W16 星海 768",
+        "turns": 4,
+        "history": 1,
+        "funds": 1070
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:26.898Z"
+    },
+    {
+      "id": "F04-1440",
+      "startedAt": "2026-12-16T17:11:28.406Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Menu → teams → Lakers → nonsense → clear → close",
+      "expected": "Lakers search returns one team; nonsense gives zero; clear restores 30",
+      "actual": "One / zero / 30 results; no-result status present",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:29.058Z"
+    },
+    {
+      "id": "F05-1440",
+      "startedAt": "2026-12-16T17:11:29.058Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Menu → history → book → Lakers island → interact → mark → reload",
+      "expected": "Open Lakers memorial from book; mark read once; reload preserves count",
+      "actual": {
+        "version": 1,
+        "read": [
+          {
+            "eventId": "memory-lakers-2020",
+            "readAt": "2026-12-16T17:11:31.507Z"
+          }
+        ]
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:32.943Z"
+    },
+    {
+      "id": "F11-F12-1440",
+      "startedAt": "2026-12-16T17:11:32.943Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Create → blank + duplicate errors → valid save → visit island → 4 actions → result → reload",
+      "expected": "Invalid values rejected; valid team/colors/logo/roster persist; full four-turn match settles once and survives reload",
+      "actual": {
+        "team": "W16 星海 1440",
+        "turns": 4,
+        "history": 1,
+        "funds": 1120
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:11:41.279Z"
+    },
+    {
+      "id": "F01-30-TEAMS",
+      "startedAt": "2026-12-16T17:11:42.809Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "For each team: open directory → select team → wait arrival → verify title → close",
+      "expected": "All 30 UI directory entries navigate to correct nonempty arena panel",
+      "actual": [
+        {
+          "id": "warriors",
+          "title": "金州勇士",
+          "passed": true
+        },
+        {
+          "id": "lakers",
+          "title": "洛杉磯湖人",
+          "passed": true
+        },
+        {
+          "id": "clippers",
+          "title": "洛杉磯快艇",
+          "passed": true
+        },
+        {
+          "id": "nuggets",
+          "title": "丹佛金塊",
+          "passed": true
+        },
+        {
+          "id": "mavericks",
+          "title": "達拉斯獨行俠",
+          "passed": true
+        },
+        {
+          "id": "bulls",
+          "title": "芝加哥公牛",
+          "passed": true
+        },
+        {
+          "id": "celtics",
+          "title": "波士頓塞爾提克",
+          "passed": true
+        },
+        {
+          "id": "knicks",
+          "title": "紐約尼克",
+          "passed": true
+        },
+        {
+          "id": "spurs",
+          "title": "聖安東尼奧馬刺",
+          "passed": true
+        },
+        {
+          "id": "thunder",
+          "title": "奧克拉荷馬雷霆",
+          "passed": true
+        },
+        {
+          "id": "suns",
+          "title": "鳳凰城太陽",
+          "passed": true
+        },
+        {
+          "id": "timberwolves",
+          "title": "明尼蘇達灰狼",
+          "passed": true
+        },
+        {
+          "id": "bucks",
+          "title": "密爾瓦基公鹿",
+          "passed": true
+        },
+        {
+          "id": "sixers",
+          "title": "費城 76 人",
+          "passed": true
+        },
+        {
+          "id": "heat",
+          "title": "邁阿密熱火",
+          "passed": true
+        },
+        {
+          "id": "raptors",
+          "title": "多倫多暴龍",
+          "passed": true
+        },
+        {
+          "id": "nets",
+          "title": "布魯克林籃網",
+          "passed": true
+        },
+        {
+          "id": "cavaliers",
+          "title": "克里夫蘭騎士",
+          "passed": true
+        },
+        {
+          "id": "jazz",
+          "title": "猶他爵士",
+          "passed": true
+        },
+        {
+          "id": "rockets",
+          "title": "休士頓火箭",
+          "passed": true
+        },
+        {
+          "id": "blazers",
+          "title": "波特蘭拓荒者",
+          "passed": true
+        },
+        {
+          "id": "kings",
+          "title": "沙加緬度國王",
+          "passed": true
+        },
+        {
+          "id": "grizzlies",
+          "title": "曼菲斯灰熊",
+          "passed": true
+        },
+        {
+          "id": "pelicans",
+          "title": "紐奧良鵜鶘",
+          "passed": true
+        },
+        {
+          "id": "pistons",
+          "title": "底特律活塞",
+          "passed": true
+        },
+        {
+          "id": "pacers",
+          "title": "印第安那溜馬",
+          "passed": true
+        },
+        {
+          "id": "wizards",
+          "title": "華盛頓巫師",
+          "passed": true
+        },
+        {
+          "id": "hawks",
+          "title": "亞特蘭大老鷹",
+          "passed": true
+        },
+        {
+          "id": "hornets",
+          "title": "夏洛特黃蜂",
+          "passed": true
+        },
+        {
+          "id": "magic",
+          "title": "奧蘭多魔術",
+          "passed": true
+        }
+      ],
+      "status": "passed",
+      "endedAt": "2026-12-16T17:13:32.402Z"
+    },
+    {
+      "id": "F02-F03",
+      "startedAt": "2026-12-16T17:13:32.402Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Close panel → settings night/day → home",
+      "expected": "Night/day toggles; return world preserves location",
+      "actual": "Night/day and retained position",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:13:32.717Z"
+    },
+    {
+      "id": "F09",
+      "startedAt": "2026-12-16T17:13:32.717Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Warriors arena → ticket policy → each plan → confirm",
+      "expected": "Three policies calculate 2700/2400/1800; confirm saves",
+      "actual": [
+        {
+          "plan": "regular",
+          "revenue": "2,700"
+        },
+        {
+          "plan": "reserved",
+          "revenue": "2,400"
+        },
+        {
+          "plan": "lottery",
+          "revenue": "1,800"
+        }
+      ],
+      "status": "passed",
+      "endedAt": "2026-12-16T17:13:37.675Z"
+    },
+    {
+      "id": "HISTORY-4-ISLANDS",
+      "startedAt": "2026-12-16T17:13:37.675Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Navigate each memory entrance → interact → verify story → mark → close",
+      "expected": "Four published stories switch correctly; source links and close available",
+      "actual": [
+        {
+          "id": "memory-lakers-2020",
+          "title": "留一處安靜的位置",
+          "sources": [
+            {
+              "title": "NBA｜Kobe Bryant Tribute",
+              "url": "https://www.nba.com/kobe-bryant-tribute"
+            }
+          ]
+        },
+        {
+          "id": "memory-bulls-1998",
+          "title": "第六冠前的關鍵跳投",
+          "sources": [
+            {
+              "title": "NBA｜1998 Finals：Jordan 的關鍵一球",
+              "url": "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998"
+            }
+          ]
+        },
+        {
+          "id": "memory-warriors-2015",
+          "title": "記分板上的 2015 冠軍夜",
+          "sources": [
+            {
+              "title": "勇士官方｜2015/06/16 冠軍戰回顧",
+              "url": "https://www.nba.com/warriors/gameday/20150616/recap"
+            },
+            {
+              "title": "NBA｜2015 Finals Game 6 比賽資料",
+              "url": "https://www.nba.com/game/gsw-vs-cle-0041400406"
+            }
+          ]
+        },
+        {
+          "id": "memory-knicks-1970",
+          "title": "舊報紙裡的第一冠",
+          "sources": [
+            {
+              "title": "NBA｜Willis Reed 的 1970 第七戰回歸",
+              "url": "https://www.nba.com/news/history-finals-moments-hobbled-willis-reed-inspires-knicks-victory-in-game-7"
+            }
+          ]
+        }
+      ],
+      "status": "passed",
+      "endedAt": "2026-12-16T17:13:53.734Z"
+    },
+    {
+      "id": "F06-F07",
+      "startedAt": "2026-12-16T17:13:53.735Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Collection wardrobe → save → arena photo → capture → collect → reload",
+      "expected": "Fan profile saves; real photo collected; editing does not mutate snapshot",
+      "actual": {
+        "nickname": "W16 球迷",
+        "photos": 1
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:13:59.477Z"
+    },
+    {
+      "id": "F10",
+      "startedAt": "2026-12-16T17:13:59.477Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Shop → add → cart quantity 99 → reject → quantity 1 → checkout",
+      "expected": "Cart quantity change + insufficient funds + successful simulated checkout",
+      "actual": "99 rejected; 1 paid in simulated island currency",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:00.602Z"
+    },
+    {
+      "id": "F08-F14",
+      "startedAt": "2026-12-16T17:14:00.602Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Harbor 01 → skip tutorial → shoot → real-time finish → restart → leave",
+      "expected": "Actual 30-second game scores via keyboard/pointer; ends; restart/leave stops updates",
+      "actual": "Real elapsed 30s; restart/leave stable; keyboard shot accepted",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:33.239Z"
+    },
+    {
+      "id": "F13",
+      "startedAt": "2026-12-16T17:14:33.239Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "three",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Save local team snapshot → reload page → reopen team → verify roster and avatar",
+      "expected": "Browser reload rereads saved fan/team data without losing existing keys; roster is a local snapshot",
+      "actual": {
+        "team": "資料重讀測試隊",
+        "players": 5,
+        "keysPreserved": 10,
+        "liveNBA": false,
+        "method": "browser reload; no separate reload-data button exists"
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:35.236Z"
+    },
+    {
+      "id": "F15",
+      "startedAt": "2026-12-16T17:14:35.906Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Force 2D → menu → book",
+      "expected": "Forced vector loads alone; franchise and history remain operable",
+      "actual": "2D history usable",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:36.433Z"
+    },
+    {
+      "id": "F15-WEBGL-FAIL-375",
+      "startedAt": "2026-12-16T17:14:37.103Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Disable WebGL context creation → load → inspect fallback message",
+      "expected": "Actual WebGL creation failure gives readable vector fallback",
+      "actual": {
+        "renderer": "vector",
+        "notice": "3D 地圖暫時無法啟動，已切換平滑向量備援；玩法與本機進度繼續保留。",
+        "expectedWebGLFailure": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:37.213Z"
+    },
+    {
+      "id": "F15-WEBGL-FAIL",
+      "startedAt": "2026-12-16T17:14:37.902Z",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Disable WebGL context creation → load → inspect fallback message",
+      "expected": "Actual WebGL creation failure gives readable vector fallback",
+      "actual": {
+        "renderer": "vector",
+        "notice": "3D 地圖暫時無法啟動，已切換平滑向量備援；玩法與本機進度繼續保留。",
+        "expectedWebGLFailure": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:38.085Z"
+    },
+    {
+      "id": "F15-WEBGL-FAIL-1440",
+      "startedAt": "2026-12-16T17:14:38.790Z",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Disable WebGL context creation → load → inspect fallback message",
+      "expected": "Actual WebGL creation failure gives readable vector fallback",
+      "actual": {
+        "renderer": "vector",
+        "notice": "3D 地圖暫時無法啟動，已切換平滑向量備援；玩法與本機進度繼續保留。",
+        "expectedWebGLFailure": true
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:38.973Z"
+    },
+    {
+      "id": "EDGE-DRAFT-INVALID",
+      "startedAt": "2026-12-16T17:14:39.603Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Create valid → edit/cancel → reopen → invalid initials / number → verify stored snapshot",
+      "expected": "Unsaved edit cancels; malformed abbreviation and player number rejected without changing saved team",
+      "actual": "Cancelled draft discarded; malformed inputs rejected; saved snapshot intact",
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:40.277Z"
+    },
+    {
+      "id": "EDGE-RAPID-CANCEL",
+      "startedAt": "2026-12-16T17:14:40.277Z",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "renderer": "vector",
+      "preconditions": "Isolated fresh Chrome context; opening/tutorial acknowledged in test storage only",
+      "steps": "Championship → real double click → close → wait → resume → compare → settle",
+      "expected": "Double click records one turn; temporarily closing retains original match ID and countdown baseline",
+      "actual": {
+        "doubleClickTurns": 1,
+        "resumedId": "match-1797441280396-2810963002",
+        "countdownPreserved": true,
+        "settlements": 1
+      },
+      "status": "passed",
+      "endedAt": "2026-12-16T17:14:41.198Z"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 812,
+        "height": 375
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "http://127.0.0.1:56263/nba-policy-island/?intro=skip",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ],
+  "pageErrors": [],
+  "httpErrors": [],
+  "requestFailures": [],
+  "performance": [
+    {
+      "scenario": "local-desktop-warriors",
+      "measuredAt": "2026-12-16T17:14:35.236Z",
+      "version": "journey-franchise-v2",
+      "firstFrameMs": 1356.5,
+      "modelsReadyMs": 1708.2999999821186,
+      "fps": 7.857928650007857,
+      "frameMsP95": 1060.5,
+      "drawCalls": 251,
+      "triangles": 289770,
+      "geometries": 506,
+      "textures": 19,
+      "jsHeapBytes": 192623867,
+      "errors": [],
+      "modelErrors": [],
+      "frames": 11,
+      "quality": "medium",
+      "activeDetails": 0,
+      "cachedDetails": 1,
+      "modelFiles": 6,
+      "renderer": "journey-franchise-v2",
+      "era": "new-generation",
+      "adaptiveLow": false,
+      "intro": {
+        "elapsed": 0,
+        "stage": 0,
+        "complete": false,
+        "active": false
+      },
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "teamId": "warriors",
+      "overview": false,
+      "theme": "day",
+      "position": {
+        "x": 791.6303704241291,
+        "y": 1554.507913386411,
+        "locationId": "harbor-01",
+        "targetId": "harbor-01",
+        "direction": "se",
+        "frame": 0,
+        "moving": false
+      },
+      "downloadedModels": {
+        "cached": 12,
+        "ids": [
+          "vinish-half-court",
+          "vinish-street-hoop",
+          "vinish-led-scoreboard",
+          "vinish-bleachers",
+          "vinish-two-tone-basketball",
+          "vinish-portable-shot-clock",
+          "vinish-ball-rack",
+          "innerscene-arena",
+          "poly-golden-gate",
+          "polyhaven-bench",
+          "vinish-wedge-supercar",
+          "vinish-security-guard"
+        ],
+        "failures": []
+      },
+      "vehicles": [],
+      "drive": {
+        "active": false,
+        "throttle": 0,
+        "x": 802.4921847659865,
+        "y": 1420.7448881314635,
+        "heading": 0.7859785820973025,
+        "view": "front",
+        "flip": false,
+        "corner": true,
+        "speed": 0,
+        "distance": 0
+      },
+      "visuals": {
+        "cached": 1,
+        "game": null,
+        "errors": [],
+        "gameFPS": null,
+        "gameAnimation": false
+      },
+      "placedModels": [],
+      "cityLandmarks": [
+        "city-warriors",
+        "city-lakers",
+        "city-clippers",
+        "city-kings",
+        "city-suns",
+        "city-blazers",
+        "city-jazz",
+        "city-nuggets",
+        "city-thunder",
+        "city-timberwolves",
+        "city-mavericks",
+        "city-rockets",
+        "city-spurs",
+        "city-grizzlies",
+        "city-pelicans",
+        "city-celtics",
+        "city-knicks",
+        "city-nets",
+        "city-sixers",
+        "city-raptors",
+        "city-bulls",
+        "city-bucks",
+        "city-pistons",
+        "city-pacers",
+        "city-cavaliers",
+        "city-hawks",
+        "city-hornets",
+        "city-heat",
+        "city-magic",
+        "city-wizards"
+      ],
+      "franchiseIsland": true,
+      "exploreLevel": "city",
+      "lighting": {
+        "night": false,
+        "phase": "day",
+        "lamps": false,
+        "live": [
+          "lakers",
+          "clippers",
+          "mavericks",
+          "celtics",
+          "spurs",
+          "suns",
+          "bucks",
+          "heat",
+          "nets",
+          "jazz",
+          "blazers",
+          "grizzlies",
+          "pistons",
+          "wizards",
+          "hornets"
+        ],
+        "beams": []
+      },
+      "encounterVisible": false,
+      "camera": {
+        "x": 98.48884569050914,
+        "z": 150.57274729797376,
+        "span": 122.39270616524952
+      },
+      "loopScheduled": false,
+      "paused": true,
+      "devicePixelRatio": 1,
+      "canvas": {
+        "width": 1440,
+        "height": 900
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "recordedAt": "2026-12-16T17:14:35.239Z"
+    }
+  ],
+  "base": "http://127.0.0.1:56263/nba-policy-island/",
+  "selectedCases": "all",
+  "improvement01": {
+    "focused": "name",
+    "error": "中文隊名不可空白。",
+    "fieldInvalid": "true",
+    "nameTop": 450.375
+  },
+  "improvement02": 1,
+  "expectedFaultConsole": [
+    {
+      "width": 375,
+      "text": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+      "cause": "WebGL deliberately disabled in this test"
+    },
+    {
+      "width": 768,
+      "text": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+      "cause": "WebGL deliberately disabled in this test"
+    },
+    {
+      "width": 1440,
+      "text": "THREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.",
+      "cause": "WebGL deliberately disabled in this test"
+    }
+  ],
+  "endedAt": "2026-12-16T17:14:41.509Z",
+  "summary": {
+    "passed": 39,
+    "failed": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "http404": 0
+  }
+}

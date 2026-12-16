@@ -1,0 +1,42 @@
+{
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+0%",
+  "generated": true,
+  "segments": [
+    {
+      "text": "歡迎來到夢回 NBA，一座結合籃球歷史與互動探索的數位島嶼。",
+      "file": "video_source/audio/voice_1.mp3",
+      "seconds": 6.36
+    },
+    {
+      "text": "我將 NBA 球隊設計成彼此相連的島嶼，讓球迷透過地圖探索不同城市。",
+      "file": "video_source/audio/voice_2.mp3",
+      "seconds": 7.06
+    },
+    {
+      "text": "訪客可以自由切換球隊、認識城市特色，並透過球迷記憶簿閱讀籃球故事。",
+      "file": "video_source/audio/voice_3.mp3",
+      "seconds": 7.44
+    },
+    {
+      "text": "除了閱讀歷史，玩家還能自訂角色、挑戰籃球遊戲，並保存自己的探索紀錄。",
+      "file": "video_source/audio/voice_4.mp3",
+      "seconds": 7.82
+    },
+    {
+      "text": "玩家也能建立自己的球隊、探索專屬島嶼，打造屬於自己的籃球傳奇。",
+      "file": "video_source/audio/voice_5.mp3",
+      "seconds": 6.98
+    },
+    {
+      "text": "透過 HTML、CSS、JavaScript 與 AI 共創，我完成跨裝置設計，並以實際測試持續改善操作體驗。",
+      "file": "video_source/audio/voice_6.mp3",
+      "seconds": 9.89
+    },
+    {
+      "text": "夢回 NBA，讓每一球都有故事。",
+      "file": "video_source/audio/voice_7.mp3",
+      "seconds": 3.77
+    }
+  ]
+}

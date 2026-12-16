@@ -1,0 +1,30 @@
+本次修改與重測紀錄
+
+改善 01：表單錯誤可定位
+修改前實測：375×812；空白中文隊名送出後，焦點 name=''；欄位 top=-294.625px；aria-invalid=None。錯誤欄位位於視窗之外，底部摘要也不易看見。
+AI 建議 A：改用瀏覽器原生 required 氣泡驗證，保留獨立的重複背號檢查。
+AI 建議 B：沿用現有驗證規則，回傳欄位資訊，加入行內錯誤、aria-invalid／aria-describedby，聚焦並捲至首個錯誤欄位。
+本次代理實作 B；原因是空白、縮寫與重複背號能使用同一套回饋，不改資料保存與驗證門檻。這是 AI 的工程選擇，學生採納原因待本人確認。
+修改位置：assets/franchise-core.js validateTeam；assets/franchise-ui.js showFieldErrors／clearFieldError；assets/w16-rwd.css。
+相同條件重測：{"focused": "name", "error": "中文隊名不可空白。", "fieldInvalid": "true", "nameTop": 450.375}。
+真實前後圖：screenshots/improvements/issue01_before.png、issue01_after.png。
+
+改善 02：讓歷史成為第一步，清楚返回地圖
+修改前：主選單介紹區的歷史直達按鈕數=0；必須先進 NBA 時光隧道再開記憶簿（兩步）。
+AI 建議 A：另外製作新導覽精靈，逐步介紹歷史與收藏。
+AI 建議 B：沿用原主選單與 memories 事件，介紹區加入「閱讀球迷記憶」，並將關閉標示改成「返回地圖」。
+本次代理實作 B；原因是入口兩步減為一步，沒有重複維護導覽系統或變更原七項選單。學生對此方案的個人採用理由待本人確認。
+修改位置：assets/franchise-ui.js render/menu/header；assets/w16-rwd.css .w16-start-actions。
+相同條件重測：主選單介紹區直達按鈕數=1，實際開啟記憶簿。
+真實前後圖：screenshots/improvements/issue02_before.png、issue02_after.png。
+
+Git 程式提交：b50add95ead9111262ffee36b059f5a7f1d81dc5。修改差異見 reports/source-change.diff。修改前與修改後均為當次 Chrome 原圖，未重建舊畫面。
+
+改善03：公開手機冷載的等待與備援
+首次公開375px測試未等到3D準備完成，原始錯誤為等待初始化逾時，畫面缺少可用的載入提示；平板與電腦當次通過。只記錄當次觀察，不推論所有網路都會發生。
+AI方案A：增加載入提示與手動向量入口；AI方案B：再加12秒準備期限，逾時自動向量備援，遲到模組不建立第二個renderer。
+本次AI工程實作B；學生採納原因待本人確認。index.html提供靜態提示，map-bootstrap.js處理手動／期限與單一renderer，w16-rwd.css沿用原色彩。
+修改前：screenshots/improvements/issue03_before.png為原公開失敗畫面複本。修改後：issue03_after.png為實際延遲網路時的載入提示。原公開2通過／1失敗紀錄保留於reports/attempts/pre-loading-fix/public/。
+重測：{"passed": 2, "failed": 0}；真正12秒等待、手動切換、遲到模組、單一畫布與儲存值保留，見reports/loading-report.json。
+
+資料保護：原 30 隊、15 球場、20 街景、Three.js 模型／風格與 localStorage 鍵沒有刪除或改名；兩份未追蹤使用者提示詞不納入提交。回歸腳本只增加可設定的報告輸出路徑與模組路徑。

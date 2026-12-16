@@ -1,0 +1,96 @@
+Boot: { renderer: 'three', error: undefined, ready: true }
+PASS: Real Chrome: primary renderer is Three.js, no iframe
+warriors 60.0080010668089 614 ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)
+lakers 60.00400026668442 303 ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)
+bulls 60.01000166694449 194 ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)
+PASS: Three sample islands rendered in real Chrome; day/night screenshots captured
+PASS: Raycast on actual detailed arena opens shared original panel
+PASS: Policy 2700/2400/1800, 60-seat allocation and saved completion work through original form
+PASS: Shared cross-island cart, delegated quantity/removal, insufficient funds and successful checkout
+PASS: Saved fan appears in true 3D home photo, collection and real PNG download
+PASS: Changing saved outfit does not mutate captured 3D photo snapshot
+PASS: Daily encounter 3D character revealed after arrival, encounter photo coexists with home album
+PASS: Golden Gate sight exports local 3D background and saved fan PNG
+PASS: Actual timed 30-second game scores, ends, restarts and returns without old timer
+PASS: All other 14 original mini-games open, accept their controls and leave cleanly
+PASS: All 30 original team islands select; overview preserves player location
+PASS: Reload restores fan, old pixel album, new album, cart balance and progress on Pages subpath
+PASS: Historical photo snapshot opens in the modern presentation without altering stored data; modal pauses main render loop
+PASS: Original memory book opens and records reading progress
+PASS: No page errors, shader errors or HTTP 404
+node : page.click: Timeout 30000ms exceeded.
+位於 線路:2 字元:1000
++ ... /stylized'; node tests/stylized-browser.cjs *> submission/W16/reports ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (page.click: Timeout 30000ms exceeded.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Call log:
+[2m  - waiting for locator('#hud-settings-toggle')[22m
+[2m    - locator resolved to <button type="button" aria-expanded="false" id="hud-settings-toggle" class="hud-settings-
+toggle" aria-controls="map-settings">⚙ 設定</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <button type="button" id="journey-close" aria-label="返回地圖並關閉主選單">返回地圖 ×</button> from <dialog open="" data-
+view="menu" id="journey-dialog" class="journey-panel" aria-labelledby="journey-title">…</dialog> subtree intercepts poi
+nter events[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <button type="button" id="journey-close" aria-label="返回地圖並關閉主選單">返回地圖 ×</button> from <dialog open="" data-
+view="menu" id="journey-dialog" class="journey-panel" aria-labelledby="journey-title">…</dialog> subtree intercepts poi
+nter events[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    58 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <button type="button" id="journey-close" aria-label="返回地圖並關閉主選單">返回地圖 ×</button> from <dialog open="" data
+-view="menu" id="journey-dialog" class="journey-panel" aria-labelledby="journey-title">…</dialog> subtree intercepts po
+inter events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+
+    at run (C:\00_larina\學校\大四上_ILT\網頁程式設計\01_nba\tests\stylized-browser.cjs:70:143) {
+  log: [
+    "  - waiting for locator('#hud-settings-toggle')",
+    '    - locator resolved to <button type="button" aria-expanded="false" id="hud-settings-toggle" class="hud-settings
+-toggle" aria-controls="map-settings">⚙ 設定</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <button type="button" id="journey-close" aria-label="返回地圖並關閉主選單">返回地圖 ×</button> from <dialog open="" data
+-view="menu" id="journey-dialog" class="journey-panel" aria-labelledby="journey-title">…</dialog> subtree intercepts po
+inter events',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <button type="button" id="journey-close" aria-label="返回地圖並關閉主選單">返回地圖 ×</button> from <dialog open="" data
+-view="menu" id="journey-dialog" class="journey-panel" aria-labelledby="journey-title">…</dialog> subtree intercepts po
+inter events',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    58 × waiting for element to be visible, enabled and stable',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - <button type="button" id="journey-close" aria-label="返回地圖並關閉主選單">返回地圖 ×</button> from <dialog open="" dat
+a-view="menu" id="journey-dialog" class="journey-panel" aria-labelledby="journey-title">…</dialog> subtree intercepts p
+ointer events',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}

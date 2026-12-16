@@ -1,0 +1,367 @@
+{
+  "recordedAt": "2026-12-16T15:30:08.897581+00:00",
+  "javascript": [
+    {
+      "file": "script.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/archipelago-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/bay-scene.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/city-landmarks.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/explore-controls.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/explorer-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/explorer-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/fan-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/fan-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/franchise-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/franchise-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/franchise-world.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/games-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/games-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/geography/data.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/geography/layout.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/history-contract.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/input-manager.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/island-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/journey-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/journey-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/map-bootstrap.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/map-controller.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/memory-art.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/memory-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/memory-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/online.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/pixel-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/pixel-tiles.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/policy-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/practice-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/shop-config.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/shop-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/shop-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/sights-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/stylized-art.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/supabase-config.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/team-logo-ui.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/cities.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/downloaded-assets.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/geographic-world.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/imported-scene.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/main.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/model-catalog.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/models.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/opening.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/photo.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/showroom.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/vehicles.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/visuals.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/three-map/world.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/traffic-core.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/vector-art.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/vector-map.js",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "assets/vehicle-core.js",
+      "passed": true,
+      "error": ""
+    }
+  ],
+  "css": [
+    {
+      "file": "style.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/archipelago.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/bay.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/explorer.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/fan.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/franchise.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/games.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/journey.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/memory.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/pixel.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/policy.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/scenery.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/shop.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/team-logo.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/w16-rwd.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/warriors-bay.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    },
+    {
+      "file": "assets/three-map/hud.css",
+      "balanced": true,
+      "note": "Static braces only; actual layout tested separately"
+    }
+  ]
+}
