@@ -41,11 +41,12 @@
 
 - `node --test tests/*.test.cjs`：312 通過、0 失敗。
 - `py -3 tests/check-static.py`：HTML ID、資源與錨點、CSS、模型及照片資料等靜態檢查通過。
-- `tests/direct-3d-browser.cjs`：最終完整報告見 [final/report.json](direct-3d/final/report.json)。三尺寸為 375×812、768×1024、1440×900，均使用新的隔離 Chrome context，首次不預設略過開場；驗證自動進入、重新整理、全島、旋轉、縮放、搜尋、方向旋轉後尺寸更新、保存既有位置與資料、單一 Canvas／HUD。
+- `tests/direct-3d-browser.cjs`：12 通過、0 失敗，正常流程 Console error 0、HTTP 404 0；最終完整報告見 [final/report.json](direct-3d/final/report.json)。三尺寸為 375×812、768×1024、1440×900，均使用新的隔離 Chrome context，首次不預設略過開場；驗證自動進入、重新整理、全島、旋轉、縮放、搜尋、方向旋轉後尺寸更新、保存既有位置與資料、單一 Canvas／HUD。
 - 同組案例實際延遲模組 14 秒、等待真正 45 秒期限、網路中斷後按重載、缺少啟動／主程式、禁用 WebGL、真正 WebGL context lost、遲到模組與舊 `?map=2d` 網址。預期故障 Console 與正常流程分開記錄。
 - 原 `franchise-browser.cjs`：7 組通過、6 個尺寸；自創球隊、資金／歷史讀回、快速對戰、角色行走、跑車、年代與日夜通過。
 - 原 `stylized-browser.cjs`：19 組通過；30 隊逐一選取、15 款球場遊戲、真實投籃結算、門票、購物車、換裝、3D 合影 PNG、舊照片、歷史閱讀保存、手機觸控與模型場景通過。
 - 原 `franchise-opening.cjs`：4 組通過；首次直接進入、手動十秒重播、音效需主動開啟、回訪與減少動態效果。
+- 正式 GitHub Pages 已部署程式提交 `8996686b280e032004c39b461be41999b783ddc7`；原網址上的三尺寸加共用互動共 4 通過、0 失敗，正常 Console error 0、HTTP 404 0。見 [公開報告](direct-3d/public/report.json)、[公開截圖](direct-3d/public/entry_375.png)與 [10 個來源檔案 SHA-256 核對](direct-3d/public-source.json)。
 
 首次手機測試為 9 通過／1 失敗，原因是視角切換按鈕攔住「全島」，實際修正版面後完整重測；原報告與截圖見 `direct-3d/attempt1/`。另一次純 Node 替身缺少 document.body，83 案因此中斷；調整替身透過啟動介面呼叫，保留所有功能斷言，完整回歸重新通過，失敗日誌一併保存。
 

@@ -1,0 +1,82 @@
+{
+  "startedAt": "2026-12-16T23:58:26.713Z",
+  "physicalDevices": false,
+  "cases": [
+    {
+      "id": "ENTRY-REFRESH-375",
+      "startedAt": "2026-12-16T23:58:27.007Z",
+      "actual": {
+        "firstFrameMs": 6427.299999982119,
+        "overview": true,
+        "canvas": [
+          375,
+          812
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "ENTRY-REFRESH-768",
+      "startedAt": "2026-12-16T23:58:38.678Z",
+      "actual": {
+        "firstFrameMs": 10956.699999988079,
+        "overview": true,
+        "canvas": [
+          768,
+          1024
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "ENTRY-REFRESH-1440",
+      "startedAt": "2026-12-16T23:58:54.187Z",
+      "actual": {
+        "firstFrameMs": 6310.9000000059605,
+        "overview": true,
+        "canvas": [
+          1440,
+          900
+        ],
+        "rotateZoomSelect": true,
+        "reloadPreservedLocation": "lakers",
+        "rotatedViewport": true
+      },
+      "status": "passed"
+    },
+    {
+      "id": "SHARED-FEATURES",
+      "startedAt": "2026-12-16T23:59:05.430Z",
+      "actual": {
+        "regions": [
+          "金州勇士",
+          "洛杉磯湖人",
+          "芝加哥公牛",
+          "紐約尼克"
+        ],
+        "avatarSaved": true,
+        "memoryMarked": true,
+        "publicCourtInput": true
+      },
+      "status": "passed"
+    }
+  ],
+  "normalErrors": [],
+  "expectedFaultErrors": [],
+  "httpErrors": [],
+  "base": "https://larinastudy01-lab.github.io/nba-policy-island/",
+  "browser": "158.0.8127.108",
+  "endedAt": "2026-12-16T23:59:31.123Z",
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "normalErrors": 0,
+    "http404": 0
+  }
+}
